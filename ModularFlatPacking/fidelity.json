@@ -1,0 +1,1263 @@
+{
+  "schema_version": 2,
+  "discipline": "tcs",
+  "sources_sha256": "15971c1bcc7b82c98c6cf56f388b1870dee95454ea8ebb19f5557bf9c606fe7b",
+  "scope": {
+    "note": "Mapped 20 of 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries) plus 22 Challenge.lean construction support lemmas, covering 42/42 declarations total. Challenge.lean intentionally holds 20 Palomar Comparator sorry placeholders. Solution.lean and the audited ModularFlatPacking library modules listed in ModularFlatPacking/Verify.lean (239 explicitly listed declarations) are sorry-free with zero native_decide and standard axioms only (propext, Classical.choice, Quot.sound). The exact discrete live-record counts are proved. Asymptotic big-O RAM scratch-space remarks and oracle implementation costs remain outside Lean. The Algorithm 2 comparison concerns the unpruned stack after loop removal. The grouped-column reduction assumes internally independent input groups. AI systems produced and checked the formalization. No human mathematician has yet refereed the proof."
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "Reverse scan on any retained subsequence `R`: output `T` is a packing with `w(T) >= sum_{e in R} g_e`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.reverseScan_guarantees",
+      "lean_statement_sha256": "45cb1f2b034a8a0a2d77f0d8daca5bcd6b1d52934894b24c45835d926f687299",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_reverseScan_guarantees"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "Unpruned fractional approximation: history certificate `P <= alpha * W` and `P <= alpha * k * w(T)` against fractional flat benchmark `P` (under local modularity on admitted blocks)",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.unpruned_fractional_approximation",
+      "lean_statement_sha256": "7eb198946cadee88e40d0baa7d3c4f31e90690cf6844c00aa1d7be900376ba55",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_unpruned_fractional_approximation"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "Modular-flat factor-`k` existence at `alpha = 1`: a valid unpruned run exists and yields a packing within factor `k` of every fractional packing",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.conjecture23_fractional_bound",
+      "lean_statement_sha256": "ed0ac290f0a11c477aae915aa2d23e9f39d45f74e5322e81172af5ec095669ec",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_conjecture23_fractional_bound"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "Explicit Garg–Jordan–Svensson Algorithm 2 stack equivalence and Conjecture 23 resolution: for every `alpha` and direct-sum unpruned run (regardless of adapted-basis parallel representatives), saved IDs, component level flats, rank drops, and prices match Algorithm 2 identically; at `alpha = 1`, reverse-scan extraction from the Algorithm 2 stack yields a simultaneously independent set within factor `k` of every fractional `k`-matroid intersection vector",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23",
+      "lean_statement_sha256": "55d45e5b890ed3ed7cd0cce2159423b781c055861cca868c84a9c3c20ced3ac9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_gjsAlg2_stack_equivalence_and_conjecture23"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "Sharpness of factor `k`: `k + 1` unit-weight `k`-dimensional linear blocks in `Fin (k * k) -> K` over any field `K` where every saved-stack packing has weight `<= 1` vs. integral optimum `k`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.factor_k_sharp_linear_blocks",
+      "lean_statement_sha256": "fea88325c66e2969e61c63bf1c7dbcf8d1b067e9b9d07c2f3be93b3f32fd4b53",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_factor_k_sharp_linear_blocks"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "Bounded-memory exchange-chain pruning: for `alpha > 1`, `L >= 1`, `q = alpha^(-L)`, at every prefix `W_del <= q W` and storage `<= r L` live records (`<= r L + 1` with arriving record), and final output satisfies both `P <= alpha * W` and `P <= (alpha * k / (1 - q)) * w(T)`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.pruned_fractional_approximation",
+      "lean_statement_sha256": "3eb45c90ad40adf006cff7bc2716cdbb5d8ac7d52263c966c1ec200f71bf92bc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_pruned_fractional_approximation"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "Sharpness of uniform discarded-mass coefficient `q = alpha^(-L)`: rank-1 geometric stream `1, beta, ..., beta^L` (`beta > alpha`) has exact discarded fraction `beta^(-L)` approaching `q`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.pruning_mass_loss_sharp",
+      "lean_statement_sha256": "5e5b5e0797a88ca278fc6c30d455ad44588dd3461f54c4413d90a53f07afecd0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_pruning_mass_loss_sharp"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "Exact three-way local modularity criterion: equivalence between `forall t > 0, D(B, F_t) = rho(B cap F_t)`, existence of a nonincreasing-height basis summing to `flatPrice`, and existence of an ordered basis whose sequential insertion for every `g > 0` yields nonincreasing labels and total recomputed height equal to `flatPrice`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.local_modularity_criterion",
+      "lean_statement_sha256": "e04a5b262096ffb8614f55e08de784dddf46b9973925411d46f7a234e9e205bd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_exists_adapted_basis"
+    },
+    {
+      "claim_id": "C9",
+      "informal_statement": "Monotone submodular extension (`alpha > 1`, unpruned `none` or pruned `some L`, live-stack marginals): `f O <= C * (alpha * k + alpha / (alpha - 1)) * f T` for every packing `O`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.submodular_monotone_approximation",
+      "lean_statement_sha256": "39a6ea781e41f7425d8ca822316dcc00cf0075ac0986c7cf0d73c45184a32383",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_submodular_monotone_approximation"
+    },
+    {
+      "claim_id": "C10",
+      "informal_statement": "General nonnegative randomized submodular extension (`alpha > 1`, `p = 1 / (1 + alpha * k)`, independent Bernoulli(`p`) sampling on a fixed stream with causal pre-coin states): `f O <= (C / (1 - p)) * (alpha * k + alpha / (alpha - 1)) * E[f T]` over `Fin n -> Bool`",
+      "is_main": true,
+      "lean_theorem": "ModularFlatPacking.submodular_general_approximation",
+      "lean_statement_sha256": "b83ce86947706cb7346b8d4659bed9f9c7d40f7f293ae545543f48d4e6d78cca",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_submodular_general_approximation"
+    },
+    {
+      "claim_id": "A1",
+      "informal_statement": "Fractional benchmark feasibility: every packing indicator `1_I` satisfies `IsFractionalPacking` (even for non-modular blocks)",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking",
+      "lean_statement_sha256": "86f2f4f518d7a102fec2a001c59851db12eade1b69ec04441db0363a1e7222e3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_packing_indicator_isFractionalPacking"
+    },
+    {
+      "claim_id": "A2",
+      "informal_statement": "Existence of prescribed adapted bases for any flat and finite labeled prefix",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis",
+      "lean_statement_sha256": "c6056e5e0cc9a4c83f5d4ab40001614b2fe4e7264f75a1c61497efeb433ff974",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_exists_adapted_basis"
+    },
+    {
+      "claim_id": "A3",
+      "informal_statement": "Existence of a valid pruned run for any stream of modular flats (`alpha > 1`, `L >= 1`)",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.exists_prunedRun",
+      "lean_statement_sha256": "f7f00fe276c16a6c29a0927fc5139834f5e28c56056b185c74c1e63c931b6236",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_exists_prunedRun"
+    },
+    {
+      "claim_id": "A4",
+      "informal_statement": "Exact `(k + epsilon)` parameter corollary: `alpha = 1 + epsilon / (2k)` and `L >= log(2(k + epsilon)/epsilon) / log alpha` (`L >= 1`) yield `alpha * k / (1 - alpha^(-L)) <= k + epsilon`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.epsilon_approximation_parameters",
+      "lean_statement_sha256": "5df13b9362b07de45ee717df91986c878bce937db75e10d94ab91706f97564b4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_epsilon_approximation_parameters"
+    },
+    {
+      "claim_id": "A5",
+      "informal_statement": "Non-modular boundary counterexample in `U_{3,4}` (`B = {0, 1}`, `P = [(2, 1), (3, 1)]`, `flatPrice = 1`, point heights `0`)",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.uniform_3_4_nonmodular_boundary",
+      "lean_statement_sha256": "fe47643bbf029748a31a82bcfd3e864c4e11e07e0a0a66b2b473d1624d79a575",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "A6",
+      "informal_statement": "Monotone submodular optimal factor `k + 1 + 2 * sqrt(k)` at `alpha = 1 + 1 / sqrt(k)`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.monotone_submodular_optimal_alpha",
+      "lean_statement_sha256": "f864eaf360ee00d4236696bfba4e0df153248c9707290365b33edfd8e6b71331",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_general_submodular_optimal_alpha"
+    },
+    {
+      "claim_id": "A7",
+      "informal_statement": "General nonnegative submodular optimal factor `k + 2 + 2 * sqrt(k + 1)` at `alpha = 1 + sqrt(k + 1) / k`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.general_submodular_optimal_alpha",
+      "lean_statement_sha256": "2114d4d75fa89c610cb0381f3f166f0a8cfc7846dbbf8b9bb17c16ee96e332bb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_general_submodular_optimal_alpha"
+    },
+    {
+      "claim_id": "A8",
+      "informal_statement": "Direct-sum reduction for weighted `k`-matroid intersection at `alpha = 1`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.kMatroidIntersection_conjecture23",
+      "lean_statement_sha256": "8c93d03499092daaa97e00995f23df955783c40ab03491ac7fd74568384fb8cc",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_gjsAlg2_stack_equivalence_and_conjecture23"
+    },
+    {
+      "claim_id": "A9",
+      "informal_statement": "Every linear subspace in `Fin r -> K` over any field `K` is a modular flat of `linearSubspaceMatroid K r`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat",
+      "lean_statement_sha256": "6573de62ca2f10edae704607d81811c044a2925db64d41db33a2d55693b89dfe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_linearSubspaceMatroid_submodule_isModularFlat"
+    },
+    {
+      "claim_id": "A10",
+      "informal_statement": "Grouped-column linear matroid parity correspondence and streaming bounds: for internally independent nonempty column groups `P_i` (`1 <= |P_i| <= k`) over any field `K`, subspace packing, `finrank (span (union P_i)) = sum |P_i|`, and `AreGroupedColsIndep` are equivalent, yielding unpruned factor-`k` and pruned factor-`(k + epsilon)` (`<= r L` live records, `<= r L + 1` on arrival) guarantees",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
+      "lean_statement_sha256": "70164d5dbca42f6b2ce538bc7dfb06e322b80a9b589d9d38d5f18cf440ccf1ef",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.witness_linearMatroidParity_grouped_columns_streaming"
+    },
+    {
+      "claim_id": "H1",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank of the empty set is `0`: `min 3 |∅| = 0`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.uniform34_rank_empty",
+      "lean_statement_sha256": "3d585e6e1b8f5b3e01e34ec90a8417287ec3f0970028c8e2570a7baa9170e518",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H2",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank is monotone under subset inclusion `X ⊆ Y`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.uniform34_rank_mono",
+      "lean_statement_sha256": "c164154e7621c797931fdf9c089a1f86dfac093ba46f29961cfb49bc4986b254",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.uniform34_rank_mono_nonvacuous"
+    },
+    {
+      "claim_id": "H3",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank is submodular for all subsets `X, Y ⊆ Fin 4`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.uniform34_rank_submod",
+      "lean_statement_sha256": "ce02fb544539d97f517902279876c89bced54945a9901b830ee2fa10225ce4b2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H4",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank on any finite set `s : Finset (Fin 4)` is at most `s.card`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.uniform34_rank_card_le",
+      "lean_statement_sha256": "c3e04fc2be9b85d6c4a00e9a88d28b33d317897724466ffeda845c5d624ea597",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H5",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank on any set `X ⊆ Fin 4` is attained by a finite subset `s ⊆ X`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.uniform34_rank_finite_witness",
+      "lean_statement_sha256": "65b86e984fcb92c98ea2204de398a58fb03d27ca518fafaf2cc7faae127fabfe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H6",
+      "informal_statement": "Rank-1 matroid on `Unit` assigns rank `0` to the empty set",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_empty",
+      "lean_statement_sha256": "d5ef91ac5cacd681a7f851962fd10a096c4b56b60f0ca28a9e83ebb12ad94502",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H7",
+      "informal_statement": "Rank-1 matroid on `Unit` has monotone rank under subset inclusion `X ⊆ Y`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_mono",
+      "lean_statement_sha256": "6a0f1b61eed61573789e43584fe4f8637fcfa30c98078a76a4c56d5ac31a82cd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.rankOneMatroid_rank_mono_nonvacuous"
+    },
+    {
+      "claim_id": "H8",
+      "informal_statement": "Rank-1 matroid on `Unit` has submodular rank for all subsets `X, Y ⊆ Unit`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_submod",
+      "lean_statement_sha256": "2b0189a76acdeeb2bc67bfde38ec244b416a5451be5e9a9d9a8e72491acea41a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H9",
+      "informal_statement": "Rank-1 matroid on `Unit` has rank at most `s.card` on any `s : Finset Unit`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_card_le",
+      "lean_statement_sha256": "a982d933c94d0da3e5c23b59cfd77c4164fd97e8d205721ec0cacf7a1d82552f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H10",
+      "informal_statement": "Rank-1 matroid on `Unit` attains its rank on any `X ⊆ Unit` via a finite subset `s ⊆ X`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_finite_witness",
+      "lean_statement_sha256": "24313828322edcbe2593dc885ee5cd11a5e2aa71577c55af63d561b3227fae8e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    },
+    {
+      "claim_id": "H11",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has rank `0` on the empty set",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_empty",
+      "lean_statement_sha256": "345c94ad572532684c601e5819f8a5c91c15e109dd288edf0dbb23174137b9e3",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.directSumMatroid_rank_empty_nonvacuous"
+    },
+    {
+      "claim_id": "H12",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has monotone rank under `X ⊆ Y`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_mono",
+      "lean_statement_sha256": "bf7a815c033897f853d1a783f3ecca743a29a9c7054d2d49cd98905fe49e7ebe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.directSumMatroid_rank_mono_nonvacuous"
+    },
+    {
+      "claim_id": "H13",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has submodular rank for all `X, Y ⊆ J × E`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_submod",
+      "lean_statement_sha256": "0ea829bfe801e54c360a0e51c5a9e4df022ec116bf50a9b71d114f6a49ba4e16",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.directSumMatroid_rank_submod_nonvacuous"
+    },
+    {
+      "claim_id": "H14",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has rank at most `s.card` on any `s : Finset (J × E)`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_card_le",
+      "lean_statement_sha256": "1edb7159dbb3e3f1ad4ee10ff219971d6f9ce9c293ea6323d5c007a2c40f8016",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.directSumMatroid_rank_card_le_nonvacuous"
+    },
+    {
+      "claim_id": "H15",
+      "informal_statement": "Direct-sum matroid over finite index type `J` attains its rank on any `X ⊆ J × E` via a finite subset `s ⊆ X`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_finite_witness",
+      "lean_statement_sha256": "b95db633e4cc0ab518827e701deff87f9d821dd055f3dbe037feb179f7287378",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.directSumMatroid_rank_finite_witness_nonvacuous"
+    },
+    {
+      "claim_id": "H16",
+      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` has `finrank (span K ∅) = 0`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_empty",
+      "lean_statement_sha256": "f537f899a1e4d2c1032d3382b0f8f00c930a0817c2c4c298ae1a238ea4bf5dec",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_empty_nonvacuous"
+    },
+    {
+      "claim_id": "H17",
+      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` has monotone `finrank (span K X)` under `X ⊆ Y`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_mono",
+      "lean_statement_sha256": "843c7a759275f689b7a2049a4bc4cce546715caf4e2bc56c2b76e4ddc23a07c9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_mono_nonvacuous"
+    },
+    {
+      "claim_id": "H18",
+      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` has submodular `finrank (span K ·)` for all `X, Y`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_submod",
+      "lean_statement_sha256": "2a5258d3bca45c433f5f271f9675b47d2557a49026854dad2d7794e88773ad27",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_submod_nonvacuous"
+    },
+    {
+      "claim_id": "H19",
+      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` satisfies `finrank (span K s) ≤ s.card` for finite `s`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_card_le",
+      "lean_statement_sha256": "0deaf925d8bee11fcc2ddd88839478f66d18999caa0648df851ac0aecfc6e7a1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_card_le_nonvacuous"
+    },
+    {
+      "claim_id": "H20",
+      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` attains `finrank (span K X)` on a finite subset `t ⊆ X`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness",
+      "lean_statement_sha256": "d47e9dc3a42f1260a7070c960fbb643a81e489fedbdd754ba85804e0471d33f5",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_finite_witness_nonvacuous"
+    },
+    {
+      "claim_id": "H21",
+      "informal_statement": "Sharpness block column-0 index bound: for any `a : Fin k`, `a.val * k < k * k`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.sharpLinearBlock_idx0_lt",
+      "lean_statement_sha256": "fe1fef8d826e1ce8cfcff0238e60b0db8906cd005bb7528b2514a123529752d6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.sharpLinearBlock_idx0_lt_nonvacuous"
+    },
+    {
+      "claim_id": "H22",
+      "informal_statement": "Sharpness block row-`j` index bound: for `i : Fin (k + 1)` with `i.val = j + 1` and `b : Fin k`, `j * k + b.val < k * k`",
+      "is_main": false,
+      "lean_theorem": "ModularFlatPacking.sharpLinearBlock_idxRow_lt",
+      "lean_statement_sha256": "4ae3d8210ac83e42ab536ca0b2ecb21c5b0cf34fcc1036ccb324bfef1208b79e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "ModularFlatPacking.Sanity.sharpLinearBlock_idxRow_lt_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ModularFlatPacking.FiniteRankMatroid.rankDrop",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Submodularity gives ρ(B∪F)+ρ(B∩F) ≤ ρ(B)+ρ(F). Dropping the nonnegative intersection term bounds the subtrahend, so natural subtraction is exact even for nonflats."
+    },
+    {
+      "declaration": "ModularFlatPacking.IsNonnegSubmodular",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Both differences are real marginal values. Negative marginals survive the comparison, as required without monotonicity."
+    },
+    {
+      "declaration": "ModularFlatPacking.IsSubmodularPathRun",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The live marginal f(insert i S)−f(S) is real and may be negative. It is compared directly to the scaled price before admission."
+    },
+    {
+      "declaration": "ModularFlatPacking.coinProb",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The complement is real. C10 gives p = 1/(1+αk) in (0,1) from α > 1 and k ≥ 1, so both Bernoulli weights are positive."
+    },
+    {
+      "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "k ≥ 1 and ε > 0 give 2k > 0, α > 1 and log α > 0. For L ≥ 1, α^L > 1, so its inverse exists and 1−α^(−L) > 0."
+    },
+    {
+      "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The numerator uses log of 2+2k/ε > 2. The denominator uses log of 1+ε/(2k) > 0 because its argument exceeds one."
+    },
+    {
+      "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The difference is in ℝ. With ε > 0, k ≥ 1 and L ≥ 1 the inverse power lies strictly between zero and one."
+    },
+    {
+      "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "k ≥ 1 permits division by k. Both the chosen α and competitors a exceed one, so a−1 > 0, 1+ak > 1 and 1−1/(1+ak) > 0."
+    },
+    {
+      "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "The square root takes real k+1 ≥ 2. Its positivity also ensures the chosen α exceeds one."
+    },
+    {
+      "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The differences a−1 and 1−p(a) are real and positive for the optimizer and each a > 1 since k ≥ 1."
+    },
+    {
+      "declaration": "ModularFlatPacking.gjsAlg2Step",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "w i−c is real. With α ≥ 1 the strict test and c ≥ 0 imply positive gain. For arbitrary α the equivalence assumes a valid run, whose admissions explicitly require positive gain."
+    },
+    {
+      "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The pruned branch assumes k ≥ 1 and ε > 0. Thus 2k and ε are positive divisors and log(1+ε/(2k)) is strictly positive. The unpruned comparison has no such division."
+    },
+    {
+      "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Both logarithms are evaluated above one since 2(k+ε)/ε > 2 and α = 1+ε/(2k) > 1. No totalized log value is used."
+    },
+    {
+      "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "k ≥ 1 gives √k > 0 and hence α−1 = 1/√k > 0. Every comparison threshold α′ satisfies α′−1 > 0 as well."
+    },
+    {
+      "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
+      "kind": "junk_value_api",
+      "status": "safe",
+      "justification": "Real.sqrt receives a real cast of k ≥ 1, so the root is positive, including k = 1."
+    },
+    {
+      "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "Subtraction from each real threshold gives a positive difference by the formula for α and the strict bound on α′."
+    },
+    {
+      "declaration": "ModularFlatPacking.optGainFactor",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Without pruning q = 0. With pruning C9 and C10 impose α > 1 and L ≥ 1, so q = 1/α^L < 1. The helper alone does not enforce these guards."
+    },
+    {
+      "declaration": "ModularFlatPacking.optGainFactor",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The subtraction 1−q uses real q. In both approximation theorems the optional tail gives either zero loss or a strictly subunit inverse power."
+    },
+    {
+      "declaration": "ModularFlatPacking.optLossCoeff",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "Only some L takes an inverse. The applications require α > 1 and L ≥ 1, giving α^L > 1. The none branch returns zero directly."
+    },
+    {
+      "declaration": "ModularFlatPacking.pruned_fractional_approximation",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "The premises α > 1 and L ≥ 1 force α^L > 1 and its reciprocal below one. Both inversion and division by the retained fraction are legitimate."
+    },
+    {
+      "declaration": "ModularFlatPacking.pruned_fractional_approximation",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The retained fraction is a real subtraction, strictly positive for the stated α and L. Natural record counts never enter this subtraction."
+    },
+    {
+      "declaration": "ModularFlatPacking.pruning_mass_loss_sharp",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "α > 1 and L ≥ 1 ensure a nonzero power in the inverse bound. Both β and the existential β′ exceed α, so the geometric total used for a ratio is positive."
+    },
+    {
+      "declaration": "ModularFlatPacking.submodular_general_approximation",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "With k ≥ 1 and α > 1, 1+αk > 1, p lies strictly between zero and one and α−1 > 0. The tail condition also makes 1−q positive in C."
+    },
+    {
+      "declaration": "ModularFlatPacking.submodular_general_approximation",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The factors use real differences 1−p and α−1. The chosen p is below one and the threshold is strictly above one."
+    },
+    {
+      "declaration": "ModularFlatPacking.submodular_monotone_approximation",
+      "kind": "division_operator",
+      "status": "safe",
+      "justification": "α > 1 makes the marginal coefficient denominator positive. In C the denominator is one without pruning and positive under the guarded length L ≥ 1 otherwise."
+    },
+    {
+      "declaration": "ModularFlatPacking.submodular_monotone_approximation",
+      "kind": "nat_truncating_sub",
+      "status": "safe",
+      "justification": "The subtraction α−1 is real, and the strict threshold excludes equality. No truncation occurs in the multiplier."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "ModularFlatPacking.AreGroupedColsIndep",
+      "discipline": "tcs",
+      "canonical_reference": "Schrijver, Combinatorial Optimization, matroid matching and parity",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Sigma indices retain the group and its position. Equal vectors give distinct indices even within a single group. A10 needs internal independence for the span reduction. The test itself accepts arbitrary input lists."
+    },
+    {
+      "decl": "ModularFlatPacking.Chain",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A distinguished current tip makes every chain nonempty. Older occurrences remain available for loss accounting."
+    },
+    {
+      "decl": "ModularFlatPacking.Chain.entries",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The tip precedes the old list, consistent with prepending each exchanged occurrence."
+    },
+    {
+      "decl": "ModularFlatPacking.Chain.tail",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Taking the first L entries in newest-first order keeps the latest L or all entries of a shorter chain."
+    },
+    {
+      "decl": "ModularFlatPacking.ChainEntry",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The source ID links each occurrence to its whole record. A point alone would lose that link on repetition."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The natural rank of the universe is a finite bound. The finite attainment axiom precludes rank appearing only on an infinite subset."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.IsBasis",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Containment, independence and equality of ranks force spanning within the prescribed set."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.IsFlat",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Fixed points of closure include all loops, as required even for the bottom flat."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.IsIndep",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Size equals rank on finite subsets. Every independent subset in finite rank is finite."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.IsModularFlat",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Quantification is over all flats, using intersection rank and the rank of the union, equal to that of the join."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.cl",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Zero marginal rank defines closure on arbitrary sets, including the empty set."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.fundamentalCircuit",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Filtering by loss of span on deletion selects the old exchange candidates of a spanned insertion. When a point repeats, its prior occurrence is eligible. The incoming occurrence is kept separate."
+    },
+    {
+      "decl": "ModularFlatPacking.FiniteRankMatroid.rankDrop",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The rank defect uses the full union. Submodularity bounds it below by intersection rank without imposing modularity."
+    },
+    {
+      "decl": "ModularFlatPacking.IsAdaptedBasis",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Duplicate-free ordered basis with a basis restriction at each positive level. Equal heights permit arbitrary order."
+    },
+    {
+      "decl": "ModularFlatPacking.IsChainBatchStep",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The inductive step threads the intermediate chains from the head insertion into the remaining list. The empty batch is the identity."
+    },
+    {
+      "decl": "ModularFlatPacking.IsChainPointStep",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Rank-increasing entries start chains. Otherwise only a minimum-label exchangeable tip may be displaced, with ties permitted."
+    },
+    {
+      "decl": "ModularFlatPacking.IsFractionalPacking",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank and independence (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Real nonnegative variables are constrained for every flat by the specified rank drops. For positive-rank flat blocks the own-flat inequality implies x ≤ 1."
+    },
+    {
+      "decl": "ModularFlatPacking.IsMonotoneSetFn",
+      "discipline": "tcs",
+      "canonical_reference": "Schrijver, Combinatorial Optimization, submodular functions",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Inclusion compares all pairs of ID sets, with no condition on the size increment."
+    },
+    {
+      "decl": "ModularFlatPacking.IsNonnegSubmodular",
+      "discipline": "tcs",
+      "canonical_reference": "Schrijver, Combinatorial Optimization, submodular functions",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The empty value is zero, all values are nonnegative and diminishing returns compares additions absent from the larger set. Marginals may be negative."
+    },
+    {
+      "decl": "ModularFlatPacking.IsPacking",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank and independence (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Additivity uses a sum over IDs and a union of their blocks. Repeated blocks cannot hide multiplicity in the sum."
+    },
+    {
+      "decl": "ModularFlatPacking.IsPrunedRun",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Full histories support accounting. Pricing and admission see the live filter, accepted records trigger ordered exchanges and rejection freezes both states."
+    },
+    {
+      "decl": "ModularFlatPacking.IsRandomizedSubmodularRun",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, local ratio and submodular sampling (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Every path obeys the same stream. Agreement on earlier bits alone fixes the pre-coin records and chains, preventing lookahead."
+    },
+    {
+      "decl": "ModularFlatPacking.IsSubmodularPathRun",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, local ratio and submodular sampling (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The objective difference uses the current live ID set. Admission needs strict passage and a true bit. Optional exchange updates occur only after acceptance."
+    },
+    {
+      "decl": "ModularFlatPacking.IsUnprunedRun",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Prefix zero is empty. The two complementary implications force exactly the accepted append or unchanged history. Basis choice remains free."
+    },
+    {
+      "decl": "ModularFlatPacking.IsValidAdmissionStep",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A record must match the computed price, strictly positive gain, all local level equalities, adapted basis and aligned maps of heights and labels."
+    },
+    {
+      "decl": "ModularFlatPacking.IsValidHistory",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The inductive append checks the whole preceding history. No ID distinctness is needed for the occurrence-level scan lemma."
+    },
+    {
+      "decl": "ModularFlatPacking.SavedRecord",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Records carry a block and ordered basis data in addition to the local-ratio scalars. Admission enforces their consistency."
+    },
+    {
+      "decl": "ModularFlatPacking.chainTipSet",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Taking a set is appropriate for closure. The independent distinct tip invariant is maintained by exchange in valid runs."
+    },
+    {
+      "decl": "ModularFlatPacking.coinExpect",
+      "discipline": "tcs",
+      "canonical_reference": "Grimmett and Stirzaker, Probability and Random Processes, independent trials and expectation",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The sum ranges over every Boolean assignment with its product mass. No conditioning on successful admissions is applied."
+    },
+    {
+      "decl": "ModularFlatPacking.coinProb",
+      "discipline": "tcs",
+      "canonical_reference": "Grimmett and Stirzaker, Probability and Random Processes, independent trials and expectation",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "One factor p or 1−p for each arrival models independent bits. The empty product has mass one."
+    },
+    {
+      "decl": "ModularFlatPacking.compSlice",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Membership in a slice retains the fixed component tag, avoiding identifications between different copies."
+    },
+    {
+      "decl": "ModularFlatPacking.coordSubspace",
+      "discipline": "tcs",
+      "canonical_reference": "Axler, Linear Algebra Done Right, finite-dimensional spaces and linear independence",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The span uses one standard unit vector per selected coordinate over the original field."
+    },
+    {
+      "decl": "ModularFlatPacking.directSumMatroid",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Component ranks sum over a finite index type on a tagged product. The common ground type need not be finite."
+    },
+    {
+      "decl": "ModularFlatPacking.droppedRecords",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The complement of live membership removes an entire record only when every chain tail omits its ID."
+    },
+    {
+      "decl": "ModularFlatPacking.flatPrice",
+      "discipline": "tcs",
+      "canonical_reference": "Rudin, Principles of Mathematical Analysis, Ch. 6, integration of step functions (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The integrand uses the actual rank drop on each constant level interval. Beyond the maximum label the bottom flat contributes zero."
+    },
+    {
+      "decl": "ModularFlatPacking.gjsAlg2Prefix",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Starting empty and processing index m at the successor step implements the first m+1 arrivals without deletion or reordering."
+    },
+    {
+      "decl": "ModularFlatPacking.gjsAlg2Step",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The strict comparison uses α times the sum, whereas all labels add the common unscaled gain w−c. At α = 1 and two components this is the printed stack update."
+    },
+    {
+      "decl": "ModularFlatPacking.gjsCompPts",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Mapping each saved pair to its element and j-label preserves occurrences, including equal underlying elements."
+    },
+    {
+      "decl": "ModularFlatPacking.groupSpan",
+      "discipline": "tcs",
+      "canonical_reference": "Axler, Linear Algebra Done Right, finite-dimensional spaces and linear independence",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "A span only needs the set of vector values. A10 compares its dimension with the sum of original lengths, keeping multiplicity on the counting side."
+    },
+    {
+      "decl": "ModularFlatPacking.levelFlat",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Closure is applied after thresholding, so points spanned jointly by several saved occurrences contribute."
+    },
+    {
+      "decl": "ModularFlatPacking.levelPts",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The inclusive threshold retains a point whenever any occurrence reaches it, including ties."
+    },
+    {
+      "decl": "ModularFlatPacking.linearSubspaceMatroid",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The ground type contains all vectors, including zero. Finite ambient dimension makes finrank valid for every span over an arbitrary field."
+    },
+    {
+      "decl": "ModularFlatPacking.liveRecordIds",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Union via list concatenation and conversion to a finset counts each ID once even across several chains."
+    },
+    {
+      "decl": "ModularFlatPacking.liveRecords",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Filtering on membership keeps all record fields and the original chronology, even for a record with only one surviving point."
+    },
+    {
+      "decl": "ModularFlatPacking.matchoidItemFlat",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Only incident copies generate the flat. Closure adds any necessary loops. The intersection theorems specialize the incident set to all k indices."
+    },
+    {
+      "decl": "ModularFlatPacking.optGainFactor",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, local ratio and submodular sampling (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The multiplier is 1+kq/(1−q), reducing to one without pruning. The legal tail range keeps the denominator positive."
+    },
+    {
+      "decl": "ModularFlatPacking.optLiveRecords",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, local ratio and submodular sampling (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The absent option returns the entire history and a present length uses the same whole-record filter as weighted pruning."
+    },
+    {
+      "decl": "ModularFlatPacking.optLossCoeff",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, local ratio and submodular sampling (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Zero in the unpruned case and the reciprocal of α^L in the pruned case reproduce the specified loss coefficient."
+    },
+    {
+      "decl": "ModularFlatPacking.posLevels",
+      "discipline": "tcs",
+      "canonical_reference": "Rudin, Principles of Mathematical Analysis, Ch. 6, integration of step functions (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Distinct positive thresholds sorted increasingly delimit nonoverlapping intervals starting at zero."
+    },
+    {
+      "decl": "ModularFlatPacking.ptHeight",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Finite label maxima with zero fallback recover the span threshold on nonloops, since level sets change only at labels. Basis points are nonloops and C4 excludes loop arrivals."
+    },
+    {
+      "decl": "ModularFlatPacking.ptLabels",
+      "discipline": "tcs",
+      "canonical_reference": "Rudin, Principles of Mathematical Analysis, Ch. 6, integration of step functions (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Repeated labels create only one breakpoint. Occurrence information is preserved in the separate input list."
+    },
+    {
+      "decl": "ModularFlatPacking.rankOneMatroid",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The singleton is a nonloop of rank one. Distinct stream IDs can reference this same point in the sharpness construction."
+    },
+    {
+      "decl": "ModularFlatPacking.recordChainEntries",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Each zipped point and label inherits the record gain and ID. Valid records have equal list lengths."
+    },
+    {
+      "decl": "ModularFlatPacking.recordGainSum",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The list sum counts a single gain per retained record, distinct from the rank-weighted mass."
+    },
+    {
+      "decl": "ModularFlatPacking.recordIdSet",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, local ratio and submodular sampling (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Objectives on sets need IDs rather than record data. Stream indexing supplies at most one record per ID."
+    },
+    {
+      "decl": "ModularFlatPacking.recordPts",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The two lists have equal length by the admission equations. Zip therefore retains every labeled basis point."
+    },
+    {
+      "decl": "ModularFlatPacking.recordWeightSum",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Summation uses the saved weights per occurrence, with agreement with stream ID sums established in the weighted bounds."
+    },
+    {
+      "decl": "ModularFlatPacking.reverseScan",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Reversing chronological input and starting with empty selection and empty point set implements the required traversal."
+    },
+    {
+      "decl": "ModularFlatPacking.reverseScanAccepts",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Every point sees the same chosen set, earlier retained points at or above its label and the preceding basis prefix. Label fallback is unreachable for valid records."
+    },
+    {
+      "decl": "ModularFlatPacking.reverseScanRev",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "An accepted record contributes the whole basis in one recursive step. Reversing the unscanned remainder restores the earlier prefix for testing."
+    },
+    {
+      "decl": "ModularFlatPacking.seqHeights",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "This projection returns each recomputed pre-insertion height, excluding the common gain."
+    },
+    {
+      "decl": "ModularFlatPacking.seqInsertAux",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Recursion extends the labeled prefix before computing the next height, preserving the distinction between initial and recomputed values."
+    },
+    {
+      "decl": "ModularFlatPacking.seqLabels",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The assigned-label projection includes the common gain and preserves insertion order for the pairwise test."
+    },
+    {
+      "decl": "ModularFlatPacking.sharpLinearBlock",
+      "discipline": "tcs",
+      "canonical_reference": "Axler, Linear Algebra Done Right, finite-dimensional spaces and linear independence",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Block zero spans column zero of a k by k coordinate grid and each later block spans one row. Rows are disjoint and each meets column zero once."
+    },
+    {
+      "decl": "ModularFlatPacking.stackPts",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Flat mapping concatenates the occurrence lists in order. Repeated points can retain different labels."
+    },
+    {
+      "decl": "ModularFlatPacking.staircaseSum",
+      "discipline": "tcs",
+      "canonical_reference": "Rudin, Principles of Mathematical Analysis, Ch. 6, integration of step functions (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Each term uses interval width times right-endpoint value. The caller supplies increasing breakpoints."
+    },
+    {
+      "decl": "ModularFlatPacking.stepIntegral",
+      "discipline": "tcs",
+      "canonical_reference": "Rudin, Principles of Mathematical Analysis, Ch. 6, integration of step functions (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "This finite rule integrates functions constant on the indicated right-closed intervals with vanishing tail, as in the price calculation."
+    },
+    {
+      "decl": "ModularFlatPacking.totalRankGain",
+      "discipline": "tcs",
+      "canonical_reference": "Garg, Jordan and Svensson, arXiv:2102.04348v1, Algorithm 2 and Conjecture 23 (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Each record contributes rank times gain after casting to reals, so the history certificate includes every basis occurrence."
+    },
+    {
+      "decl": "ModularFlatPacking.uniform34",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., rank, closure, circuits and flats (background). Specific construction in context/target.md and context/proof.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "The cap of three on four points implements the uniform matroid including the dependent four-set."
+    },
+    {
+      "decl": "ModularFlatPacking.Chain.dropped",
+      "discipline": "tcs",
+      "canonical_reference": "Oxley, Matroid Theory, 2nd ed., basis exchange (background). Chain truncation in context/target.md.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Additional source helper outside the kernel packet. Dropping the first L newest entries returns exactly the older suffix, which may be empty. Whole-record loss still depends on all tails."
+    }
+  ],
+  "shipped_source_files": 10
+}

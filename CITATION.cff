@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity (Lean 4 Formalization)"
+message: "If you use this Lean 4 formalization, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"

@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ModularFlatPacking.reverseScan_guarantees",
+    "ModularFlatPacking.unpruned_fractional_approximation",
+    "ModularFlatPacking.conjecture23_fractional_bound",
+    "ModularFlatPacking.factor_k_sharp_linear_blocks",
+    "ModularFlatPacking.pruned_fractional_approximation",
+    "ModularFlatPacking.pruning_mass_loss_sharp",
+    "ModularFlatPacking.epsilon_approximation_parameters",
+    "ModularFlatPacking.local_modularity_criterion",
+    "ModularFlatPacking.submodular_monotone_approximation",
+    "ModularFlatPacking.submodular_general_approximation",
+    "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking",
+    "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis",
+    "ModularFlatPacking.exists_prunedRun",
+    "ModularFlatPacking.uniform_3_4_nonmodular_boundary",
+    "ModularFlatPacking.monotone_submodular_optimal_alpha",
+    "ModularFlatPacking.general_submodular_optimal_alpha",
+    "ModularFlatPacking.kMatroidIntersection_conjecture23",
+    "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23",
+    "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat",
+    "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

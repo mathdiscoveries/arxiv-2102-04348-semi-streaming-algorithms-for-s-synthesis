@@ -1,0 +1,289 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity"
+  description: "For every k >= 1 and finite-rank matroid M, we formalize unconditionally in pure-kernel Lean 4 a sharp one-pass streaming algorithm for packing modular flats of rank 1 <= d_e <= k against the fractional flat benchmark P. Unpruned reverse scan achieves P <= alpha * k * w(T) (alpha >= 1); at alpha = 1, loop-free direct sums reproduce the saved stack of Algorithm 2 of Garg, Jordan, and Svensson (arXiv:2102.04348v1), settling Conjecture 23, while k + 1 unit-weight linear blocks establish sharpness of factor k. Exchange-chain pruning (alpha > 1, L >= 1, q = alpha^(-L)) gives W_del <= q W (sharp on geometric rank-1 streams), <= r L live records (r L + 1 on arrival), and factor k + epsilon. Also proved are a 3-way local modularity criterion, deterministic monotone and randomized general bounds for normalized nonnegative submodular objectives (f(∅) = 0, alpha > 1, locally modular runs with live-stack marginals), and grouped-column linear matroid parity reductions for internally independent input groups. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.DS", "math.CO"]
+  msc2020: ["05B35", "68W27", "90C27"]
+
+sources:
+  - title: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research destination formalizing all 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries): reverse-scan potential, unpruned fractional bound, modular-flat and explicit Algorithm 2 stack-equivalence resolution of Conjecture 23, factor-k and mass-loss sharpness, exchange-chain pruning and (k + epsilon) parameters, exact three-way local modularity criterion, monotone and randomized general bounds for normalized nonnegative submodular functions (f(∅) = 0, alpha > 1), and direct-sum / grouped-column linear matroid parity reductions. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Semi-Streaming Algorithms for Submodular Matroid Intersection"
+    authors:
+      - "Paritosh Garg"
+      - "Linus Jordan"
+      - "Ola Svensson"
+    id: "https://doi.org/10.1007/s10107-022-01858-9"
+    type: paper
+    location: "IPCO 2021 (LNCS 12707, pp. 208-222); Math. Program. 197 (2023), 967-990; arXiv:2102.04348v1 (Algorithms 2 and 5, Theorem 19 with O(delta) term, Proposition 21, and Conjecture 23 on p. 18)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Originating source posing Conjecture 23 (factor k) for k-matroid intersection and introducing Algorithms 2 and 5; not a dependency of the self-contained Lean proofs."
+  - title: "Semi-streaming Algorithms for Submodular Function Maximization Under b-Matching, Matroid, and Matchoid Constraints"
+    authors:
+      - "Chien-Chung Huang"
+      - "Francois Sellier"
+    id: "https://doi.org/10.1007/s00453-024-01272-x"
+    type: paper
+    location: "Algorithmica 86(11) (2024), 3598-3628, doi:10.1007/s00453-024-01272-x; arXiv:2107.13071v3"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: Theorem 2 covers general b-matching (3 + 2*sqrt(2) monotone, 4 + 2*sqrt(3) non-monotone); Theorems 30, 36, 38 and Remark 31 cover k-uniform hypergraph b-matching with one extra matroid and settle Conjecture 23 in the special case of k - 1 partition matroids plus one general matroid (noting Theorem 3's summary typo printing k_HS + 1 + 2*sqrt(k_HS + 1) instead of Theorem 36's k_HS + 2 + 2*sqrt(k_HS + 1)); not a dependency of the Lean proofs."
+  - title: "Streaming and Matching Problems with Submodular Functions"
+    authors:
+      - "Paritosh Garg"
+    id: "https://doi.org/10.5075/epfl-thesis-9258"
+    type: other
+    location: "PhD thesis, EPFL (2022), doi:10.5075/epfl-thesis-9258"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (metadata/abstract checked): compiles arXiv:2102.04348 and related streaming submodular matching results; not a dependency of the Lean proofs."
+  - title: "Submodular maximization meets streaming: matchings, matroids, and more"
+    authors:
+      - "Amit Chakrabarti"
+      - "Sagar Kale"
+    id: "https://doi.org/10.1007/s10107-015-0900-7"
+    type: paper
+    location: "Mathematical Programming 154 (2015), 225-247, doi:10.1007/s10107-015-0900-7; arXiv:1309.2038v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: Theorem 3 restates, with credit to Ashwinkumar, the one-pass factor 2(k + sqrt(k(k - 1))) - 1 for linear weights on k matroids and adds a one-pass 4k-approximation for monotone submodular maximization under k-matroid intersection; not a dependency of the Lean proofs."
+  - title: "A (2+epsilon)-approximation for maximum weight matching in the semi-streaming model"
+    authors:
+      - "Ami Paz"
+      - "Gregory Schwartzman"
+    id: "https://doi.org/10.1137/1.9781611974782.140"
+    type: paper
+    location: "SODA 2017, pp. 2153-2161, doi:10.1137/1.9781611974782.140; arXiv:1702.04536v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: introduces the one-pass local-ratio stack framework for maximum weight matching in the semi-streaming model; not a dependency of the Lean proofs."
+  - title: "Streaming Submodular Matching Meets the Primal-Dual Method"
+    authors:
+      - "Roie Levin"
+      - "David Wajc"
+    id: "https://arxiv.org/abs/2008.10062"
+    type: paper
+    location: "arXiv:2008.10062v2 (2021)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: primal-dual marginal-weight and randomized sampling framework for streaming monotone b-matching (Theorem 4.5: 3 + 2*sqrt(2)) and ordinary matching (Theorems 1.2 and 5.2: 3 + 2*sqrt(2) monotone, 4 + 2*sqrt(3) non-monotone with b_v = 1); not a dependency of the Lean proofs."
+  - title: "Submodular Maximization with Cardinality Constraints"
+    authors:
+      - "Niv Buchbinder"
+      - "Moran Feldman"
+      - "Joseph Naor"
+      - "Roy Schwartz"
+    id: "https://doi.org/10.1137/1.9781611973402.106"
+    type: paper
+    location: "SODA 2014, pp. 1433-1452, doi:10.1137/1.9781611973402.106 (Lemma 2.2, reproduced as Garg-Jordan-Svensson Lemma 13 and Levin-Wajc Lemma 2.2)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (metadata/Crossref checked; Lemma 2.2 recalled via full-text OA copies of Garg-Jordan-Svensson and Levin-Wajc): establishes E[h(B)] >= (1 - p) h(empty) for nonnegative submodular h and random subsets with marginal probability at most p. The Lean proof by Abel summation specializes this to H on n independent Bernoulli(p) bits, normalized nonnegative submodular f and a fixed O. Memberships in H can be dependent. Marginals at most p outside O suffice for E[f(H ∪ O)] >= (1 - p) f(O)."
+  - title: "Semi-Streaming Algorithms for Hypergraph Matching"
+    authors:
+      - "Henrik Reinstaedtler"
+      - "S M Ferdous"
+      - "Alex Pothen"
+      - "Bora Ucar"
+      - "Christian Schulz"
+    id: "https://doi.org/10.4230/LIPIcs.ESA.2025.79"
+    type: paper
+    location: "ESA 2025, LIPIcs vol. 351, pp. 79:1-79:19, doi:10.4230/LIPIcs.ESA.2025.79; arXiv:2502.13636v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: extends the Paz-Schwartzman local-ratio stack framework to d-uniform hypergraph matching; not a dependency of the Lean proofs."
+  - title: "Polynomial Kernels with Reachability for Weighted d-Matroid Intersection"
+    authors:
+      - "C.-C. Huang"
+      - "N. Kakimura"
+      - "Y. Kobayashi"
+      - "T. Terao"
+    id: "https://arxiv.org/abs/2603.17345"
+    type: paper
+    location: "arXiv:2603.17345v1 (2026), doi:10.48550/arXiv.2603.17345"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: randomized reachable kernels for weighted d-matroid intersection with one arbitrary matroid and d-1 restricted ones (polynomial for simple partition, transversal, and polynomially coverable classes such as graphic and cographic; quasi-polynomial for laminar); not a dependency of the Lean proofs."
+  - title: "Horospherically Convex Optimization for Fractional Subspace Packing and Its Applications"
+    authors:
+      - "Hiroshi Hirai"
+    id: "https://arxiv.org/abs/2608.13972"
+    type: paper
+    location: "arXiv:2608.13972v1 (2026), Equation (1.1), p. 2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: semi-infinite LP relaxation for unweighted fractional subspace packing whose feasible region coincides identically with our weighted flat benchmark for subspace blocks; not a dependency of the Lean proofs."
+  - title: "An Algorithm for Weighted Fractional Matroid Matching"
+    authors:
+      - "Dion Gijswijt"
+      - "Gyula Pap"
+    id: "https://doi.org/10.1016/j.jctb.2013.05.004"
+    type: paper
+    location: "J. Combin. Theory Ser. B 103(4) (2013), 509-520, doi:10.1016/j.jctb.2013.05.004; arXiv:0806.1818v2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: offline polynomial-time algorithm for weighted fractional matroid matching under the Vande Vate flat-rank relaxation; not a dependency of the Lean proofs."
+  - title: "Algebraic Algorithms for Fractional Linear Matroid Parity via Non-Commutative Rank"
+    authors:
+      - "Taihei Oki"
+      - "Tasuku Soma"
+    id: "https://arxiv.org/abs/2207.07946"
+    type: paper
+    location: "arXiv:2207.07946v2 (2024)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: offline algebraic algorithms for unweighted and weighted fractional linear matroid parity; not a dependency of the Lean proofs."
+  - title: "Fractional Matroid Matchings"
+    authors:
+      - "John H. Vande Vate"
+    id: "https://doi.org/10.1016/0095-8956(92)90037-x"
+    type: paper
+    location: "J. Combin. Theory Ser. B 55 (1992), 133-145, doi:10.1016/0095-8956(92)90037-x"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (metadata/Crossref checked): original formulation of the fractional matroid matching polytope via flat-rank constraints; not a dependency of the Lean proofs."
+  - title: "Matroid Matching: The Power of Local Search"
+    authors:
+      - "Jon Lee"
+      - "Maxim Sviridenko"
+      - "Jan Vondrak"
+    id: "https://doi.org/10.1137/11083232x"
+    type: paper
+    location: "SIAM J. Comput. 42(1) (2013), 357-379, doi:10.1137/11083232x"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (metadata/Crossref checked): local-search approximation and higher-dimensional matroid d-parity relaxation context; not a dependency of the Lean proofs."
+  - title: "Buyback problem: approximate matroid intersection with cancellation costs"
+    authors:
+      - "Ashwinkumar B. V."
+    id: "https://arxiv.org/abs/1009.5037"
+    type: paper
+    location: "arXiv:1009.5037v2 (2010), doi:10.48550/arXiv.1009.5037"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: Theorem 1 at cancellation cost f = 0 gives the one-pass factor 2(k + sqrt(k(k - 1))) - 1 for linear weights on k matroids in adversarial order, and Section 4 proves a matching lower bound for online deterministic algorithms that maintain only a feasible solution; not a dependency of the Lean proofs."
+  - title: "Submodular maximization subject to matroid intersection on the fly"
+    authors:
+      - "Moran Feldman"
+      - "Ashkan Norouzi-Fard"
+      - "Ola Svensson"
+      - "Rico Zenklusen"
+    id: "https://arxiv.org/abs/2204.05154"
+    type: paper
+    location: "arXiv:2204.05154v1 (2022), doi:10.48550/arXiv.2204.05154"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source: Theorem 1.3 gives a one-pass (2 + O(epsilon))-approximation for submodular maximization under k matroids with space poly(k rho^k, epsilon^(-rho)), exponential in k and a rank parameter rho (the common rank when it is known in advance, Section 5 remark), below k + epsilon only for k >= 3 and small enough epsilon; not a dependency of the Lean proofs."
+  - title: "Semi-streaming algorithms for submodular maximization under random arrival order"
+    authors:
+      - "Niv Buchbinder"
+      - "Moran Feldman"
+      - "Siyue Liu"
+      - "Sherry Sarkar"
+    id: "https://arxiv.org/abs/2605.14296"
+    type: paper
+    location: "arXiv:2605.14296v1 (2026), doi:10.48550/arXiv.2605.14296"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (random arrival order): Proposition 1.3 and Corollary 1.4 give factor p + epsilon for linear weights on matroid p-parity when an exact offline step (exhaustive search in FPT time) follows the pass; not directly comparable with adversarial-order factors and not a dependency of the Lean proofs."
+  - title: "Leading constants for random-order submodular maximization over p-systems"
+    authors:
+      - "Vaneet Aggarwal"
+    id: "https://arxiv.org/abs/2612.12415"
+    type: paper
+    location: "arXiv:2612.12415v1 (2026), doi:10.48550/arXiv.2612.12415"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (random arrival order): Theorem 2 and Proposition 18 give factor p/(1 - e^(-p)) + epsilon for nonnegative linear objectives in O(r(1 + 1/epsilon)) words on bounded-exchange families, including matroid p-parity systems and intersections of p matroids, in time polynomial for fixed p with an exponent depending on p; not directly comparable with adversarial-order factors and not a dependency of the Lean proofs."
+
+related_formalizations: []
+
+status:
+  scope: "All 20 of 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries) are proved unconditionally in pure-kernel Lean 4 (v4.35.0 with targeted Mathlib imports; zero sorry, zero native_decide, zero external hypothesis structures, and standard axioms only in Solution.lean and the ModularFlatPacking library; Challenge.lean intentionally holds Palomar Comparator sorry placeholders). Supporting staircase-integral, adapted-basis, potential-function, fundamental-circuit, coin-cube, direct-sum, GJS Algorithm 2 stack-equivalence, and grouped-column linear-subspace lemmas are proved unconditionally and axiom-checked across the 239 explicitly listed declarations in ModularFlatPacking/Verify.lean."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the ModularFlatPacking library, plus Verify.lean axiom checks on the 239 explicitly listed declarations, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Session logs are omitted."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM and local machine"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical verification was performed by the Lean 4 kernel (lake build on Solution.lean and ModularFlatPacking, plus Verify.lean axiom checks; Challenge.lean retains Palomar Comparator sorry placeholders, and independent Palomar Comparator verification runs in the Palomar submission pipeline after submission)."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. Exact record-count storage bounds (<= r L after updates and <= r L + 1 on arrival) are formalized directly; internally dependent input column groups in conventional linear matroid parity are discarded before mapping retained independent groups to their spans; informal big-O RAM scratch-space remarks under abstract oracles are outside the mathematical theorem set."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked locally via ModularFlatPacking/Verify.lean across 239 explicitly listed declarations (all 20 compared statements plus 219 supporting library lemmas; Solution.lean re-exports ModularFlatPacking, and ModularFlatPacking/Sanity.lean is built separately with affirmative and negative definition tests and exact kernel-bound hypothesis-satisfiability witnesses; zero sorry outside Challenge.lean stubs, zero native_decide, standard axioms only). An automated statement-fidelity assessment mapped all 20 formal Lean statements against their informal statements, witness checks, and domain conventions. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ModularFlatPacking"
+  theorems:
+    - name: "reverseScan_guarantees"
+      informal: "C1 (Reverse scan): For any valid admission history H and any retained subsequence R, the reverse-scan output T is a packing with w(T) >= sum_{r in R} g_r."
+    - name: "unpruned_fractional_approximation"
+      informal: "C2 (Unpruned fractional bound): For any integers n, k >= 0, real alpha >= 1, finite stream of blocks with 1 <= rank(B_i) <= k, and any valid unpruned run (under local modularity on admitted blocks), every fractional packing x satisfies both the history certificate P <= alpha * W and the reverse-scan bound P <= alpha * k * w(T)."
+    - name: "conjecture23_fractional_bound"
+      informal: "C3 (Modular-flat factor-k existence): At alpha = 1, for every stream of modular flats with 1 <= rank(B_i) <= k, a valid unpruned run exists and yields a packing within factor k of every fractional packing x."
+    - name: "factor_k_sharp_linear_blocks"
+      informal: "C5 (Factor-k sharpness): For every k >= 1, any field K, and alpha >= 1, k + 1 unit-weight k-dimensional linear blocks in Fin (k * k) -> K have integral optimum exactly k (existence of a packing of weight k and upper bound k over all packings) while every saved-stack packing has weight at most 1."
+    - name: "pruned_fractional_approximation"
+      informal: "C6 (Exchange-chain pruning): For alpha > 1, L >= 1, q = alpha^(-L), and any valid pruned run, discarded mass satisfies W_del <= q W and storage is <= r L live records (<= r L + 1 on arrival) at every prefix, and every fractional packing x satisfies both the history certificate P <= alpha * W and P <= (alpha * k / (1 - q)) * w(T)."
+    - name: "pruning_mass_loss_sharp"
+      informal: "C7 (Mass-loss sharpness): For alpha > 1, L >= 1, and beta > alpha, the rank-1 geometric stream 1, beta, ..., beta^L admits every item with exact discarded mass fraction beta^(-L), and for every c < alpha^(-L) some beta' > alpha produces a valid pruned run with W_del > c W."
+    - name: "epsilon_approximation_parameters"
+      informal: "A4 ((k + epsilon) parameter corollary): For k >= 1 and epsilon > 0, taking alpha = 1 + epsilon / (2k) and L >= log(2(k + epsilon)/epsilon) / log alpha (L >= 1) gives alpha * k / (1 - alpha^(-L)) <= k + epsilon."
+    - name: "local_modularity_criterion"
+      informal: "C8 (Exact three-way local modularity criterion): For any finite-rank matroid M, any finite real-labeled prefix P, and any subset B of E_M, local modularity (forall t > 0, D(B, F_t) = rho(B cap F_t)) is equivalent both to existence of a nonincreasing-height basis summing to flatPrice and to existence of an ordered basis whose sequential insertion for every g > 0 gives nonincreasing labels and recomputed height sum equal to flatPrice."
+    - name: "submodular_monotone_approximation"
+      informal: "C9 (Monotone submodular extension): For normalized monotone nonnegative submodular f with f(∅) = 0, alpha > 1, optional pruning tailLen (q = 0 or alpha^(-L), C = 1 + k q / (1 - q)), and any valid deterministic run with local modularity and live-stack marginals, every packing O satisfies f O <= C * (alpha * k + alpha / (alpha - 1)) * f T."
+    - name: "submodular_general_approximation"
+      informal: "C10 (General nonnegative randomized submodular extension): For normalized nonnegative submodular f with f(∅) = 0, alpha > 1, p = 1 / (1 + alpha * k), optional pruning tailLen, and any causal randomized run on a fixed stream with pathwise local modularity, live-stack marginals and independent Bernoulli(p) sampling over Fin n -> Bool, every packing O satisfies f O <= (C / (1 - p)) * (alpha * k + alpha / (alpha - 1)) * E[f T]."
+    - name: "FiniteRankMatroid.packing_indicator_isFractionalPacking"
+      informal: "A1 (Fractional benchmark feasibility): Every valid packing indicator 1_I is a feasible fractional packing even for non-modular blocks."
+    - name: "FiniteRankMatroid.exists_adapted_basis"
+      informal: "A2 (Adapted basis existence): Every flat B admits a nonincreasing-height basis simultaneously forming a basis of B cap F_t at every positive level t > 0."
+    - name: "exists_prunedRun"
+      informal: "A3 (Pruned run existence): For every stream of modular flats, alpha > 1, and L >= 1, a valid exchange-chain pruned run exists."
+    - name: "uniform_3_4_nonmodular_boundary"
+      informal: "A5 (Non-modular boundary example): In U_{3,4}, flat {0, 1} against [(2, 1), (3, 1)] has flatPrice = 1 while both individual heights are 0, violating local modularity."
+    - name: "monotone_submodular_optimal_alpha"
+      informal: "A6 (Optimal monotone alpha): At alpha = 1 + 1 / sqrt(k), alpha * k + alpha / (alpha - 1) = k + 1 + 2 * sqrt(k), which is the global minimum over all alpha' > 1."
+    - name: "general_submodular_optimal_alpha"
+      informal: "A7 (Optimal general alpha): At alpha = 1 + sqrt(k + 1) / k and p = 1 / (1 + alpha * k), (1 / (1 - p)) * (alpha * k + alpha / (alpha - 1)) = k + 2 + 2 * sqrt(k + 1), which is the global minimum over all alpha' > 1."
+    - name: "kMatroidIntersection_conjecture23"
+      informal: "A8 (Direct-sum k-matroid intersection reduction): Via the direct sum of k local matroids at alpha = 1, an unpruned run outputs a simultaneously independent set within factor k of every direct-sum fractional packing."
+    - name: "gjsAlg2_stack_equivalence_and_conjecture23"
+      informal: "C4 (GJS Algorithm 2 stack equivalence and Conjecture 23 resolution): For every k >= 1, alpha, and valid direct-sum unpruned run on non-loop k-matroid intersection items (regardless of adapted-basis parallel representatives), saved IDs, component level flats, rank drops, and prices match Garg-Jordan-Svensson Algorithm 2 exactly; at alpha = 1, reverse-scan extraction from the Algorithm 2 stack yields a simultaneously independent set within factor k of every fractional k-matroid intersection vector."
+    - name: "linearSubspaceMatroid_submodule_isModularFlat"
+      informal: "A9 (Linear subspace modularity): Every linear subspace in Fin r -> K over any field K is a modular flat of linearSubspaceMatroid K r."
+    - name: "linearMatroidParity_grouped_columns_streaming"
+      informal: "A10 (Grouped-column linear matroid parity correspondence and streaming bounds): For internally independent nonempty column groups P_i (1 <= |P_i| <= k) in Fin r -> K over any field K, subspace packing, finrank(span(union P_i)) = sum |P_i|, and grouped-column linear independence AreGroupedColsIndep are equivalent, yielding unpruned factor-k and pruned factor-(k + epsilon) (<= r L live records, <= r L + 1 on arrival) streaming guarantees."

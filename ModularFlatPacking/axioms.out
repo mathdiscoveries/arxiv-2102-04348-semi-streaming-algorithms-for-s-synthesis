@@ -1,0 +1,301 @@
+'ModularFlatPacking.FiniteRankMatroid.adapted_basis_span_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.card_filter_le_rank_inter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.cl_eq_of_subset_of_rank_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.cl_idem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.cl_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.cl_union_cl_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.cl_union_cl_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.exists_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.exists_basis_extending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.exists_nested_basis_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.flatPrice_eq_stepIntegral_superset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.fractionalPacking_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.fundamentalCircuit_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.isBasis_cl_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.isFlat_cl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.isFlat_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.isIndep_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.isIndep_insert_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.isIndep_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.le_ptHeight_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.levelFlat_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.levelFlat_const_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.levelFlat_eq_cl_empty_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.levelFlat_mono_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.mem_levelFlat_iff_le_ptHeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.mem_levelFlat_ptHeight_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.not_mem_cl_empty_of_isIndep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.ptHeight_mono_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.ptHeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.ptHeight_zero_or_mem_ptLabels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_add_rank_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_cl_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_cl_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_empty_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_le_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_le_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_levelFlat_zero_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_mono_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rankDrop_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_biUnion_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_cl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_cl_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_insert_diminishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_insert_eq_of_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_insert_eq_or_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_insert_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_inter_le_rankDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_singleton_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_union_basis_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_union_biUnion_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_union_cl_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_union_finset_subset_cl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.rank_union_le_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.seqHeights_eq_ptHeights_of_nonincreasing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.seqInsert_of_adapted_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.subset_cl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.sum_ptHeight_eq_integral_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.sum_ptHeight_le_flatPrice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.FiniteRankMatroid.sum_rankDrop_le_of_isPacking' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.chainBatchStep_entries_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chainBatchStep_of_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chainPointStep_entries_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chainPointStep_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chainTelescoping_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chain_drop_label_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chain_dropped_gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.chain_entries_gain_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.cl_singleton_eq_of_mem_cl_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_coord_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_coord_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinExpect_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinProb_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coinProb_sum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.compSlice_matchoidItemFlat_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.conjecture23_fractional_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coordSubspace_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.coordSubspace_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSumMatroid_rank_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSumMatroid_rank_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSumMatroid_rank_finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSumMatroid_rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSumMatroid_rank_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSum_cl_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSum_isFlat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.directSum_rankDrop_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.epsilon_approximation_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.eq_of_nonneg_of_le_iff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.exists_chainPointStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.exists_prunedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.exists_unprunedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.factor_k_sharp_linear_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.finalCharge_ge_price_add_rank_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.flatPrice_le_finalCharge_of_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.fractional_charge_le_totalRankGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.fractional_sum_le_alpha_totalRankGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.fundamentalCircuit_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.fundamentalCircuit_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.general_submodular_optimal_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.insertLevel_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.isModularFlat_of_rank_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.isRetainedFromValid_of_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.isRetainedFromValid_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.isRetainedFromValid_prefix_drop_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.isValidHistory_of_unprunedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.kMatroidIntersection_conjecture23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.kMatroidIntersection_isFractionalPacking_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.levelFlat_liveRecords_eq_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.levelPts_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.levelPts_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.levelPts_const_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.levelPts_eq_empty_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.levelPts_mono_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.levelPts_recordPts_eq_take' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearIndependent_of_finrank_span_eq_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.linearMatroidParity_grouped_columns_streaming' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_cl_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_rank_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_rank_coordSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_rank_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_rank_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.list_getD_eq_getElem' depends on axioms: [propext]
+'ModularFlatPacking.list_packing_to_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.list_sum_eq_sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.liveRecordIds_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.liveRecordIds_insert_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.liveRecordIds_mono_batchStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.liveRecordIds_mono_pointStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.local_modularity_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.marginalJ_empty_ge_rank_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.marginalJ_eq_stepIntegral_sum_pointDelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.marginalJ_skip_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.matchoidItemFlat_isModularFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.matchoid_isPacking_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_cl_iff_fundamentalCircuit_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_cl_inter_of_isIndep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_flat_iff_of_mem_cl_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_insertLevel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_posLevels_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_ptLabels_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_recordBreakpoints_of_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_recordBreakpoints_of_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_recordPts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.mem_span_coordSet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.monotone_submodular_optimal_alpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.pointDelta_diminishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.pointDelta_empty_eq_one_on_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.pointDelta_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.posLevels_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.posLevels_insert_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.posLevels_insert_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.posLevels_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.posLevels_singleton_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.posLevels_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.potentialJ_empty_sub_sumMarginalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.potentialJ_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.potentialJ_take_sub_eq_sum_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.prunedRun_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.pruned_discarded_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.pruned_fractional_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.pruning_mass_loss_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.ptHeight_eq_min_circuit_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.ptLabels_subset_of_pts_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rankOneMatroid_rank_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rankOneMatroid_rank_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rankOneMatroid_rank_finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rankOneMatroid_rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rankOneMatroid_rank_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rankDrop_cl_singleton_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rank_integral_eq_totalRankGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rank_levelFlat_snoc_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rank_singleton_eq_one_of_not_mem_cl_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ModularFlatPacking.rank_union_basis_of_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.rank_union_take_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_basis_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_heights_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_heights_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_heights_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_labels_getD_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_labels_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_labels_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_labels_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.record_labels_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.reverseScanRev_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.reverseScan_guarantees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.sharpLinearBlock_idx0_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.sharpLinearBlock_idxRow_lt' depends on axioms: [propext, Quot.sound]
+'ModularFlatPacking.stackPts_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stackPts_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stackPts_sublist_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_insertLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_pos_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.staircaseSum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_eq_of_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_indicator_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_indicator_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_pos_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.stepIntegral_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.sublist_of_unprunedRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.submodularPathRun_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.submodular_expect_union_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.submodular_general_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.submodular_monotone_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.submodular_pathwise_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.submodular_union_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.sumMarginalGap_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.sumMarginalGap_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.totalRankGain_le_mul_recordGainSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.uniform34_rank_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.uniform34_rank_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.uniform34_rank_finite_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.uniform34_rank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.uniform34_rank_submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.uniform_3_4_nonmodular_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.unprunedRun_ids_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModularFlatPacking.unpruned_fractional_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]

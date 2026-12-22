@@ -1,0 +1,30 @@
+{
+  "schema": "comparator-roles/1",
+  "comparator": "comparator.json",
+  "roles_doc": {
+    "core": "ten core streaming approximation and structural theorems for packing modular flats (reverse scan, unpruned fractional bound, modular-flat Conjecture 23 bound, explicit GJS Algorithm 2 stack equivalence and Conjecture 23 resolution, factor-k linear-block sharpness, exchange-chain pruning, geometric mass-loss sharpness, three-way local modularity criterion, and monotone and randomized general nonnegative submodular extensions)",
+    "aux": "ten supporting propositions, lemmas, and corollaries (fractional benchmark feasibility of packing indicators, adapted-basis existence, pruned-run existence, (k + epsilon) parameter choice, U_{3,4} non-modular boundary counterexample, optimal submodular alpha identities, direct-sum k-matroid intersection reduction, linear subspace modularity, and grouped-column linear matroid parity streaming correspondence)"
+  },
+  "roles": {
+    "ModularFlatPacking.reverseScan_guarantees": "core",
+    "ModularFlatPacking.unpruned_fractional_approximation": "core",
+    "ModularFlatPacking.conjecture23_fractional_bound": "core",
+    "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "core",
+    "ModularFlatPacking.factor_k_sharp_linear_blocks": "core",
+    "ModularFlatPacking.pruned_fractional_approximation": "core",
+    "ModularFlatPacking.pruning_mass_loss_sharp": "core",
+    "ModularFlatPacking.local_modularity_criterion": "core",
+    "ModularFlatPacking.submodular_monotone_approximation": "core",
+    "ModularFlatPacking.submodular_general_approximation": "core",
+    "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "aux",
+    "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "aux",
+    "ModularFlatPacking.exists_prunedRun": "aux",
+    "ModularFlatPacking.epsilon_approximation_parameters": "aux",
+    "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "aux",
+    "ModularFlatPacking.monotone_submodular_optimal_alpha": "aux",
+    "ModularFlatPacking.general_submodular_optimal_alpha": "aux",
+    "ModularFlatPacking.kMatroidIntersection_conjecture23": "aux",
+    "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "aux",
+    "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "aux"
+  }
+}

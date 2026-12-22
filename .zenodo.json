@@ -1,0 +1,123 @@
+{
+  "title": "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Pure-kernel Lean 4 (v4.35.0) formalization of a sharp one-pass streaming algorithm for packing modular flats in arbitrary finite-rank matroids, resolving Conjecture 23 of Garg, Jordan, and Svensson (arXiv:2102.04348v1) via the saved stack of Algorithm 2 on loop-free direct sums, together with bounded-memory exchange-chain pruning (attaining k + epsilon in at most rL live records, rL + 1 on arrival), an exact three-way local modularity criterion (with U_{3,4} boundary example), deterministic monotone and randomized general bounds for normalized nonnegative submodular objectives (f(∅) = 0, alpha > 1, local modularity and live-stack marginals, with independent Bernoulli(p) sampling on a fixed stream and causal pre-coin states in the randomized case), and direct-sum (k-matroid intersection / matchoids) and grouped-column linear matroid parity (for internally independent input column groups over any field) reductions. All 20 of 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries) and the 239 explicitly listed declarations in ModularFlatPacking/Verify.lean are checked with zero sorry outside Challenge.lean stubs, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "https://orcid.org/0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "matroid theory",
+    "modular flats",
+    "linear matroid parity",
+    "k-matroid intersection",
+    "semi-streaming algorithms",
+    "submodular maximization"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2102.04348",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/s10107-022-01858-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00453-024-01272-x",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5075/epfl-thesis-9258",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10107-015-0900-7",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/1.9781611974782.140",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2008.10062",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.4230/LIPIcs.ESA.2025.79",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2603.17345",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.13972",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/j.jctb.2013.05.004",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2207.07946",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1016/0095-8956(92)90037-x",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/11083232x",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/1.9781611973402.106",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.48550/arXiv.1009.5037",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.48550/arXiv.2204.05154",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.48550/arXiv.2605.14296",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.48550/arXiv.2612.12415",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
