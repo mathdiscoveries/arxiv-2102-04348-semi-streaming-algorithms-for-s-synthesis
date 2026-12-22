@@ -190,7 +190,7 @@ sources:
     location: "arXiv:2204.05154v1 (2022), doi:10.48550/arXiv.2204.05154"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background source: Theorem 1.3 gives a one-pass (2 + O(epsilon))-approximation for submodular maximization under k matroids with space poly(k rho^k, epsilon^(-rho)), exponential in k and a rank parameter rho (the common rank when it is known in advance, Section 5 remark), below k + epsilon only for k >= 3 and small enough epsilon; not a dependency of the Lean proofs."
+    note: "Background source: Theorem 1.3 gives a one-pass (2 + O(epsilon))-approximation for submodular maximization under k matroids with space poly(k rho^k, epsilon^(-rho)), exponential in k and a rank parameter rho (the common rank when it is known in advance, Section 5 remark); rescaling its accuracy parameter beats any fixed k + epsilon for every k >= 2 at the cost of rank-exponential space, whereas our pruned bound uses linear-in-rank space O(r (k/epsilon) log(k/epsilon)); not a dependency of the Lean proofs."
   - title: "Semi-streaming algorithms for submodular maximization under random arrival order"
     authors:
       - "Niv Buchbinder"
