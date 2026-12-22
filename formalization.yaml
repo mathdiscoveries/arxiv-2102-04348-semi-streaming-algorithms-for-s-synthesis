@@ -18,12 +18,12 @@ sources:
   - title: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"
+    id: "https://doi.org/10.5281/zenodo.25531108"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"
+    location: "https://doi.org/10.5281/zenodo.25531108"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research destination formalizing all 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries): reverse-scan potential, unpruned fractional bound, modular-flat and explicit Algorithm 2 stack-equivalence resolution of Conjecture 23, factor-k and mass-loss sharpness, exchange-chain pruning and (k + epsilon) parameters, exact three-way local modularity criterion, monotone and randomized general bounds for normalized nonnegative submodular functions (f(∅) = 0, alpha > 1), and direct-sum / grouped-column linear matroid parity reductions. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research destination formalizing all 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries): reverse-scan potential, unpruned fractional bound, modular-flat and explicit Algorithm 2 stack-equivalence resolution of Conjecture 23, factor-k and mass-loss sharpness, exchange-chain pruning and (k + epsilon) parameters, exact three-way local modularity criterion, monotone and randomized general bounds for normalized nonnegative submodular functions (f(∅) = 0, alpha > 1), and direct-sum / grouped-column linear matroid parity reductions. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis."
   - title: "Semi-Streaming Algorithms for Submodular Matroid Intersection"
     authors:
       - "Paritosh Garg"

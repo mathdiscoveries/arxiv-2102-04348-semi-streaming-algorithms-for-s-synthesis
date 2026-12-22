@@ -20,6 +20,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25531108",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis",
       "relation": "isSupplementTo",
       "scheme": "url"
