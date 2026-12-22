@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "tcs",
-  "sources_sha256": "15971c1bcc7b82c98c6cf56f388b1870dee95454ea8ebb19f5557bf9c606fe7b",
+  "sources_sha256": "7bfe5eeb9b7749ff084ffd77e6a744efdd86b63eeec3eb24b3f647519040834d",
   "scope": {
     "note": "Mapped 20 of 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries) plus 22 Challenge.lean construction support lemmas, covering 42/42 declarations total. Challenge.lean intentionally holds 20 Palomar Comparator sorry placeholders. Solution.lean and the audited ModularFlatPacking library modules listed in ModularFlatPacking/Verify.lean (239 explicitly listed declarations) are sorry-free with zero native_decide and standard axioms only (propext, Classical.choice, Quot.sound). The exact discrete live-record counts are proved. Asymptotic big-O RAM scratch-space remarks and oracle implementation costs remain outside Lean. The Algorithm 2 comparison concerns the unpruned stack after loop removal. The grouped-column reduction assumes internally independent input groups. AI systems produced and checked the formalization. No human mathematician has yet refereed the proof."
   },
@@ -41,7 +41,7 @@
     },
     {
       "claim_id": "C4",
-      "informal_statement": "Explicit Garg–Jordan–Svensson Algorithm 2 stack equivalence and Conjecture 23 resolution: for every `alpha` and direct-sum unpruned run (regardless of adapted-basis parallel representatives), saved IDs, component level flats, rank drops, and prices match Algorithm 2 identically; at `alpha = 1`, reverse-scan extraction from the Algorithm 2 stack yields a simultaneously independent set within factor `k` of every fractional `k`-matroid intersection vector",
+      "informal_statement": "Explicit Garg\u2013Jordan\u2013Svensson Algorithm 2 stack equivalence and Conjecture 23 resolution: for every `alpha` and direct-sum unpruned run (regardless of adapted-basis parallel representatives), saved IDs, component level flats, rank drops, and prices match Algorithm 2 identically; at `alpha = 1`, running `reverseScan` on the saved records of an existential direct-sum run produces output IDs contained in the explicit Algorithm 2 stack that form a simultaneously independent set within factor `k` of every fractional `k`-matroid intersection vector",
       "is_main": true,
       "lean_theorem": "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23",
       "lean_statement_sha256": "55d45e5b890ed3ed7cd0cce2159423b781c055861cca868c84a9c3c20ced3ac9",
@@ -173,7 +173,7 @@
     },
     {
       "claim_id": "A6",
-      "informal_statement": "Monotone submodular optimal factor `k + 1 + 2 * sqrt(k)` at `alpha = 1 + 1 / sqrt(k)`",
+      "informal_statement": "Global minimum `k + 1 + 2 * sqrt(k)` of the unpruned monotone submodular coefficient `alpha * k + alpha / (alpha - 1)` over `alpha > 1`, attained at `alpha = 1 + 1 / sqrt(k)`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "lean_statement_sha256": "f864eaf360ee00d4236696bfba4e0df153248c9707290365b33edfd8e6b71331",
@@ -184,7 +184,7 @@
     },
     {
       "claim_id": "A7",
-      "informal_statement": "General nonnegative submodular optimal factor `k + 2 + 2 * sqrt(k + 1)` at `alpha = 1 + sqrt(k + 1) / k`",
+      "informal_statement": "Global minimum `k + 2 + 2 * sqrt(k + 1)` of the unpruned general nonnegative submodular coefficient `(1 / (1 - p)) * (alpha * k + alpha / (alpha - 1))` over `alpha > 1`, attained at `alpha = 1 + sqrt(k + 1) / k`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.general_submodular_optimal_alpha",
       "lean_statement_sha256": "2114d4d75fa89c610cb0381f3f166f0a8cfc7846dbbf8b9bb17c16ee96e332bb",
@@ -228,7 +228,7 @@
     },
     {
       "claim_id": "H1",
-      "informal_statement": "Uniform matroid `U_{3,4}` rank of the empty set is `0`: `min 3 |∅| = 0`",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank of the empty set is `0`: `min 3 |\u2205| = 0`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.uniform34_rank_empty",
       "lean_statement_sha256": "3d585e6e1b8f5b3e01e34ec90a8417287ec3f0970028c8e2570a7baa9170e518",
@@ -239,7 +239,7 @@
     },
     {
       "claim_id": "H2",
-      "informal_statement": "Uniform matroid `U_{3,4}` rank is monotone under subset inclusion `X ⊆ Y`",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank is monotone under subset inclusion `X \u2286 Y`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.uniform34_rank_mono",
       "lean_statement_sha256": "c164154e7621c797931fdf9c089a1f86dfac093ba46f29961cfb49bc4986b254",
@@ -250,7 +250,7 @@
     },
     {
       "claim_id": "H3",
-      "informal_statement": "Uniform matroid `U_{3,4}` rank is submodular for all subsets `X, Y ⊆ Fin 4`",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank is submodular for all subsets `X, Y \u2286 Fin 4`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.uniform34_rank_submod",
       "lean_statement_sha256": "ce02fb544539d97f517902279876c89bced54945a9901b830ee2fa10225ce4b2",
@@ -272,7 +272,7 @@
     },
     {
       "claim_id": "H5",
-      "informal_statement": "Uniform matroid `U_{3,4}` rank on any set `X ⊆ Fin 4` is attained by a finite subset `s ⊆ X`",
+      "informal_statement": "Uniform matroid `U_{3,4}` rank on any set `X \u2286 Fin 4` is attained by a finite subset `s \u2286 X`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.uniform34_rank_finite_witness",
       "lean_statement_sha256": "65b86e984fcb92c98ea2204de398a58fb03d27ca518fafaf2cc7faae127fabfe",
@@ -294,7 +294,7 @@
     },
     {
       "claim_id": "H7",
-      "informal_statement": "Rank-1 matroid on `Unit` has monotone rank under subset inclusion `X ⊆ Y`",
+      "informal_statement": "Rank-1 matroid on `Unit` has monotone rank under subset inclusion `X \u2286 Y`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_mono",
       "lean_statement_sha256": "6a0f1b61eed61573789e43584fe4f8637fcfa30c98078a76a4c56d5ac31a82cd",
@@ -305,7 +305,7 @@
     },
     {
       "claim_id": "H8",
-      "informal_statement": "Rank-1 matroid on `Unit` has submodular rank for all subsets `X, Y ⊆ Unit`",
+      "informal_statement": "Rank-1 matroid on `Unit` has submodular rank for all subsets `X, Y \u2286 Unit`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_submod",
       "lean_statement_sha256": "2b0189a76acdeeb2bc67bfde38ec244b416a5451be5e9a9d9a8e72491acea41a",
@@ -327,7 +327,7 @@
     },
     {
       "claim_id": "H10",
-      "informal_statement": "Rank-1 matroid on `Unit` attains its rank on any `X ⊆ Unit` via a finite subset `s ⊆ X`",
+      "informal_statement": "Rank-1 matroid on `Unit` attains its rank on any `X \u2286 Unit` via a finite subset `s \u2286 X`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.rankOneMatroid_rank_finite_witness",
       "lean_statement_sha256": "24313828322edcbe2593dc885ee5cd11a5e2aa71577c55af63d561b3227fae8e",
@@ -349,7 +349,7 @@
     },
     {
       "claim_id": "H12",
-      "informal_statement": "Direct-sum matroid over finite index type `J` has monotone rank under `X ⊆ Y`",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has monotone rank under `X \u2286 Y`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_mono",
       "lean_statement_sha256": "bf7a815c033897f853d1a783f3ecca743a29a9c7054d2d49cd98905fe49e7ebe",
@@ -360,7 +360,7 @@
     },
     {
       "claim_id": "H13",
-      "informal_statement": "Direct-sum matroid over finite index type `J` has submodular rank for all `X, Y ⊆ J × E`",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has submodular rank for all `X, Y \u2286 J \u00d7 E`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_submod",
       "lean_statement_sha256": "0ea829bfe801e54c360a0e51c5a9e4df022ec116bf50a9b71d114f6a49ba4e16",
@@ -371,7 +371,7 @@
     },
     {
       "claim_id": "H14",
-      "informal_statement": "Direct-sum matroid over finite index type `J` has rank at most `s.card` on any `s : Finset (J × E)`",
+      "informal_statement": "Direct-sum matroid over finite index type `J` has rank at most `s.card` on any `s : Finset (J \u00d7 E)`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_card_le",
       "lean_statement_sha256": "1edb7159dbb3e3f1ad4ee10ff219971d6f9ce9c293ea6323d5c007a2c40f8016",
@@ -382,7 +382,7 @@
     },
     {
       "claim_id": "H15",
-      "informal_statement": "Direct-sum matroid over finite index type `J` attains its rank on any `X ⊆ J × E` via a finite subset `s ⊆ X`",
+      "informal_statement": "Direct-sum matroid over finite index type `J` attains its rank on any `X \u2286 J \u00d7 E` via a finite subset `s \u2286 X`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.directSumMatroid_rank_finite_witness",
       "lean_statement_sha256": "b95db633e4cc0ab518827e701deff87f9d821dd055f3dbe037feb179f7287378",
@@ -393,7 +393,7 @@
     },
     {
       "claim_id": "H16",
-      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` has `finrank (span K ∅) = 0`",
+      "informal_statement": "Linear subspace matroid on `Fin r \u2192 K` over any field `K` has `finrank (span K \u2205) = 0`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_empty",
       "lean_statement_sha256": "f537f899a1e4d2c1032d3382b0f8f00c930a0817c2c4c298ae1a238ea4bf5dec",
@@ -404,7 +404,7 @@
     },
     {
       "claim_id": "H17",
-      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` has monotone `finrank (span K X)` under `X ⊆ Y`",
+      "informal_statement": "Linear subspace matroid on `Fin r \u2192 K` over any field `K` has monotone `finrank (span K X)` under `X \u2286 Y`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_mono",
       "lean_statement_sha256": "843c7a759275f689b7a2049a4bc4cce546715caf4e2bc56c2b76e4ddc23a07c9",
@@ -415,7 +415,7 @@
     },
     {
       "claim_id": "H18",
-      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` has submodular `finrank (span K ·)` for all `X, Y`",
+      "informal_statement": "Linear subspace matroid on `Fin r \u2192 K` over any field `K` has submodular `finrank (span K \u00b7)` for all `X, Y`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_submod",
       "lean_statement_sha256": "2a5258d3bca45c433f5f271f9675b47d2557a49026854dad2d7794e88773ad27",
@@ -426,7 +426,7 @@
     },
     {
       "claim_id": "H19",
-      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` satisfies `finrank (span K s) ≤ s.card` for finite `s`",
+      "informal_statement": "Linear subspace matroid on `Fin r \u2192 K` over any field `K` satisfies `finrank (span K s) \u2264 s.card` for finite `s`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_card_le",
       "lean_statement_sha256": "0deaf925d8bee11fcc2ddd88839478f66d18999caa0648df851ac0aecfc6e7a1",
@@ -437,7 +437,7 @@
     },
     {
       "claim_id": "H20",
-      "informal_statement": "Linear subspace matroid on `Fin r → K` over any field `K` attains `finrank (span K X)` on a finite subset `t ⊆ X`",
+      "informal_statement": "Linear subspace matroid on `Fin r \u2192 K` over any field `K` attains `finrank (span K X)` on a finite subset `t \u2286 X`",
       "is_main": false,
       "lean_theorem": "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness",
       "lean_statement_sha256": "d47e9dc3a42f1260a7070c960fbb643a81e489fedbdd754ba85804e0471d33f5",
@@ -474,7 +474,7 @@
       "declaration": "ModularFlatPacking.FiniteRankMatroid.rankDrop",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "Submodularity gives ρ(B∪F)+ρ(B∩F) ≤ ρ(B)+ρ(F). Dropping the nonnegative intersection term bounds the subtrahend, so natural subtraction is exact even for nonflats."
+      "justification": "Submodularity gives \u03c1(B\u222aF)+\u03c1(B\u2229F) \u2264 \u03c1(B)+\u03c1(F). Dropping the nonnegative intersection term bounds the subtrahend, so natural subtraction is exact even for nonflats."
     },
     {
       "declaration": "ModularFlatPacking.IsNonnegSubmodular",
@@ -486,145 +486,145 @@
       "declaration": "ModularFlatPacking.IsSubmodularPathRun",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The live marginal f(insert i S)−f(S) is real and may be negative. It is compared directly to the scaled price before admission."
+      "justification": "The live marginal f(insert i S)\u2212f(S) is real and may be negative. It is compared directly to the scaled price before admission."
     },
     {
       "declaration": "ModularFlatPacking.coinProb",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The complement is real. C10 gives p = 1/(1+αk) in (0,1) from α > 1 and k ≥ 1, so both Bernoulli weights are positive."
+      "justification": "The complement is real. C10 gives p = 1/(1+\u03b1k) in (0,1) from \u03b1 > 1 and k \u2265 1, so both Bernoulli weights are positive."
     },
     {
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "k ≥ 1 and ε > 0 give 2k > 0, α > 1 and log α > 0. For L ≥ 1, α^L > 1, so its inverse exists and 1−α^(−L) > 0."
+      "justification": "k \u2265 1 and \u03b5 > 0 give 2k > 0, \u03b1 > 1 and log \u03b1 > 0. For L \u2265 1, \u03b1^L > 1, so its inverse exists and 1\u2212\u03b1^(\u2212L) > 0."
     },
     {
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "kind": "junk_value_api",
       "status": "safe",
-      "justification": "The numerator uses log of 2+2k/ε > 2. The denominator uses log of 1+ε/(2k) > 0 because its argument exceeds one."
+      "justification": "The numerator uses log of 2+2k/\u03b5 > 2. The denominator uses log of 1+\u03b5/(2k) > 0 because its argument exceeds one."
     },
     {
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The difference is in ℝ. With ε > 0, k ≥ 1 and L ≥ 1 the inverse power lies strictly between zero and one."
+      "justification": "The difference is in \u211d. With \u03b5 > 0, k \u2265 1 and L \u2265 1 the inverse power lies strictly between zero and one."
     },
     {
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "k ≥ 1 permits division by k. Both the chosen α and competitors a exceed one, so a−1 > 0, 1+ak > 1 and 1−1/(1+ak) > 0."
+      "justification": "k \u2265 1 permits division by k. Both the chosen \u03b1 and competitors a exceed one, so a\u22121 > 0, 1+ak > 1 and 1\u22121/(1+ak) > 0."
     },
     {
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "kind": "junk_value_api",
       "status": "safe",
-      "justification": "The square root takes real k+1 ≥ 2. Its positivity also ensures the chosen α exceeds one."
+      "justification": "The square root takes real k+1 \u2265 2. Its positivity also ensures the chosen \u03b1 exceeds one."
     },
     {
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The differences a−1 and 1−p(a) are real and positive for the optimizer and each a > 1 since k ≥ 1."
+      "justification": "The differences a\u22121 and 1\u2212p(a) are real and positive for the optimizer and each a > 1 since k \u2265 1."
     },
     {
       "declaration": "ModularFlatPacking.gjsAlg2Step",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "w i−c is real. With α ≥ 1 the strict test and c ≥ 0 imply positive gain. For arbitrary α the equivalence assumes a valid run, whose admissions explicitly require positive gain."
+      "justification": "w i\u2212c is real. With \u03b1 \u2265 1 the strict test and c \u2265 0 imply positive gain. For arbitrary \u03b1 the equivalence assumes a valid run, whose admissions explicitly require positive gain."
     },
     {
       "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "The pruned branch assumes k ≥ 1 and ε > 0. Thus 2k and ε are positive divisors and log(1+ε/(2k)) is strictly positive. The unpruned comparison has no such division."
+      "justification": "The pruned branch assumes k \u2265 1 and \u03b5 > 0. Thus 2k and \u03b5 are positive divisors and log(1+\u03b5/(2k)) is strictly positive. The unpruned comparison has no such division."
     },
     {
       "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
       "kind": "junk_value_api",
       "status": "safe",
-      "justification": "Both logarithms are evaluated above one since 2(k+ε)/ε > 2 and α = 1+ε/(2k) > 1. No totalized log value is used."
+      "justification": "Both logarithms are evaluated above one since 2(k+\u03b5)/\u03b5 > 2 and \u03b1 = 1+\u03b5/(2k) > 1. No totalized log value is used."
     },
     {
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "k ≥ 1 gives √k > 0 and hence α−1 = 1/√k > 0. Every comparison threshold α′ satisfies α′−1 > 0 as well."
+      "justification": "k \u2265 1 gives \u221ak > 0 and hence \u03b1\u22121 = 1/\u221ak > 0. Every comparison threshold \u03b1\u2032 satisfies \u03b1\u2032\u22121 > 0 as well."
     },
     {
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "kind": "junk_value_api",
       "status": "safe",
-      "justification": "Real.sqrt receives a real cast of k ≥ 1, so the root is positive, including k = 1."
+      "justification": "Real.sqrt receives a real cast of k \u2265 1, so the root is positive, including k = 1."
     },
     {
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "Subtraction from each real threshold gives a positive difference by the formula for α and the strict bound on α′."
+      "justification": "Subtraction from each real threshold gives a positive difference by the formula for \u03b1 and the strict bound on \u03b1\u2032."
     },
     {
       "declaration": "ModularFlatPacking.optGainFactor",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "Without pruning q = 0. With pruning C9 and C10 impose α > 1 and L ≥ 1, so q = 1/α^L < 1. The helper alone does not enforce these guards."
+      "justification": "Without pruning q = 0. With pruning C9 and C10 impose \u03b1 > 1 and L \u2265 1, so q = 1/\u03b1^L < 1. The helper alone does not enforce these guards."
     },
     {
       "declaration": "ModularFlatPacking.optGainFactor",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The subtraction 1−q uses real q. In both approximation theorems the optional tail gives either zero loss or a strictly subunit inverse power."
+      "justification": "The subtraction 1\u2212q uses real q. In both approximation theorems the optional tail gives either zero loss or a strictly subunit inverse power."
     },
     {
       "declaration": "ModularFlatPacking.optLossCoeff",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "Only some L takes an inverse. The applications require α > 1 and L ≥ 1, giving α^L > 1. The none branch returns zero directly."
+      "justification": "Only some L takes an inverse. The applications require \u03b1 > 1 and L \u2265 1, giving \u03b1^L > 1. The none branch returns zero directly."
     },
     {
       "declaration": "ModularFlatPacking.pruned_fractional_approximation",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "The premises α > 1 and L ≥ 1 force α^L > 1 and its reciprocal below one. Both inversion and division by the retained fraction are legitimate."
+      "justification": "The premises \u03b1 > 1 and L \u2265 1 force \u03b1^L > 1 and its reciprocal below one. Both inversion and division by the retained fraction are legitimate."
     },
     {
       "declaration": "ModularFlatPacking.pruned_fractional_approximation",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The retained fraction is a real subtraction, strictly positive for the stated α and L. Natural record counts never enter this subtraction."
+      "justification": "The retained fraction is a real subtraction, strictly positive for the stated \u03b1 and L. Natural record counts never enter this subtraction."
     },
     {
       "declaration": "ModularFlatPacking.pruning_mass_loss_sharp",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "α > 1 and L ≥ 1 ensure a nonzero power in the inverse bound. Both β and the existential β′ exceed α, so the geometric total used for a ratio is positive."
+      "justification": "\u03b1 > 1 and L \u2265 1 ensure a nonzero power in the inverse bound. Both \u03b2 and the existential \u03b2\u2032 exceed \u03b1, so the geometric total used for a ratio is positive."
     },
     {
       "declaration": "ModularFlatPacking.submodular_general_approximation",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "With k ≥ 1 and α > 1, 1+αk > 1, p lies strictly between zero and one and α−1 > 0. The tail condition also makes 1−q positive in C."
+      "justification": "With k \u2265 1 and \u03b1 > 1, 1+\u03b1k > 1, p lies strictly between zero and one and \u03b1\u22121 > 0. The tail condition also makes 1\u2212q positive in C."
     },
     {
       "declaration": "ModularFlatPacking.submodular_general_approximation",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The factors use real differences 1−p and α−1. The chosen p is below one and the threshold is strictly above one."
+      "justification": "The factors use real differences 1\u2212p and \u03b1\u22121. The chosen p is below one and the threshold is strictly above one."
     },
     {
       "declaration": "ModularFlatPacking.submodular_monotone_approximation",
       "kind": "division_operator",
       "status": "safe",
-      "justification": "α > 1 makes the marginal coefficient denominator positive. In C the denominator is one without pruning and positive under the guarded length L ≥ 1 otherwise."
+      "justification": "\u03b1 > 1 makes the marginal coefficient denominator positive. In C the denominator is one without pruning and positive under the guarded length L \u2265 1 otherwise."
     },
     {
       "declaration": "ModularFlatPacking.submodular_monotone_approximation",
       "kind": "nat_truncating_sub",
       "status": "safe",
-      "justification": "The subtraction α−1 is real, and the strict threshold excludes equality. No truncation occurs in the multiplier."
+      "justification": "The subtraction \u03b1\u22121 is real, and the strict threshold excludes equality. No truncation occurs in the multiplier."
     }
   ],
   "domain_model_checks": [
@@ -779,7 +779,7 @@
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Real nonnegative variables are constrained for every flat by the specified rank drops. For positive-rank flat blocks the own-flat inequality implies x ≤ 1."
+      "notes": "Real nonnegative variables are constrained for every flat by the specified rank drops. For positive-rank flat blocks the own-flat inequality implies x \u2264 1."
     },
     {
       "decl": "ModularFlatPacking.IsMonotoneSetFn",
@@ -896,7 +896,7 @@
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "One factor p or 1−p for each arrival models independent bits. The empty product has mass one."
+      "notes": "One factor p or 1\u2212p for each arrival models independent bits. The empty product has mass one."
     },
     {
       "decl": "ModularFlatPacking.compSlice",
@@ -959,7 +959,7 @@
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "The strict comparison uses α times the sum, whereas all labels add the common unscaled gain w−c. At α = 1 and two components this is the printed stack update."
+      "notes": "The strict comparison uses \u03b1 times the sum, whereas all labels add the common unscaled gain w\u2212c. At \u03b1 = 1 and two components this is the printed stack update."
     },
     {
       "decl": "ModularFlatPacking.gjsCompPts",
@@ -1040,7 +1040,7 @@
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "The multiplier is 1+kq/(1−q), reducing to one without pruning. The legal tail range keeps the denominator positive."
+      "notes": "The multiplier is 1+kq/(1\u2212q), reducing to one without pruning. The legal tail range keeps the denominator positive."
     },
     {
       "decl": "ModularFlatPacking.optLiveRecords",
@@ -1058,7 +1058,7 @@
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
-      "notes": "Zero in the unpruned case and the reciprocal of α^L in the pruned case reproduce the specified loss coefficient."
+      "notes": "Zero in the unpruned case and the reciprocal of \u03b1^L in the pruned case reproduce the specified loss coefficient."
     },
     {
       "decl": "ModularFlatPacking.posLevels",

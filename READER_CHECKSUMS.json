@@ -643,7 +643,7 @@
       "path": "ModularFlatPacking/fidelity.json",
       "source_sha256": "4b5050be26fd0bb601a36b538483e3e343a98602693c88816ce36b749787cf4e",
       "source_lines": 1528,
-      "reader_sha256": "1dd62fe3d2ed0f9180be4b959ddfd24ef52bf45409b0143e7893ab8fdaae30f3",
+      "reader_sha256": "6c08133881cf98a1dbd24bc2b5df3d6dfe94a126f8d5d8020d8455d0ffe1c1ba",
       "reader_lines": 1263,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
@@ -651,7 +651,7 @@
       "path": "ModularFlatPacking/receipt.json",
       "source_sha256": "ac0f33b013cf3a670600604becfc48b097fb5704aa71e14cb7e3cc597a0408c8",
       "source_lines": 3967,
-      "reader_sha256": "e7138c4a1c166f4050fd3099f7f119e13fad11a4b80e55366525d8e8c27f61b2",
+      "reader_sha256": "0a3a2f8054e3a5d2bc49305cf1f59f92d07e929e38f5123ea4f275a890fd46a1",
       "reader_lines": 3340,
       "summary": "standalone reader metadata export"
     },
@@ -667,9 +667,116 @@
       "path": "formalization.yaml",
       "source_sha256": "245f3e85af32d424f9d379308a4fe319e77a9a4b2f308bc4e6e50822a27a6cf0",
       "source_lines": 289,
-      "reader_sha256": "eaa2dbb9dc3d7bee82333ca0f1b9ba7fa07c2524250c54f91dc76acf2bfc9b7e",
+      "reader_sha256": "1f63d25aaf1b354902eabf0407a4f7ac2c0914c2d8102c67bafcbf5f775b076c",
       "reader_lines": 289,
       "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ModularFlatPacking/LocalCriterion.lean",
+      "source_sha256": "c145605669aae6e89b9e1344c07fdf07022ace2fabdf85748fa52ee61f278dee",
+      "source_lines": 1081,
+      "reader_sha256": "554a247ff329646c7ed472e5e71c2365b7fcb389077abed614ccaa9465774c91",
+      "reader_lines": 1082,
+      "dossier_sha256": "c145605669aae6e89b9e1344c07fdf07022ace2fabdf85748fa52ee61f278dee",
+      "summary": "comment-only docstring clarification (local-modularity and t > 0 hypotheses)",
+      "dossier_code_sha256": "c794450b236e3a94b7d6f824ab52d3bc2508bfbf238b6c887133967d5b3bb6c4",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          360,
+          false,
+          "decl_doc"
+        ],
+        [
+          446,
+          false,
+          "decl_doc"
+        ],
+        [
+          515,
+          false,
+          "decl_doc"
+        ],
+        [
+          661,
+          false,
+          "decl_doc"
+        ],
+        [
+          832,
+          false,
+          "decl_doc"
+        ],
+        [
+          836,
+          false,
+          "decl_doc"
+        ]
+      ]
     }
   ]
 }
