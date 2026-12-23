@@ -24,8 +24,9 @@ import Mathlib.Tactic.Tauto
 
 Formalizes Section 4 of the proof:
 - **Unique fundamental circuit (`fundamentalCircuit`)** for any point `b ∈ M.cl I` over an
-  independent set `I`, with exact characterization `b ∈ M.cl S ↔ fundamentalCircuit M I b ⊆ S`,
-  exchange independence, and **level-closure preservation** under minimum-label tip replacement.
+  independent set `I`, with exact characterization `b ∈ M.cl S ↔ fundamentalCircuit M I b ⊆ S`
+  for every subset `S ⊆ I` (`mem_cl_iff_fundamentalCircuit_subset`), exchange independence, and
+  **level-closure preservation** under minimum-label tip replacement.
 - **Exchange-chain state (`ChainEntry`, `Chain`, `ChainState`)** and single-point / whole-record
   pruning updates preserving:
   1. Tip independence (`chains.length ≤ M.rank Set.univ`),

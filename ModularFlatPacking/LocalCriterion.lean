@@ -20,7 +20,9 @@ import Mathlib.Tactic.Ring
 Given a finite-rank matroid `M` and a finite positively-labeled prefix `P : List (α × ℝ)`:
 - Defines `ptLabels P`, `levelPts P t`, `levelFlat M P t`, `flatPrice M P B`, individual
   point height `ptHeight M P x`, and sequential insertion `seqInsertAux` / `seqHeights` / `seqLabels`.
-- Proves the adapted-basis existence and Equation `(1)`:
+- Proves adapted-basis existence and Equation `(1)` (`adapted_basis_span_iff`): for an adapted
+  basis `b` of `B` under local modularity (`∀ t > 0, M.rankDrop B (levelFlat M P t) = M.rank (B ∩ levelFlat M P t)`),
+  at every valid index `j < b.length` and positive threshold `t > 0`,
   `b[j] ∈ M.cl (levelFlat M P t ∪ {b[i] | i < j}) ↔ t ≤ ptHeight M P b[j]`.
 - Proves **Theorem 3 (`local_modularity_criterion`)**: exact three-way equivalence between:
   1. `∀ t > 0, M.rankDrop B (levelFlat M P t) = M.rank (B ∩ levelFlat M P t)`,
