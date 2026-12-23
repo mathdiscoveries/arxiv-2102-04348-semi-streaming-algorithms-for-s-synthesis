@@ -32,9 +32,9 @@ sources:
     id: "https://doi.org/10.1007/s10107-022-01858-9"
     type: paper
     location: "IPCO 2021 (LNCS 12707, pp. 208-222); Math. Program. 197 (2023), 967-990; arXiv:2102.04348v1 (Algorithms 2 and 5, Theorem 19 with O(delta) term, Proposition 21, and Conjecture 23 on p. 18)"
-    relationship: background
+    relationship: adapts
     author_endorsement: not-contacted
-    note: "Originating source posing Conjecture 23 (factor k) for k-matroid intersection and introducing Algorithms 2 and 5; not a dependency of the self-contained Lean proofs."
+    note: "Originating source posing Conjecture 23 (factor k) for k-matroid intersection and introducing Algorithms 2 and 5; Algorithm 2 is encoded in Lean for the compared stack-equivalence theorem while all Lean proofs remain self-contained."
   - title: "Semi-streaming Algorithms for Submodular Function Maximization Under b-Matching, Matroid, and Matchoid Constraints"
     authors:
       - "Chien-Chung Huang"
