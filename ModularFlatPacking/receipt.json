@@ -20,7 +20,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 421,
+      "line": 437,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.IsNonnegSubmodular",
       "snippet": "f (insert e B) - f B ≤ f (insert e A) - f A)",
@@ -31,7 +31,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 472,
+      "line": 488,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.IsSubmodularPathRun",
       "snippet": "let wi := f (insert i S) - f S",
@@ -42,7 +42,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 453,
+      "line": 469,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.coinProb",
       "snippet": "∏ i : Fin n, if ω i then p else 1 - p",
@@ -53,7 +53,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 791,
+      "line": 810,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "snippet": "let α : ℝ := 1 + ε / (2 * (k : ℝ))",
@@ -70,7 +70,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 794,
+      "line": 813,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "api": "Real.log",
@@ -85,7 +85,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 795,
+      "line": 814,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "snippet": "α * (k : ℝ) / (1 - (α ^ L)⁻¹) ≤ (k : ℝ) + ε",
@@ -96,7 +96,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 858,
+      "line": 877,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "snippet": "let α : ℝ := 1 + Real.sqrt ((k : ℝ) + 1) / (k : ℝ)",
@@ -111,7 +111,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 858,
+      "line": 877,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "api": "Real.sqrt",
@@ -126,7 +126,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 861,
+      "line": 880,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "snippet": "(1 / (1 - p)) * (α * (k : ℝ) + α / (α - 1)) = (k : ℝ) + 2 + 2 * Real.sqrt ((k : ℝ) + 1) ∧",
@@ -137,7 +137,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 572,
+      "line": 592,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.gjsAlg2Step",
       "snippet": "(S ++ [(i, fun j => a j + (w i - c))]) S",
@@ -148,7 +148,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 940,
+      "line": 959,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
       "snippet": "let α : ℝ := 1 + ε / (2 * (k : ℝ))",
@@ -163,7 +163,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 942,
+      "line": 961,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
       "api": "Real.log",
@@ -178,7 +178,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 834,
+      "line": 853,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "snippet": "let α : ℝ := 1 + 1 / Real.sqrt (k : ℝ)",
@@ -193,7 +193,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 834,
+      "line": 853,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "api": "Real.sqrt",
@@ -208,7 +208,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 836,
+      "line": 855,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "snippet": "α * (k : ℝ) + α / (α - 1) = (k : ℝ) + 1 + 2 * Real.sqrt (k : ℝ) ∧",
@@ -219,7 +219,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 449,
+      "line": 465,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.optGainFactor",
       "snippet": "1 + (k : ℝ) * q / (1 - q)",
@@ -234,7 +234,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 449,
+      "line": 465,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.optGainFactor",
       "snippet": "1 + (k : ℝ) * q / (1 - q)",
@@ -259,7 +259,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 788,
+      "line": 807,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.pruned_fractional_approximation",
       "snippet": "(α * (k : ℝ) / (1 - (α ^ L)⁻¹)) * ∑ e ∈ Tids, w e)",
@@ -276,7 +276,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 788,
+      "line": 807,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.pruned_fractional_approximation",
       "snippet": "(α * (k : ℝ) / (1 - (α ^ L)⁻¹)) * ∑ e ∈ Tids, w e)",
@@ -301,7 +301,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 849,
+      "line": 868,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.submodular_general_approximation",
       "snippet": "let p : ℝ := 1 / (1 + α * (k : ℝ))",
@@ -316,7 +316,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 855,
+      "line": 874,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.submodular_general_approximation",
       "snippet": "f O ≤ (C / (1 - p)) * (α * (k : ℝ) + α / (α - 1)) * coinExpect p (fun ω => f (Tids ω))",
@@ -327,7 +327,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 831,
+      "line": 850,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.submodular_monotone_approximation",
       "snippet": "f O ≤ C * (α * (k : ℝ) + α / (α - 1)) * f Tids",
@@ -342,7 +342,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 831,
+      "line": 850,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.submodular_monotone_approximation",
       "snippet": "f O ≤ C * (α * (k : ℝ) + α / (α - 1)) * f Tids",
@@ -373,14 +373,14 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ModularFlatPacking/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "bafcba5822652b2ca77ac64051d66530374f79c300150ce9dfcf317d64c69e56",
+  "sources_sha256": "932811ffa5d1141478067763c5f8d1aa29e52f82139c106a468a8597578888af",
   "per_file_sha256": {
     "ModularFlatPacking.lean": "eb287156d94a9220b796d7357d07b8d31db512b8b599cbe2789c877d905e3751",
-    "ModularFlatPacking/Chains.lean": "292bce26cb51d788a6e87b7020ebe44a875078a25709ceb66674569d5e0ef019",
+    "ModularFlatPacking/Chains.lean": "00975f59540465a24a6db97c7cd8c774897b9f092127a44dcc2eee7c6c24528b",
     "ModularFlatPacking/Defs.lean": "605ca9db12db1ee188c3ce361a3903c8d18fae4fda4deff58ca59db9dd0d6716",
-    "ModularFlatPacking/LocalCriterion.lean": "6421dc1618d04366012b1f7c4b6769522c7a9999a84fc7e4f471cf51c070f5f1",
+    "ModularFlatPacking/LocalCriterion.lean": "7e0cf6f4868720314245086a3da49b783317785673b43a296fd93ac44773539a",
     "ModularFlatPacking/Sanity.lean": "a95347c8092bce69c0e11db60ee493b8420f07d75292d6913f4df9e41dee0d75",
-    "ModularFlatPacking/ScopeAndSharpness.lean": "03b9b06f642ac2cd92e0cbd9a490f9ac1fad93cc738a106668770f3c42b27831",
+    "ModularFlatPacking/ScopeAndSharpness.lean": "6bec9784633a26c2415a8b76b9e6a2f76277ec58209ab8a93b9737fffef362bb",
     "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
     "ModularFlatPacking/StreamAndReverse.lean": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
     "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
@@ -389,10 +389,10 @@
   "inputs_sha256": {
     "ModularFlatPacking/Verify.lean": "ea83dfc6260083b975892eba2200c0d514425bea1933688c0f9d6e08e563cbe1",
     "ModularFlatPacking.lean": "eb287156d94a9220b796d7357d07b8d31db512b8b599cbe2789c877d905e3751",
-    "ModularFlatPacking/Chains.lean": "292bce26cb51d788a6e87b7020ebe44a875078a25709ceb66674569d5e0ef019",
+    "ModularFlatPacking/Chains.lean": "00975f59540465a24a6db97c7cd8c774897b9f092127a44dcc2eee7c6c24528b",
     "ModularFlatPacking/Defs.lean": "605ca9db12db1ee188c3ce361a3903c8d18fae4fda4deff58ca59db9dd0d6716",
-    "ModularFlatPacking/LocalCriterion.lean": "6421dc1618d04366012b1f7c4b6769522c7a9999a84fc7e4f471cf51c070f5f1",
-    "ModularFlatPacking/ScopeAndSharpness.lean": "03b9b06f642ac2cd92e0cbd9a490f9ac1fad93cc738a106668770f3c42b27831",
+    "ModularFlatPacking/LocalCriterion.lean": "7e0cf6f4868720314245086a3da49b783317785673b43a296fd93ac44773539a",
+    "ModularFlatPacking/ScopeAndSharpness.lean": "6bec9784633a26c2415a8b76b9e6a2f76277ec58209ab8a93b9737fffef362bb",
     "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
     "ModularFlatPacking/StreamAndReverse.lean": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
     "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
@@ -409,8 +409,8 @@
       "unclosed_string": false
     },
     "ModularFlatPacking/Chains.lean": {
-      "code_sha256": "b8386b020af249b3b7c4ad39e9339c0e2dd2c115d52d6b37c1623ee991dd9cc2",
-      "code_lines": 2186,
+      "code_sha256": "cfb643b70272773a8fc474ebb3b9725147d6b165015013eac4ab4a948493be8c",
+      "code_lines": 2174,
       "doc_slots": [
         [
           13,
@@ -588,12 +588,12 @@
           "decl_doc"
         ],
         [
-          1638,
+          1626,
           false,
           "decl_doc"
         ],
         [
-          1642,
+          1630,
           false,
           "decl_doc"
         ]
@@ -687,8 +687,8 @@
       "unclosed_string": false
     },
     "ModularFlatPacking/LocalCriterion.lean": {
-      "code_sha256": "c794450b236e3a94b7d6f824ab52d3bc2508bfbf238b6c887133967d5b3bb6c4",
-      "code_lines": 944,
+      "code_sha256": "bfbeaca4f5a730bc24969cd9128edc631f6bac53dfe381804118c9964895ab8b",
+      "code_lines": 951,
       "doc_slots": [
         [
           8,
@@ -776,12 +776,12 @@
           "decl_doc"
         ],
         [
-          832,
+          839,
           false,
           "decl_doc"
         ],
         [
-          836,
+          843,
           false,
           "decl_doc"
         ]
@@ -820,8 +820,8 @@
       "unclosed_string": false
     },
     "ModularFlatPacking/ScopeAndSharpness.lean": {
-      "code_sha256": "eb4614a15c84aadf94df0380cbc54ca1e4dba447fbf7ca070ff4b6e8a93b4c23",
-      "code_lines": 1605,
+      "code_sha256": "b0acde6dacb0070ab5cd4cf27974f43e36e7dcc9d7147592290ad42f26073e15",
+      "code_lines": 1559,
       "doc_slots": [
         [
           19,
@@ -839,112 +839,112 @@
           "decl_doc"
         ],
         [
-          103,
+          84,
           false,
           "decl_doc"
         ],
         [
-          108,
+          89,
           false,
           "decl_doc"
         ],
         [
-          112,
+          93,
           false,
           "decl_doc"
         ],
         [
-          199,
+          180,
           false,
           "decl_doc"
         ],
         [
-          256,
+          237,
           false,
           "decl_doc"
         ],
         [
-          336,
+          317,
           false,
           "decl_doc"
         ],
         [
-          367,
+          348,
           false,
           "decl_doc"
         ],
         [
-          370,
+          351,
           false,
           "decl_doc"
         ],
         [
-          377,
+          358,
           false,
           "decl_doc"
         ],
         [
-          530,
+          511,
           false,
           "decl_doc"
         ],
         [
-          866,
+          847,
           false,
           "mod_doc"
         ],
         [
-          948,
+          903,
           false,
           "decl_doc"
         ],
         [
-          975,
+          930,
           false,
           "decl_doc"
         ],
         [
-          1005,
+          960,
           false,
           "decl_doc"
         ],
         [
-          1009,
+          964,
           false,
           "decl_doc"
         ],
         [
-          1028,
+          983,
           false,
           "decl_doc"
         ],
         [
-          1078,
+          1033,
           false,
           "decl_doc"
         ],
         [
-          1080,
+          1035,
           false,
           "decl_doc"
         ],
         [
-          1130,
+          1085,
           false,
           "decl_doc"
         ],
         [
-          1324,
+          1279,
           false,
           "mod_doc"
         ],
         [
-          1335,
+          1289,
           false,
           "decl_doc"
         ],
         [
-          1347,
+          1301,
           false,
           "decl_doc"
         ]
@@ -1436,7 +1436,7 @@
     "errors": []
   },
   "declarations_verified": 239,
-  "axioms_stdout_sha256": "a89e7b430dfe1911b912f2d0af73f32c2545e2533cbd7aaa554de25172eb64ab",
+  "axioms_stdout_sha256": "2d00d831efec2a687e472704cc4382f0813afe23e39971d84e6ae2a36b3c3e66",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1802,9 +1802,9 @@
       "ModularFlatPacking.uniform34 (ModularFlatPacking.LocalCriterion)"
     ],
     "custom_definition_count": 118,
-    "spec_comparator_checked": 143,
-    "spec_comparator_theorems_checked": 42,
-    "spec_comparator_definitions_checked": 101,
+    "spec_comparator_checked": 148,
+    "spec_comparator_theorems_checked": 20,
+    "spec_comparator_definitions_checked": 128,
     "spec_mismatches": []
   },
   "kernel_fidelity": {

@@ -1787,25 +1787,13 @@ lemma rankOneMatroid_rank_submod :
       @ite ℕ Y.Nonempty (Classical.propDecidable _) 1 0 := by
   intro X Y
   by_cases hX : X.Nonempty <;> by_cases hY : Y.Nonempty
-  · simp only [hX, hY, ↓reduceIte]
-    have hU : (X ∪ Y).Nonempty := hX.mono Set.subset_union_left
-    simp only [hU, ↓reduceIte]
-    split_ifs <;> omega
-  · simp only [hX, hY, ↓reduceIte]
-    have hU : (X ∪ Y).Nonempty := hX.mono Set.subset_union_left
-    have hI : ¬ (X ∩ Y).Nonempty := fun h => hY (h.mono Set.inter_subset_right)
-    simp [hU, hI]
-  · simp only [hX, hY, ↓reduceIte]
-    have hU : (X ∪ Y).Nonempty := hY.mono Set.subset_union_right
-    have hI : ¬ (X ∩ Y).Nonempty := fun h => hX (h.mono Set.inter_subset_left)
-    simp [hU, hI]
-  · simp only [hX, hY, ↓reduceIte]
-    have hU : ¬ (X ∪ Y).Nonempty := by
-      rintro ⟨x, hx | hx⟩
-      · exact hX ⟨x, hx⟩
-      · exact hY ⟨x, hx⟩
-    have hI : ¬ (X ∩ Y).Nonempty := fun h => hX (h.mono Set.inter_subset_left)
-    simp [hU, hI]
+  · rw [if_pos hX, if_pos hY, if_pos (hX.mono Set.subset_union_left)]
+    by_cases hI : (X ∩ Y).Nonempty
+    · rw [if_pos hI]
+    · rw [if_neg hI]; exact Nat.le_succ 1
+  · rw [if_pos hX, if_neg hY, if_pos (hX.mono Set.subset_union_left), if_neg (fun h => hY (h.mono Set.inter_subset_right))]
+  · rw [if_neg hX, if_pos hY, if_pos (hY.mono Set.subset_union_right), if_neg (fun h => hX (h.mono Set.inter_subset_left))]
+  · rw [if_neg hX, if_neg hY, if_neg (fun h => h.elim fun x hx => hx.elim (fun h1 => hX ⟨x, h1⟩) (fun h2 => hY ⟨x, h2⟩)), if_neg (fun h => hX (h.mono Set.inter_subset_left))]
 
 lemma rankOneMatroid_rank_card_le :
     ∀ s : Finset Unit,

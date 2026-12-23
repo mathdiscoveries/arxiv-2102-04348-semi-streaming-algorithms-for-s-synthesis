@@ -153,16 +153,17 @@ def IsAdaptedBasis {α : Type*} (M : FiniteRankMatroid α) (P : List (α × ℝ)
         (@List.toFinset α (Classical.decEq α) b))
 
 lemma uniform34_rank_empty :
-    min 3 (@Finset.filter (Fin 4) (fun z => z ∈ (∅ : Set (Fin 4))) (fun _ => Classical.propDecidable _) Finset.univ).card = 0 := by simp
+    min 3 (@Finset.filter (Fin 4) (fun z => z ∈ (∅ : Set (Fin 4))) (fun _ => Classical.propDecidable _) Finset.univ).card = 0 := by
+  have h : @Finset.filter (Fin 4) (fun z => z ∈ (∅ : Set (Fin 4))) (fun _ => Classical.propDecidable _) Finset.univ = ∅ :=
+    @Finset.filter_false_of_mem _ _ (fun _ => Classical.propDecidable _) Finset.univ (fun _ _ => Set.notMem_empty _)
+  rw [h, Finset.card_empty, Nat.min_zero]
 lemma uniform34_rank_mono :
     ∀ ⦃X Y : Set (Fin 4)⦄, X ⊆ Y →
       min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X) (fun _ => Classical.propDecidable _) Finset.univ).card ≤
-      min 3 (@Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ).card := by
-  intro X Y hXY
-  have hle : (@Finset.filter (Fin 4) (fun z => z ∈ X) (fun _ => Classical.propDecidable _) Finset.univ).card ≤
-      (@Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ).card :=
-    Finset.card_le_card (fun z hz => by simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hz ⊢; exact hXY hz)
-  omega
+      min 3 (@Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ).card :=
+  fun _ _ hXY => min_le_min_left 3 (Finset.card_le_card (fun z hz =>
+    (@Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)).mpr
+      ⟨Finset.mem_univ z, hXY ((@Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)).mp hz).2⟩))
 lemma uniform34_rank_submod :
     ∀ X Y : Set (Fin 4),
       min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∪ Y) (fun _ => Classical.propDecidable _) Finset.univ).card +
@@ -172,16 +173,28 @@ lemma uniform34_rank_submod :
   intro X Y
   let sX := @Finset.filter (Fin 4) (fun z => z ∈ X) (fun _ => Classical.propDecidable _) Finset.univ
   let sY := @Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ
-  have hu : @Finset.filter (Fin 4) (fun z => z ∈ X ∪ Y) (fun _ => Classical.propDecidable _) Finset.univ = sX ∪ sY := by ext z; simp [sX, sY]
-  have hi : @Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ = sX ∩ sY := by ext z; simp [sX, sY]
+  have hu : @Finset.filter (Fin 4) (fun z => z ∈ X ∪ Y) (fun _ => Classical.propDecidable _) Finset.univ = sX ∪ sY := by
+    apply Finset.ext; intro z
+    rw [Finset.mem_union, @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)]
+    exact ⟨fun h => h.2.elim (fun hx => Or.inl ⟨h.1, hx⟩) (fun hy => Or.inr ⟨h.1, hy⟩), fun h => h.elim (fun hx => ⟨hx.1, Or.inl hx.2⟩) (fun hy => ⟨hy.1, Or.inr hy.2⟩)⟩
+  have hi : @Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ = sX ∩ sY := by
+    apply Finset.ext; intro z
+    rw [Finset.mem_inter, @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)]
+    exact ⟨fun h => ⟨⟨h.1, h.2.1⟩, ⟨h.1, h.2.2⟩⟩, fun h => ⟨h.1.1, ⟨h.1.2, h.2.2⟩⟩⟩
   change min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∪ Y) (fun _ => Classical.propDecidable _) Finset.univ).card +
-    min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ).card ≤
-    min 3 sX.card + min 3 sY.card
-  rw [hu, hi]
-  have hcard := Finset.card_union_add_card_inter sX sY
+    min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ).card ≤ min 3 sX.card + min 3 sY.card
+  rw [hu, hi]; have hcard := Finset.card_union_add_card_inter sX sY
   have h1 : (sX ∩ sY).card ≤ sX.card := Finset.card_le_card Finset.inter_subset_left
   have h2 : (sX ∩ sY).card ≤ sY.card := Finset.card_le_card Finset.inter_subset_right
-  omega
+  rcases Nat.le_total 3 sX.card with ha | ha <;> rcases Nat.le_total 3 sY.card with hb | hb
+  · rw [Nat.min_eq_left ha, Nat.min_eq_left hb]; exact Nat.add_le_add (Nat.min_le_left _ _) (Nat.min_le_left _ _)
+  · rw [Nat.min_eq_left ha, Nat.min_eq_right hb]; exact Nat.add_le_add (Nat.min_le_left _ _) (Nat.le_trans (Nat.min_le_right _ _) h2)
+  · rw [Nat.min_eq_right ha, Nat.min_eq_left hb, Nat.add_comm sX.card 3]; exact Nat.add_le_add (Nat.min_le_left _ _) (Nat.le_trans (Nat.min_le_right _ _) h1)
+  · rw [Nat.min_eq_right ha, Nat.min_eq_right hb, ← hcard]; exact Nat.add_le_add (Nat.min_le_right _ _) (Nat.min_le_right _ _)
 lemma uniform34_rank_card_le :
     ∀ s : Finset (Fin 4),
       min 3 (@Finset.filter (Fin 4) (fun z => z ∈ (s : Set (Fin 4))) (fun _ => Classical.propDecidable _) Finset.univ).card ≤ s.card := by
@@ -385,12 +398,15 @@ lemma rankOneMatroid_rank_submod :
       @ite ℕ (X ∩ Y).Nonempty (Classical.propDecidable _) 1 0 ≤
       @ite ℕ X.Nonempty (Classical.propDecidable _) 1 0 +
       @ite ℕ Y.Nonempty (Classical.propDecidable _) 1 0 := by
-  intro X Y; by_cases hX : X.Nonempty <;> by_cases hY : Y.Nonempty
-  · simp only [hX, hY, ↓reduceIte]; have hU : (X ∪ Y).Nonempty := hX.mono Set.subset_union_left; simp only [hU, ↓reduceIte]; split_ifs <;> omega
-  · simp only [hX, hY, ↓reduceIte]; have hU : (X ∪ Y).Nonempty := hX.mono Set.subset_union_left; have hI : ¬ (X ∩ Y).Nonempty := fun h => hY (h.mono Set.inter_subset_right); simp [hU, hI]
-  · simp only [hX, hY, ↓reduceIte]; have hU : (X ∪ Y).Nonempty := hY.mono Set.subset_union_right; have hI : ¬ (X ∩ Y).Nonempty := fun h => hX (h.mono Set.inter_subset_left); simp [hU, hI]
-  · simp only [hX, hY, ↓reduceIte]; have hU : ¬ (X ∪ Y).Nonempty := by rintro ⟨x, hx | hx⟩; exact hX ⟨x, hx⟩; exact hY ⟨x, hx⟩
-    have hI : ¬ (X ∩ Y).Nonempty := fun h => hX (h.mono Set.inter_subset_left); simp [hU, hI]
+  intro X Y
+  by_cases hX : X.Nonempty <;> by_cases hY : Y.Nonempty
+  · rw [if_pos hX, if_pos hY, if_pos (hX.mono Set.subset_union_left)]
+    by_cases hI : (X ∩ Y).Nonempty
+    · rw [if_pos hI]
+    · rw [if_neg hI]; exact Nat.le_succ 1
+  · rw [if_pos hX, if_neg hY, if_pos (hX.mono Set.subset_union_left), if_neg (fun h => hY (h.mono Set.inter_subset_right))]
+  · rw [if_neg hX, if_pos hY, if_pos (hY.mono Set.subset_union_right), if_neg (fun h => hX (h.mono Set.inter_subset_left))]
+  · rw [if_neg hX, if_neg hY, if_neg (fun h => h.elim fun x hx => hx.elim (fun h1 => hX ⟨x, h1⟩) (fun h2 => hY ⟨x, h2⟩)), if_neg (fun h => hX (h.mono Set.inter_subset_left))]
 lemma rankOneMatroid_rank_card_le :
     ∀ s : Finset Unit,
       @ite ℕ (s : Set Unit).Nonempty (Classical.propDecidable _) 1 0 ≤ s.card := by
@@ -521,14 +537,17 @@ lemma directSumMatroid_rank_card_le {J E : Type*} [Fintype J] (M : J → FiniteR
   have hle : ∀ j : J, (M j).rank (compSlice (s : Set (J × E)) j) ≤ (s.filter (fun p => p.1 = j)).card := by
     intro j; let sj : Finset E := (s.filter (fun p => p.1 = j)).image Prod.snd
     have hEq : compSlice (s : Set (J × E)) j = (sj : Set E) := by
-      ext x; simp only [compSlice, Set.mem_ofPred_eq, Finset.mem_coe, sj, Finset.mem_image, Finset.mem_filter]
-      exact ⟨fun hx => ⟨(j, x), ⟨hx, rfl⟩, rfl⟩, fun ⟨⟨_, _⟩, ⟨hm, rfl⟩, rfl⟩ => hm⟩
+      apply Set.ext; intro x; change (j, x) ∈ s ↔ x ∈ sj; rw [Finset.mem_image]
+      exact ⟨fun hx => ⟨(j, x), Finset.mem_filter.mpr ⟨hx, rfl⟩, rfl⟩,
+        fun h => by rcases h with ⟨p, hp, hpx⟩; have hp' := Finset.mem_filter.mp hp; exact ((Prod.ext hp'.2 hpx : p = (j, x))) ▸ hp'.1⟩
     rw [hEq]; exact le_trans ((M j).rank_card_le sj) Finset.card_image_le
   calc ∑ j : J, (M j).rank (compSlice (s : Set (J × E)) j)
       ≤ ∑ j : J, (s.filter (fun p => p.1 = j)).card := Finset.sum_le_sum (fun j _ => hle j)
     _ = s.card := by
         rw [← Finset.card_biUnion]
-        · congr 1; ext p; simp
+        · congr 1; apply Finset.ext; intro p; rw [Finset.mem_biUnion]
+          exact ⟨fun h => by rcases h with ⟨j, _, hj⟩; exact (Finset.mem_filter.mp hj).1,
+            fun hp => ⟨p.1, Finset.mem_univ p.1, Finset.mem_filter.mpr ⟨hp, rfl⟩⟩⟩
         · intro j₁ _ j₂ _ hne; change Disjoint _ _; rw [Finset.disjoint_left]
           intro p hp1 hp2; exact hne ((Finset.mem_filter.mp hp1).2.symm.trans (Finset.mem_filter.mp hp2).2)
 lemma directSumMatroid_rank_finite_witness {J E : Type*} [Fintype J] (M : J → FiniteRankMatroid E) :
@@ -538,11 +557,12 @@ lemma directSumMatroid_rank_finite_witness {J E : Type*} [Fintype J] (M : J → 
   choose s hs_sub hs_rk using fun j => (M j).rank_finite_witness (compSlice X j)
   let W : Finset (J × E) := Finset.univ.biUnion (fun j => (s j).image (fun x => (j, x)))
   refine ⟨W, fun p hp => ?_, Finset.sum_congr rfl (fun j _ => ?_)⟩
-  · simp only [W, Finset.mem_coe, Finset.mem_biUnion, Finset.mem_univ, true_and, Finset.mem_image] at hp
-    obtain ⟨j, x, hx, rfl⟩ := hp; exact hs_sub j hx
+  · rcases Finset.mem_biUnion.mp (Finset.mem_coe.mp hp) with ⟨j, _, hj⟩
+    rcases Finset.mem_image.mp hj with ⟨x, hx, hpx⟩; exact hpx ▸ hs_sub j (Finset.mem_coe.mpr hx)
   · have hslice : compSlice (W : Set (J × E)) j = (s j : Set E) := by
-      ext x; simp only [compSlice, Set.mem_ofPred_eq, Finset.mem_coe, W, Finset.mem_biUnion, Finset.mem_univ, true_and, Finset.mem_image, Prod.mk.injEq]
-      exact ⟨fun ⟨_, _, hx', rfl, rfl⟩ => hx', fun hx => ⟨j, x, hx, rfl, rfl⟩⟩
+      apply Set.ext; intro x; change (j, x) ∈ W ↔ x ∈ s j; rw [Finset.mem_biUnion]
+      exact ⟨fun h => by rcases h with ⟨j', _, hj'⟩; rcases Finset.mem_image.mp hj' with ⟨x', hx', hpair⟩; have hj_eq : j' = j := congrArg Prod.fst hpair; have hx_eq : x' = x := congrArg Prod.snd hpair; subst hj_eq; subst hx_eq; exact hx',
+        fun hx => ⟨j, Finset.mem_univ j, Finset.mem_image.mpr ⟨x, hx, rfl⟩⟩⟩
     rw [hslice, hs_rk j]
 
 /-- Direct sum of a finite family of finite-rank matroids `M : J → FiniteRankMatroid E`. -/
@@ -590,15 +610,15 @@ lemma linearSubspaceMatroid_rank_submod (K : Type*) [Field K] (r : ℕ) :
     ∀ X Y : Set (Fin r → K),
       Module.finrank K (Submodule.span K (X ∪ Y)) + Module.finrank K (Submodule.span K (X ∩ Y)) ≤
       Module.finrank K (Submodule.span K X) + Module.finrank K (Submodule.span K Y) := by
-  intro X Y
-  have hsup := Submodule.finrank_sup_add_finrank_inf_eq (Submodule.span K X) (Submodule.span K Y)
-  have hu : Submodule.span K (X ∪ Y) = Submodule.span K X ⊔ Submodule.span K Y := Submodule.span_union X Y
-  have hi : Submodule.span K (X ∩ Y) ≤ Submodule.span K X ⊓ Submodule.span K Y :=
-    le_inf (Submodule.span_mono Set.inter_subset_left) (Submodule.span_mono Set.inter_subset_right)
-  have hmono := Submodule.finrank_mono hi; rw [hu]; omega
+  intro X Y; rw [Submodule.span_union]
+  exact Nat.le_trans (Nat.add_le_add_left (Submodule.finrank_mono
+    (le_inf (Submodule.span_mono Set.inter_subset_left) (Submodule.span_mono Set.inter_subset_right))) _)
+    (Submodule.finrank_sup_add_finrank_inf_eq _ _).le
 lemma linearSubspaceMatroid_rank_card_le (K : Type*) [Field K] (r : ℕ) :
-    ∀ s : Finset (Fin r → K), Module.finrank K (Submodule.span K (s : Set (Fin r → K))) ≤ s.card :=
-  fun s => by simpa using finrank_span_le_card (R := K) (s : Set (Fin r → K))
+    ∀ s : Finset (Fin r → K), Module.finrank K (Submodule.span K (s : Set (Fin r → K))) ≤ s.card := by
+  intro s; have h := finrank_span_le_card (R := K) (s : Set (Fin r → K))
+  have hs : (s : Set (Fin r → K)).toFinset = s := Finset.ext (fun _ => Set.mem_toFinset)
+  rw [hs] at h; exact h
 lemma linearSubspaceMatroid_rank_finite_witness (K : Type*) [Field K] (r : ℕ) :
     ∀ X : Set (Fin r → K), ∃ t : Finset (Fin r → K), (t : Set (Fin r → K)) ⊆ X ∧
       Module.finrank K (Submodule.span K (t : Set (Fin r → K))) =
@@ -607,34 +627,34 @@ lemma linearSubspaceMatroid_rank_finite_witness (K : Type*) [Field K] (r : ℕ) 
   suffices ∀ (d : ℕ) (s : Finset (Fin r → K)), (s : Set (Fin r → K)) ⊆ X →
       Module.finrank K (Submodule.span K X) - Module.finrank K (Submodule.span K (s : Set (Fin r → K))) = d →
       ∃ t : Finset (Fin r → K), (t : Set (Fin r → K)) ⊆ X ∧
-        Module.finrank K (Submodule.span K (t : Set (Fin r → K))) = Module.finrank K (Submodule.span K X) from
-    this (Module.finrank K (Submodule.span K X)) ∅ (by simp) (by
-      have hbot : Submodule.span K ((∅ : Finset (Fin r → K)) : Set (Fin r → K)) = ⊥ := by simp
-      rw [hbot, finrank_bot K (Fin r → K), Nat.sub_zero])
+        Module.finrank K (Submodule.span K (t : Set (Fin r → K))) = Module.finrank K (Submodule.span K X) by
+    refine this (Module.finrank K (Submodule.span K X)) ∅ (by rw [Finset.coe_empty]; exact Set.empty_subset X) ?_
+    rw [Finset.coe_empty, Submodule.span_empty, finrank_bot K (Fin r → K), Nat.sub_zero]
   intro d; induction d with
-  | zero => intro s hs hd; have hle := Submodule.finrank_mono (R := K) (Submodule.span_mono (R := K) hs); exact ⟨s, hs, by omega⟩
+  | zero => intro s hs hd; exact ⟨s, hs, Nat.le_antisymm (Submodule.finrank_mono (R := K) (Submodule.span_mono (R := K) hs)) (Nat.sub_eq_zero_iff_le.mp hd)⟩
   | succ d ih =>
     intro s hs hd
-    have hlt : Module.finrank K (Submodule.span K (s : Set (Fin r → K))) < Module.finrank K (Submodule.span K X) := by
-      have hle := Submodule.finrank_mono (R := K) (Submodule.span_mono (R := K) hs); omega
+    have hlt : Module.finrank K (Submodule.span K (s : Set (Fin r → K))) < Module.finrank K (Submodule.span K X) :=
+      Nat.lt_of_le_of_ne (Submodule.finrank_mono (R := K) (Submodule.span_mono (R := K) hs)) (fun heq => Nat.succ_ne_zero d (hd.symm.trans (heq ▸ Nat.sub_self _)))
     have hex : ∃ v ∈ X, v ∉ Submodule.span K (s : Set (Fin r → K)) := by
-      by_contra hno; push Not at hno
-      have hfl := Submodule.finrank_mono (R := K) (Submodule.span_le.mpr hno); omega
-    obtain ⟨v, hvX, hvn⟩ := hex
+      apply Classical.byContradiction; intro hno
+      exact Nat.not_lt_of_ge (Submodule.finrank_mono (R := K) (Submodule.span_le.mpr (fun v hvX => Classical.byContradiction (fun hvn => hno ⟨v, hvX, hvn⟩)))) hlt
+    rcases hex with ⟨v, hvX, hvn⟩
     have hsub' : ((insert v s : Finset (Fin r → K)) : Set (Fin r → K)) ⊆ X := by rw [Finset.coe_insert]; exact Set.insert_subset hvX hs
     have hstrict : Submodule.span K (s : Set (Fin r → K)) < Submodule.span K ((insert v s : Finset (Fin r → K)) : Set (Fin r → K)) :=
       lt_of_le_of_ne (Submodule.span_mono (by rw [Finset.coe_insert]; exact Set.subset_insert _ _))
-        (fun heq => hvn (heq ▸ Submodule.subset_span (by simp)))
-    have hlt_rk := Submodule.finrank_lt_finrank_of_lt hstrict
-    have hle_X := Submodule.finrank_mono (R := K) (Submodule.span_mono (R := K) hsub')
+        (fun heq => hvn (heq ▸ Submodule.subset_span (Finset.mem_coe.mpr (Finset.mem_insert_self v s))))
     have hle_succ : Module.finrank K (Submodule.span K ((insert v s : Finset (Fin r → K)) : Set (Fin r → K))) ≤
         Module.finrank K (Submodule.span K (s : Set (Fin r → K))) + 1 := by
       rw [Finset.coe_insert, Set.insert_eq, Submodule.span_union]
       have hsup := Submodule.finrank_sup_add_finrank_inf_eq (Submodule.span K ({v} : Set (Fin r → K))) (Submodule.span K (s : Set (Fin r → K)))
       have hv1 : Module.finrank K (Submodule.span K ({v} : Set (Fin r → K))) ≤ 1 := by
-        have h := finrank_span_le_card (R := K) ({v} : Set (Fin r → K)); simp only [Set.toFinset_singleton, Finset.card_singleton] at h; exact h
-      omega
-    exact ih (insert v s) hsub' (by omega)
+        have h := finrank_span_le_card (R := K) ({v} : Set (Fin r → K)); rw [Set.toFinset_singleton, Finset.card_singleton] at h; exact h
+      exact Nat.le_trans (Nat.le_add_right _ _) ((hsup.le.trans (Nat.add_le_add_right hv1 _)).trans (Nat.add_comm 1 _).le)
+    have heq_rk : Module.finrank K (Submodule.span K ((insert v s : Finset (Fin r → K)) : Set (Fin r → K))) =
+        Module.finrank K (Submodule.span K (s : Set (Fin r → K))) + 1 :=
+      Nat.le_antisymm hle_succ (Submodule.finrank_lt_finrank_of_lt hstrict)
+    exact ih (insert v s) hsub' (by rw [heq_rk, ← Nat.sub_sub, hd, Nat.succ_sub_one])
 
 /-- Linear matroid on all vectors of `Fin r → K` over any field `K`. -/
 noncomputable def linearSubspaceMatroid (K : Type*) [Field K] (r : ℕ) :
@@ -657,10 +677,9 @@ lemma sharpLinearBlock_idx0_lt {k : ℕ} (a : Fin k) : a.val * k < k * k := by
 
 lemma sharpLinearBlock_idxRow_lt {k j : ℕ} (i : Fin (k + 1)) (hi : i.val = j + 1) (b : Fin k) :
     j * k + b.val < k * k := by
-  have hj' : j + 1 ≤ k := Nat.le_of_lt_succ (by have := i.isLt; omega)
-  have hb : b.val < k := b.isLt
+  have hj' : j + 1 ≤ k := Nat.le_of_lt_succ (hi ▸ i.isLt)
   have h1 : j * k + b.val < (j + 1) * k := by
-    rw [Nat.add_mul, Nat.one_mul]; omega
+    rw [Nat.add_mul, Nat.one_mul]; exact Nat.add_lt_add_left b.isLt (j * k)
   exact lt_of_lt_of_le h1 (Nat.mul_le_mul_right k hj')
 
 /-- The `k + 1` unit-weight `k`-dimensional linear blocks in `Fin (k * k) → K`. -/

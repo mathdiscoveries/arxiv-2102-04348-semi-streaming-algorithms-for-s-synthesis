@@ -907,20 +907,17 @@ theorem local_modularity_criterion
 
 lemma uniform34_rank_empty :
     min 3 (@Finset.filter (Fin 4) (fun z => z ∈ (∅ : Set (Fin 4))) (fun _ => Classical.propDecidable _) Finset.univ).card = 0 := by
-  simp
+  have h : @Finset.filter (Fin 4) (fun z => z ∈ (∅ : Set (Fin 4))) (fun _ => Classical.propDecidable _) Finset.univ = ∅ :=
+    @Finset.filter_false_of_mem _ _ (fun _ => Classical.propDecidable _) Finset.univ (fun _ _ => Set.notMem_empty _)
+  rw [h, Finset.card_empty, Nat.min_zero]
 
 lemma uniform34_rank_mono :
     ∀ ⦃X Y : Set (Fin 4)⦄, X ⊆ Y →
       min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X) (fun _ => Classical.propDecidable _) Finset.univ).card ≤
-      min 3 (@Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ).card := by
-  intro X Y hXY
-  have hle : (@Finset.filter (Fin 4) (fun z => z ∈ X) (fun _ => Classical.propDecidable _) Finset.univ).card ≤
-      (@Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ).card := by
-    apply Finset.card_le_card
-    intro z hz
-    simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hz ⊢
-    exact hXY hz
-  omega
+      min 3 (@Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ).card :=
+  fun _ _ hXY => min_le_min_left 3 (Finset.card_le_card (fun z hz =>
+    (@Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)).mpr
+      ⟨Finset.mem_univ z, hXY ((@Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)).mp hz).2⟩))
 
 lemma uniform34_rank_submod :
     ∀ X Y : Set (Fin 4),
@@ -932,17 +929,27 @@ lemma uniform34_rank_submod :
   let sX := @Finset.filter (Fin 4) (fun z => z ∈ X) (fun _ => Classical.propDecidable _) Finset.univ
   let sY := @Finset.filter (Fin 4) (fun z => z ∈ Y) (fun _ => Classical.propDecidable _) Finset.univ
   have hu : @Finset.filter (Fin 4) (fun z => z ∈ X ∪ Y) (fun _ => Classical.propDecidable _) Finset.univ = sX ∪ sY := by
-    ext z; simp [sX, sY]
+    apply Finset.ext; intro z
+    rw [Finset.mem_union, @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)]
+    exact ⟨fun h => h.2.elim (fun hx => Or.inl ⟨h.1, hx⟩) (fun hy => Or.inr ⟨h.1, hy⟩), fun h => h.elim (fun hx => ⟨hx.1, Or.inl hx.2⟩) (fun hy => ⟨hy.1, Or.inr hy.2⟩)⟩
   have hi : @Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ = sX ∩ sY := by
-    ext z; simp [sX, sY]
+    apply Finset.ext; intro z
+    rw [Finset.mem_inter, @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _),
+        @Finset.mem_filter _ _ (fun _ => Classical.propDecidable _)]
+    exact ⟨fun h => ⟨⟨h.1, h.2.1⟩, ⟨h.1, h.2.2⟩⟩, fun h => ⟨h.1.1, ⟨h.1.2, h.2.2⟩⟩⟩
   change min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∪ Y) (fun _ => Classical.propDecidable _) Finset.univ).card +
-    min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ).card ≤
-    min 3 sX.card + min 3 sY.card
-  rw [hu, hi]
-  have hcard := Finset.card_union_add_card_inter sX sY
+    min 3 (@Finset.filter (Fin 4) (fun z => z ∈ X ∩ Y) (fun _ => Classical.propDecidable _) Finset.univ).card ≤ min 3 sX.card + min 3 sY.card
+  rw [hu, hi]; have hcard := Finset.card_union_add_card_inter sX sY
   have h1 : (sX ∩ sY).card ≤ sX.card := Finset.card_le_card Finset.inter_subset_left
   have h2 : (sX ∩ sY).card ≤ sY.card := Finset.card_le_card Finset.inter_subset_right
-  omega
+  rcases Nat.le_total 3 sX.card with ha | ha <;> rcases Nat.le_total 3 sY.card with hb | hb
+  · rw [Nat.min_eq_left ha, Nat.min_eq_left hb]; exact Nat.add_le_add (Nat.min_le_left _ _) (Nat.min_le_left _ _)
+  · rw [Nat.min_eq_left ha, Nat.min_eq_right hb]; exact Nat.add_le_add (Nat.min_le_left _ _) (Nat.le_trans (Nat.min_le_right _ _) h2)
+  · rw [Nat.min_eq_right ha, Nat.min_eq_left hb, Nat.add_comm sX.card 3]; exact Nat.add_le_add (Nat.min_le_left _ _) (Nat.le_trans (Nat.min_le_right _ _) h1)
+  · rw [Nat.min_eq_right ha, Nat.min_eq_right hb, ← hcard]; exact Nat.add_le_add (Nat.min_le_right _ _) (Nat.min_le_right _ _)
 
 lemma uniform34_rank_card_le :
     ∀ s : Finset (Fin 4),
