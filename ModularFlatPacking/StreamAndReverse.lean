@@ -35,8 +35,10 @@ Formalizes Sections 2 and 3 of the proof:
   constructs a deterministic valid unpruned run when every arriving flat is globally modular.
 - **Compared Theorem 1 (`unpruned_fractional_approximation`):**
   for any supplied valid unpruned run, proves `P ≤ α k w(T)` without pruning, and at `α = 1`
-  (combined with `exists_unprunedRun` under global modularity) gives the resolution of
-  Conjecture 23 of Garg, Jordan & Svensson (`conjecture23_fractional_bound`).
+  (combined with `exists_unprunedRun` under global modularity) gives the modular-flat factor-`k`
+  fractional bound (`conjecture23_fractional_bound`; the identification with the original
+  Garg, Jordan & Svensson Algorithm 2 stack on loop-free `k`-matroid intersection streams is
+  established in `ScopeAndSharpness.lean` by `gjsAlg2_stack_equivalence_and_conjecture23`).
 -/
 
 @[expose] public section
@@ -1583,7 +1585,7 @@ theorem unpruned_fractional_approximation
         mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_left hgain_le_T hk_nn) (by linarith)
     _ = α * (k : ℝ) * recordWeightSum T := by ring
 
-/-- **Resolution of Conjecture 23 of Garg, Jordan & Svensson (`arXiv:2102.04348v1`):**
+/-- **Modular-flat factor-`k` fractional bound at `α = 1` (paired with `gjsAlg2_stack_equivalence_and_conjecture23` in `ScopeAndSharpness.lean` for the loop-free Algorithm 2 stack of Conjecture 23, `arXiv:2102.04348v1`):**
     At `α = 1`, for every finite stream of modular flats `B : Fin n → Set E` of rank
     `1 ≤ ρ(B_i) ≤ k`, a valid unpruned run exists and its reverse-scan output yields a packing
     `Tids` within factor `k` of EVERY feasible fractional packing `x`. -/

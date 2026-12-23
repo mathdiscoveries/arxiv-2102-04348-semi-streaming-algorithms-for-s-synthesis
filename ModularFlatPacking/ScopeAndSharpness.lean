@@ -602,7 +602,7 @@ lemma kMatroidIntersection_isFractionalPacking_iff {E : Type*} {n k : ℕ}
             ((∑ j : Fin k, (M j).rank (compSlice G j) : ℕ) : ℝ)
           rw [Nat.cast_sum]
 
-/-- **Garg–Jordan–Svensson Algorithm 2 Stack Equivalence and Conjecture 23 Resolution:**
+/-- **Garg–Jordan–Svensson Algorithm 2 Stack Equivalence and Loop-Free Conjecture 23 Guarantee:**
     For any `k ≥ 1` finite-rank matroids `M : Fin k → FiniteRankMatroid E` and any stream of
     non-loop items `elem : Fin n → E` with weights `w : Fin n → ℝ`:
     1. For EVERY threshold `α : ℝ` and EVERY valid direct-sum unpruned run `hist` on the item flats

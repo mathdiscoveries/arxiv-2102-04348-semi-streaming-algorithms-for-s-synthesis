@@ -32,7 +32,7 @@ import Mathlib.Tactic.Tauto
 # Challenge Specification (`ModularFlatPacking`)
 
 Palomar Comparator specification for *A sharp one-pass bound for packing modular flats and linear
-matroid parity* (resolving Conjecture 23 of Garg, Jordan & Svensson, `arXiv:2102.04348v1`).
+matroid parity* (establishing the loop-free stack guarantee for Conjecture 23 of Garg, Jordan & Svensson, `arXiv:2102.04348v1`, via `gjsAlg2_stack_equivalence_and_conjecture23`).
 Contains the definitions needed by the 20 compared statements and their signatures. The
 proofs of these statements (10 core and 10 auxiliary) appear in `Solution.lean` and the
 `ModularFlatPacking` library. Only the theorem proofs have `sorry` placeholders here.
