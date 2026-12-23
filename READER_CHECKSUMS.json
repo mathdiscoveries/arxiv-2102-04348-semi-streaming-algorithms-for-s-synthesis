@@ -11,18 +11,230 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "ModularFlatPacking/StreamAndReverse.lean",
+      "source_sha256": "feb50ca412463dbe1d6a3b9596a434d2d25cfa585400db0f30a05061f6bae2ad",
+      "source_lines": 1608,
+      "reader_sha256": "feb50ca412463dbe1d6a3b9596a434d2d25cfa585400db0f30a05061f6bae2ad",
+      "reader_lines": 1608,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
+      "dossier_code_sha256": "09812d151137a2a6110b07da199253f656deac4dad9078005c4e4df692833395",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          236,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          442,
+          false,
+          "decl_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          600,
+          false,
+          "decl_doc"
+        ],
+        [
+          638,
+          false,
+          "decl_doc"
+        ],
+        [
+          656,
+          false,
+          "decl_doc"
+        ],
+        [
+          661,
+          false,
+          "decl_doc"
+        ],
+        [
+          685,
+          false,
+          "mod_doc"
+        ],
+        [
+          685,
+          false,
+          "decl_doc"
+        ],
+        [
+          747,
+          false,
+          "decl_doc"
+        ],
+        [
+          979,
+          false,
+          "decl_doc"
+        ],
+        [
+          1013,
+          false,
+          "decl_doc"
+        ],
+        [
+          1121,
+          false,
+          "decl_doc"
+        ],
+        [
+          1124,
+          false,
+          "decl_doc"
+        ],
+        [
+          1158,
+          false,
+          "decl_doc"
+        ],
+        [
+          1288,
+          false,
+          "decl_doc"
+        ],
+        [
+          1302,
+          false,
+          "decl_doc"
+        ],
+        [
+          1352,
+          false,
+          "decl_doc"
+        ],
+        [
+          1393,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "ModularFlatPacking/fidelity.json",
-      "source_sha256": "ab1e952ea7f1e091e5354685795091a02b8b6081198c158a2c1015f814f43a72",
+      "source_sha256": "0abdbf291f3a6719f2558ef5a50c01b18adfec288a7c8e893666ff9c6f097b15",
       "source_lines": 1329,
-      "reader_sha256": "8e51937f233b65b3d9ea94c588031234309ff2b7f94c7d6ba1eb47819c457f5d",
+      "reader_sha256": "22dc2df4215c92fea8334f7cef71919931bac9ae8c860c2c00e97ae54e7aac75",
       "reader_lines": 1266,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "ModularFlatPacking/receipt.json",
-      "source_sha256": "32eac0429627f823580150296410f8ba85f1580bc595bf3776ee3fe23f9b334b",
-      "source_lines": 3949,
-      "reader_sha256": "25d45007d0258c6f72ac28bbdf2ff9759537df08b772599938e1969750cb66ec",
+      "source_sha256": "187143b5a55c816a7e8d7648a5383b2bfcf7ada4d228f4652f1afe51e663c803",
+      "source_lines": 3961,
+      "reader_sha256": "918f5f2fe31c812e5ccd941b3460ed5c2c2cb9e146615bf0ca83a6887a43c1a5",
       "reader_lines": 3335,
       "summary": "standalone reader metadata export"
     },

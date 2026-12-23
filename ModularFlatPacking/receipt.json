@@ -373,7 +373,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ModularFlatPacking/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "932811ffa5d1141478067763c5f8d1aa29e52f82139c106a468a8597578888af",
+  "sources_sha256": "416fb9959c79bd473e858ae621f6f0023940a7f92e5b6c7ea773fc0edddb1f1d",
   "per_file_sha256": {
     "ModularFlatPacking.lean": "eb287156d94a9220b796d7357d07b8d31db512b8b599cbe2789c877d905e3751",
     "ModularFlatPacking/Chains.lean": "00975f59540465a24a6db97c7cd8c774897b9f092127a44dcc2eee7c6c24528b",
@@ -382,7 +382,7 @@
     "ModularFlatPacking/Sanity.lean": "a95347c8092bce69c0e11db60ee493b8420f07d75292d6913f4df9e41dee0d75",
     "ModularFlatPacking/ScopeAndSharpness.lean": "6bec9784633a26c2415a8b76b9e6a2f76277ec58209ab8a93b9737fffef362bb",
     "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
-    "ModularFlatPacking/StreamAndReverse.lean": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
+    "ModularFlatPacking/StreamAndReverse.lean": "feb50ca412463dbe1d6a3b9596a434d2d25cfa585400db0f30a05061f6bae2ad",
     "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
     "ModularFlatPacking/Verify.lean": "ea83dfc6260083b975892eba2200c0d514425bea1933688c0f9d6e08e563cbe1"
   },
@@ -394,7 +394,7 @@
     "ModularFlatPacking/LocalCriterion.lean": "7e0cf6f4868720314245086a3da49b783317785673b43a296fd93ac44773539a",
     "ModularFlatPacking/ScopeAndSharpness.lean": "6bec9784633a26c2415a8b76b9e6a2f76277ec58209ab8a93b9737fffef362bb",
     "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
-    "ModularFlatPacking/StreamAndReverse.lean": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
+    "ModularFlatPacking/StreamAndReverse.lean": "feb50ca412463dbe1d6a3b9596a434d2d25cfa585400db0f30a05061f6bae2ad",
     "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "1317b8598a6640f32a6fc905e83dcd74c5a2f25fb3685f6b7cfb9822a93337df"

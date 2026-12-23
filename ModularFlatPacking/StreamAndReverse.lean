@@ -31,8 +31,11 @@ Formalizes Sections 2 and 3 of the proof:
   proves packing feasibility (`reverseScan_isPacking`), **Equation `(4)`**
   (`potentialJ_take_sub_eq_sum_labels`), and the potential guarantee
   `w(T) ≥ ∑_{r ∈ R} r.gain` (`reverseScan_weight_ge_sum_gains`).
+- **Existence of valid runs (`exists_unprunedRun`):**
+  constructs a deterministic valid unpruned run when every arriving flat is globally modular.
 - **Compared Theorem 1 (`unpruned_fractional_approximation`):**
-  existence of valid runs, `P ≤ α k w(T)` without pruning, and at `α = 1` the resolution of
+  for any supplied valid unpruned run, proves `P ≤ α k w(T)` without pruning, and at `α = 1`
+  (combined with `exists_unprunedRun` under global modularity) gives the resolution of
   Conjecture 23 of Garg, Jordan & Svensson (`conjecture23_fractional_bound`).
 -/
 
@@ -786,8 +789,7 @@ private noncomputable def buildUnprunedHist {n : ℕ} (B : Fin n → Set E) (w :
   | k + 1, hk =>
       unprunedStepFn M B w α ⟨k, Nat.lt_of_succ_le hk⟩ (buildUnprunedHist B w α k (Nat.le_of_lt hk))
 
-/-- Existence of a deterministic unpruned run whenever every arriving flat is locally modular
-    (in particular, whenever every arriving flat is globally modular!). -/
+/-- Existence of a deterministic unpruned run whenever every arriving flat is globally modular. -/
 theorem exists_unprunedRun {n : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ) (hα : 1 ≤ α)
     (hmod : ∀ i : Fin n, M.IsModularFlat (B i)) :
     ∃ hist : Fin (n + 1) → List (SavedRecord E (Fin n)), IsUnprunedRun M B w α hist := by
