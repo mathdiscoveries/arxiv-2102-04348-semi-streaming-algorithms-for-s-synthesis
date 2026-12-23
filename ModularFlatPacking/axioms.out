@@ -257,7 +257,7 @@
 'ModularFlatPacking.reverseScanRev_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ModularFlatPacking.reverseScan_guarantees' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ModularFlatPacking.sharpLinearBlock_idx0_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ModularFlatPacking.sharpLinearBlock_idxRow_lt' depends on axioms: [propext, Quot.sound]
+'ModularFlatPacking.sharpLinearBlock_idxRow_lt' depends on axioms: [propext]
 'ModularFlatPacking.stackPts_append' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ModularFlatPacking.stackPts_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ModularFlatPacking.stackPts_sublist_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

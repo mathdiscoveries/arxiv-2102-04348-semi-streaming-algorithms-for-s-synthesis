@@ -7,7 +7,7 @@
     "specification_definitions": 128,
     "compared_theorems": 20,
     "supporting": 219,
-    "note": "Verify queries 239 distinct theorem or lemma names (20 comparator targets in comparator.json plus 219 supporting results). The kernel comparison covers those 20 comparator theorems (plus 22 internal construction obligations) and 101 definition comparisons. The 69 project-local model declarations and generated helpers do not each have standalone axiom queries."
+    "note": "Verify queries 239 distinct theorem or lemma names (20 comparator targets in comparator.json plus 219 supporting results). The kernel comparison checks 148 specification declarations: those 20 comparator theorems (type equality) and 128 non-target specification definitions, generated helpers, and the 22 internal construction lemmas (full kernel-definition equality, 0 mismatches). The 69 project-local model declarations and generated helpers do not each have standalone axiom queries."
   },
   "claims": [
     {

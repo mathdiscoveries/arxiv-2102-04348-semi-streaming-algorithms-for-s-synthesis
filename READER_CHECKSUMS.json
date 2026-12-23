@@ -12,15 +12,15 @@
     },
     {
       "path": "ModularFlatPacking/fidelity.json",
-      "source_sha256": "0a668708785419412ecdb0e08ec8cfd019f7de6bc77adc5b5c925b62cfd2231a",
+      "source_sha256": "9325ddf162544b419d899d44fb49e7c320e1f55973d02fd8a326669781fae390",
       "source_lines": 1329,
-      "reader_sha256": "e9648ee7b39571180a31c443b96465a321f44661d8a6b3bf8fa1cc0bb607f572",
+      "reader_sha256": "e2ca12d733120f8d2889adcefdb71fdee48026fcc74fce228d34141d57c85ece",
       "reader_lines": 1266,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "ModularFlatPacking/receipt.json",
-      "source_sha256": "f67b73f6a7805cd84d3e7fff3d4f340b4b5359dbd086fb7dfe2dd4e1355eda59",
+      "source_sha256": "18bf40f173d9b1f09c0f5ca2a78fa177c0af93324ac3791377cfb5681e2641ec",
       "source_lines": 3949,
       "reader_sha256": "25d45007d0258c6f72ac28bbdf2ff9759537df08b772599938e1969750cb66ec",
       "reader_lines": 3335,
