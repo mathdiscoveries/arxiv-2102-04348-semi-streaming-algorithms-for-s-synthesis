@@ -3,7 +3,7 @@
 Pure-kernel Lean 4 (`v4.35.0`, targeted Mathlib imports) formalization of a sharp one-pass
 streaming algorithm for packing modular flats in finite-rank matroids (possibly on infinite
 ground sets), resolving Conjecture 23 of Garg, Jordan, and Svensson (`arXiv:2102.04348v1`)
-by recovering the saved stack of Algorithm 2 on loop-free direct sums, together with bounded-memory exchange-chain pruning, an exact three-way local
+by recovering the saved stack of Algorithm 2 on loop-free direct sums, together with exchange-chain pruning (proving live-record cardinality bounds of at most `r L` live records referenced by the retained tails, `r L + 1` on arrival; the Lean state retains full ghost history for the analysis while a bounded-state implementation stores only the retained tails and live records), an exact three-way local
 modularity criterion and grouped-column linear matroid parity reductions for internally
 independent column groups over any field `K`.
 

@@ -1437,7 +1437,6 @@
   },
   "declarations_verified": 239,
   "axioms_stdout_sha256": "a89e7b430dfe1911b912f2d0af73f32c2545e2533cbd7aaa554de25172eb64ab",
-  "axioms_out": "ModularFlatPacking/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -3334,5 +3333,6 @@
         "ModularFlatPacking.Sanity.sanity_neg_submodular_and_scope"
       ]
     }
-  }
+  },
+  "axioms_out": "ModularFlatPacking/axioms.out"
 }

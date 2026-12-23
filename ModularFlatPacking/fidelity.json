@@ -45,7 +45,7 @@
     },
     {
       "claim_id": "C4",
-      "informal_statement": "Explicit Garg–Jordan–Svensson Algorithm 2 stack equivalence and Conjecture 23 resolution: for `k >= 1`, every real `alpha`, and any stream of componentwise non-loops (`elem i notin (M j).cl empty` for all `i, j`), every direct-sum unpruned run (regardless of adapted-basis parallel representatives) matches Algorithm 2 identically in saved IDs, strictly positive-level (`tau > 0`) component level flats and rank drops, and prices; at `alpha = 1`, reverse-scan extraction from the Algorithm 2 stack yields a simultaneously independent set within factor `k` of every fractional `k`-matroid intersection vector",
+      "informal_statement": "Explicit Garg–Jordan–Svensson Algorithm 2 stack equivalence and Conjecture 23 resolution: for `k >= 1`, every real `alpha`, and any stream of componentwise non-loops (`elem i notin (M j).cl empty` for all `i, j`), every direct-sum unpruned run (regardless of adapted-basis parallel representatives) matches Algorithm 2 identically in saved IDs, strictly positive-level (`tau > 0`) component level flats and rank drops, and prices; at `alpha = 1`, there exists a matching direct-sum run whose final stack IDs coincide with the Algorithm 2 stack and whose reverse-scan extraction yields a subset of those Algorithm 2 stack IDs that is simultaneously independent within factor `k` of every fractional `k`-matroid intersection vector",
       "lean_theorem": "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23",
       "lean_statement_sha256": "55d45e5b890ed3ed7cd0cce2159423b781c055861cca868c84a9c3c20ced3ac9",
       "fidelity": "exact",
@@ -67,7 +67,7 @@
     },
     {
       "claim_id": "C6",
-      "informal_statement": "Bounded-memory exchange-chain pruning: for `k >= 1`, `alpha > 1`, `L >= 1`, `q = alpha^(-L)`, a stream of blocks with `1 <= rho(B_i) <= k` for every arrival `i`, and a valid pruned run `IsPrunedRun`, at every prefix `W_del <= q W` and storage `<= r L` live records (`<= r L + 1` with arriving record), and final output satisfies both `P <= alpha * W` and `P <= (alpha * k / (1 - q)) * w(T)`",
+      "informal_statement": "Exchange-chain pruning with live-record bounds: for `k >= 1`, `alpha > 1`, `L >= 1`, `q = alpha^(-L)`, a stream of blocks with `1 <= rho(B_i) <= k` for every arrival `i`, and a valid pruned run `IsPrunedRun`, at every prefix `W_del <= q W` and at most `r L` live records are referenced by the retained tails (`<= r L + 1` with arriving record), and final output satisfies both `P <= alpha * W` and `P <= (alpha * k / (1 - q)) * w(T)`",
       "lean_theorem": "ModularFlatPacking.pruned_fractional_approximation",
       "lean_statement_sha256": "3eb45c90ad40adf006cff7bc2716cdbb5d8ac7d52263c966c1ec200f71bf92bc",
       "fidelity": "exact",
