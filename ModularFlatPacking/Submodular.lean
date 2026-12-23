@@ -104,7 +104,8 @@ def IsSubmodularPathRun {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
     (ω : Fin n → Bool)
     (hist : Fin (n + 1) → List (SavedRecord E (Fin n)))
     (chains : Fin (n + 1) → List (Chain E (Fin n))) : Prop :=
-  hist 0 = [] ∧ chains 0 = [] ∧
+  hist (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
+  chains (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
   ∀ i : Fin n,
     let H := hist i.castSucc
     let Ch := chains i.castSucc

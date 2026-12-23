@@ -282,7 +282,7 @@ alignment:
     - name: "kMatroidIntersection_conjecture23"
       informal: "A8 (Direct-sum k-matroid intersection reduction): Via the direct sum of k local matroids at alpha = 1, an unpruned run outputs a simultaneously independent set within factor k of every direct-sum fractional packing."
     - name: "gjsAlg2_stack_equivalence_and_conjecture23"
-      informal: "C4 (GJS Algorithm 2 stack equivalence and Conjecture 23 resolution): For every k >= 1, alpha, and valid direct-sum unpruned run on non-loop k-matroid intersection items (regardless of adapted-basis parallel representatives), saved IDs, component level flats, rank drops, and prices match Garg-Jordan-Svensson Algorithm 2 exactly; at alpha = 1, running reverseScan on the saved records of an existential direct-sum run produces output IDs contained in the explicit Algorithm 2 stack that form a simultaneously independent set within factor k of every fractional k-matroid intersection vector."
+      informal: "C4 (GJS Algorithm 2 stack equivalence and Conjecture 23 resolution): For every k >= 1, alpha, and valid direct-sum unpruned run on non-loop k-matroid intersection items (regardless of adapted-basis parallel representatives), saved IDs, component level flats, rank drops, and prices match Garg-Jordan-Svensson Algorithm 2 exactly; at alpha = 1, reverse-scan extraction from the Algorithm 2 stack yields a simultaneously independent set within factor k of every fractional k-matroid intersection vector."
     - name: "linearSubspaceMatroid_submodule_isModularFlat"
       informal: "A9 (Linear subspace modularity): Every linear subspace in Fin r -> K over any field K is a modular flat of linearSubspaceMatroid K r."
     - name: "linearMatroidParity_grouped_columns_streaming"

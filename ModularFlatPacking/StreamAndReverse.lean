@@ -104,7 +104,7 @@ inductive IsValidHistory {E ι : Type*} (M : FiniteRankMatroid E) :
 def IsUnprunedRun {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
     (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ)
     (hist : Fin (n + 1) → List (SavedRecord E (Fin n))) : Prop :=
-  hist 0 = [] ∧
+  hist (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
   ∀ i : Fin n,
     let H := hist i.castSucc
     let c := flatPrice M (stackPts H) (B i)

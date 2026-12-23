@@ -253,7 +253,7 @@ inductive IsValidHistory {E ι : Type*} (M : FiniteRankMatroid E) :
 def IsUnprunedRun {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
     (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ)
     (hist : Fin (n + 1) → List (SavedRecord E (Fin n))) : Prop :=
-  hist 0 = [] ∧
+  hist (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
   ∀ i : Fin n,
     let H := hist i.castSucc
     let c := flatPrice M (stackPts H) (B i)
@@ -310,7 +310,6 @@ structure Chain (E ι : Type*) where
 
 def Chain.entries {E ι : Type*} (c : Chain E ι) : List (ChainEntry E ι) := c.tip :: c.older
 def Chain.tail {E ι : Type*} (L : ℕ) (c : Chain E ι) : List (ChainEntry E ι) := c.entries.take L
-def Chain.dropped {E ι : Type*} (L : ℕ) (c : Chain E ι) : List (ChainEntry E ι) := c.entries.drop L
 noncomputable def chainTipSet {E ι : Type*} (chains : List (Chain E ι)) : Finset E :=
   @List.toFinset E (Classical.decEq E) (chains.map (fun c => c.tip.pt))
 noncomputable def liveRecordIds {E ι : Type*} (L : ℕ) (chains : List (Chain E ι)) : Finset ι :=
@@ -354,7 +353,8 @@ def IsPrunedRun {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
     (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ) (L : ℕ)
     (hist : Fin (n + 1) → List (SavedRecord E (Fin n)))
     (chains : Fin (n + 1) → List (Chain E (Fin n))) : Prop :=
-  hist 0 = [] ∧ chains 0 = [] ∧
+  hist (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
+  chains (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
   ∀ i : Fin n,
     let H := hist i.castSucc
     let Ch := chains i.castSucc
@@ -462,7 +462,8 @@ def IsSubmodularPathRun {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
     (ω : Fin n → Bool)
     (hist : Fin (n + 1) → List (SavedRecord E (Fin n)))
     (chains : Fin (n + 1) → List (Chain E (Fin n))) : Prop :=
-  hist 0 = [] ∧ chains 0 = [] ∧
+  hist (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
+  chains (@OfNat.ofNat (Fin (n + 1)) 0 (@Fin.instOfNat (n + 1) (@Nat.instNeZeroSucc n) 0)) = [] ∧
   ∀ i : Fin n,
     let H := hist i.castSucc
     let Ch := chains i.castSucc
