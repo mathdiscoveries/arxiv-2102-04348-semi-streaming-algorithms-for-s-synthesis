@@ -24,7 +24,7 @@ This directory contains the self-contained Lean 4 (`v4.35.0`) proof library for
   objectives (`f(∅) = 0`), `alpha > 1`, local modularity and live-stack marginals. The
   randomized bound uses independent draws on a fixed stream with causal pre-coin states.
 - `ScopeAndSharpness.lean` — Direct sum of local matroids (`kMatroidIntersection_conjecture23`, `A8`),
-  explicit GJS Algorithm 2 stack equivalence and Conjecture 23 resolution
+  explicit GJS Algorithm 2 stack equivalence and loop-free Conjecture 23 guarantee
   (`gjsAlg2_stack_equivalence_and_conjecture23`, `C4`), linear subspace matroid over any field `K`
   (`linearSubspaceMatroid_submodule_isModularFlat`, `A9`), grouped-column linear matroid parity
   correspondence and unpruned/pruned streaming guarantees
