@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "tcs",
-  "sources_sha256": "c02b1d4b1f0ede4b439517fe7b488945fb1333dd2037965ce71973970efc9bcf",
+  "sources_sha256": "27508399a587c8edc07e514f6896e680f6e234aad889c8c7cfd357eca0d65bdc",
   "scope": {
     "axiom_reports": 239,
     "specification_definitions": 101,
@@ -1358,5 +1358,6 @@
     }
   ],
   "blocking_reds": 0,
-  "verdict": "PASS"
+  "verdict": "PASS",
+  "shipped_source_files": 10
 }

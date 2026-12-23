@@ -373,14 +373,14 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ModularFlatPacking/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "c02b1d4b1f0ede4b439517fe7b488945fb1333dd2037965ce71973970efc9bcf",
+  "sources_sha256": "27508399a587c8edc07e514f6896e680f6e234aad889c8c7cfd357eca0d65bdc",
   "per_file_sha256": {
     "ModularFlatPacking.lean": "eb287156d94a9220b796d7357d07b8d31db512b8b599cbe2789c877d905e3751",
     "ModularFlatPacking/Chains.lean": "791b06468f83ddb34a4969a9b8319e96f0ad86d2dfc6b88f9a52a0ab7b896571",
     "ModularFlatPacking/Defs.lean": "605ca9db12db1ee188c3ce361a3903c8d18fae4fda4deff58ca59db9dd0d6716",
     "ModularFlatPacking/LocalCriterion.lean": "c145605669aae6e89b9e1344c07fdf07022ace2fabdf85748fa52ee61f278dee",
     "ModularFlatPacking/Sanity.lean": "68d306a2fe0c0b11843abaf60af8aeb1146d0e32fb7a453bb816a6784960733d",
-    "ModularFlatPacking/ScopeAndSharpness.lean": "53fb1257b41c8e9afee690f8199c158c31103aec8fa60c82626df9293e188137",
+    "ModularFlatPacking/ScopeAndSharpness.lean": "b56d9b64cf263e5f3dee3955ca15ac5575088a585ee8e31fef90426b1495376b",
     "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
     "ModularFlatPacking/StreamAndReverse.lean": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
     "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
@@ -392,7 +392,7 @@
     "ModularFlatPacking/Chains.lean": "791b06468f83ddb34a4969a9b8319e96f0ad86d2dfc6b88f9a52a0ab7b896571",
     "ModularFlatPacking/Defs.lean": "605ca9db12db1ee188c3ce361a3903c8d18fae4fda4deff58ca59db9dd0d6716",
     "ModularFlatPacking/LocalCriterion.lean": "c145605669aae6e89b9e1344c07fdf07022ace2fabdf85748fa52ee61f278dee",
-    "ModularFlatPacking/ScopeAndSharpness.lean": "53fb1257b41c8e9afee690f8199c158c31103aec8fa60c82626df9293e188137",
+    "ModularFlatPacking/ScopeAndSharpness.lean": "b56d9b64cf263e5f3dee3955ca15ac5575088a585ee8e31fef90426b1495376b",
     "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
     "ModularFlatPacking/StreamAndReverse.lean": "ad0f9b5cad08cdf5b245d54bce6b15751da784ae548f131ea6642af393e27c9b",
     "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
@@ -1437,6 +1437,7 @@
   },
   "declarations_verified": 239,
   "axioms_stdout_sha256": "a89e7b430dfe1911b912f2d0af73f32c2545e2533cbd7aaa554de25172eb64ab",
+  "axioms_out": "ModularFlatPacking/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -3333,6 +3334,5 @@
         "ModularFlatPacking.Sanity.sanity_neg_submodular_and_scope"
       ]
     }
-  },
-  "axioms_out": "ModularFlatPacking/axioms.out"
+  }
 }

@@ -31,12 +31,14 @@ import Mathlib.Tactic.Tauto
 Formalizes Section 5 of the proof:
 - **Direct sum of local matroids (`directSumMatroid`)**:
   - Rank-`≤ 1` flats are modular in any finite-rank matroid (`isModularFlat_of_rank_le_one`).
-  - Matchoid / `k`-matroid intersection item flats `matchoidItemFlat` are modular flats of rank
-    `|comps e|`. Packings coincide with simultaneous local independence (`matchoid_isPacking_iff`).
-    The fractional equivalence with local rank inequalities is proved for loop-free
-    `k`-matroid intersection, where every incidence set is `Finset.univ`
+  - Matchoid / `k`-matroid intersection item flats `matchoidItemFlat`, when each arrival is a
+    non-loop in every incident matroid (`∀ j ∈ comps e, e ∉ (M j).cl ∅`), are modular flats of
+    rank `|comps e|` and packings coincide with simultaneous local independence
+    (`matchoid_isPacking_iff`). The fractional equivalence with local rank inequalities is proved
+    for loop-free `k`-matroid intersection, where every incidence set is `Finset.univ`
     (`kMatroidIntersection_isFractionalPacking_iff`).
-  - Specializes Conjecture 23 to weighted `k`-matroid intersection (`kMatroidIntersection_conjecture23`).
+  - Specializes Conjecture 23 to weighted loop-free `k`-matroid intersection
+    (`kMatroidIntersection_conjecture23`).
 - **Linear subspace matroid (`linearSubspaceMatroid K r`)** over any field `K` and ambient
   dimension `r`:
   - Every `Submodule K (Fin r → K)` is a modular flat (`linearSubspaceMatroid_submodule_isModularFlat`),
@@ -626,9 +628,9 @@ lemma kMatroidIntersection_isFractionalPacking_iff {E : Type*} {n k : ℕ}
        `B i = matchoidItemFlat M Finset.univ (elem i)` (regardless of which adapted-basis parallel
        representatives are chosen at each admission), the saved IDs at every prefix `t` equal the
        exact Garg–Jordan–Svensson Algorithm 2 stack IDs `(gjsAlg2Prefix M elem w α t _).map Prod.fst`,
-       the level-flat slices equal the componentwise Algorithm 2 level flats, and at every arrival `i`
-       the rank drops and total price satisfy `D(B i, F_τ) = ∑ j, 1_{τ ≤ a_{ij}}` and
-       `flatPrice = ∑ j, a_{ij}`.
+       the positive-level flat slices (`τ > 0`) equal the componentwise Algorithm 2 level flats,
+       and at every arrival `i` the rank drops satisfy `D(B i, F_τ) = ∑ j, 1_{τ ≤ a_{ij}}` for
+       every `τ > 0` and `flatPrice = ∑ j, a_{ij}`.
     2. At `α = 1`, there exists a valid direct-sum run `hist` whose final stack IDs coincide with
        `S_final = gjsAlg2Prefix M elem w 1 n (le_refl n)` and whose reverse-scan output `Tids` is
        a subset of the Algorithm 2 stack IDs, is simultaneously independent in all `k` matroids, and
