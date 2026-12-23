@@ -54,7 +54,7 @@ Companion page: https://mathdiscoveries.org/results/arxiv-2102-04348-semi-stream
 - `ModularFlatPacking/Submodular.lean` — Live-stack persistence, pathwise Equation `(5)`,
   Abel summation on the finite Bernoulli cube with possibly dependent output memberships,
   monotone and randomized bounds for normalized nonnegative submodular objectives and
-  exact optimal `alpha` identities.
+  exact unpruned optimal `alpha` identities.
 - `ModularFlatPacking/ScopeAndSharpness.lean` — Direct sum of local matroids (matchoids /
   `k`-matroid intersection), explicit GJS Algorithm 2 stack equivalence and Conjecture 23
   resolution (`gjsAlg2_stack_equivalence_and_conjecture23`), linear subspace matroid over any

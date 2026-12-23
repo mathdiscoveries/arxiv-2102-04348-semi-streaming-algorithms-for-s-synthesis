@@ -192,7 +192,7 @@
     {
       "id": "A6",
       "claim_id": "A6",
-      "informal_statement": "Monotone submodular optimal factor `k + 1 + 2 * sqrt(k)` at `alpha = 1 + 1 / sqrt(k)`",
+      "informal_statement": "Minimum of the unpruned monotone submodular bound over `alpha > 1`: factor `k + 1 + 2 * sqrt(k)` attained at `alpha = 1 + 1 / sqrt(k)`",
       "lean_theorem": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "lean_statement_sha256": "f864eaf360ee00d4236696bfba4e0df153248c9707290365b33edfd8e6b71331",
       "fidelity": "exact",
@@ -204,7 +204,7 @@
     {
       "id": "A7",
       "claim_id": "A7",
-      "informal_statement": "General nonnegative submodular optimal factor `k + 2 + 2 * sqrt(k + 1)` at `alpha = 1 + sqrt(k + 1) / k`",
+      "informal_statement": "Minimum of the unpruned general nonnegative submodular bound over `alpha > 1`: factor `k + 2 + 2 * sqrt(k + 1)` attained at `alpha = 1 + sqrt(k + 1) / k`",
       "lean_theorem": "ModularFlatPacking.general_submodular_optimal_alpha",
       "lean_statement_sha256": "2114d4d75fa89c610cb0381f3f166f0a8cfc7846dbbf8b9bb17c16ee96e332bb",
       "fidelity": "exact",
