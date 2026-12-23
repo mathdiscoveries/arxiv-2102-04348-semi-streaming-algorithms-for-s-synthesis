@@ -1223,7 +1223,7 @@ def groupSpan {K : Type*} [Field K] {r : ℕ} (P : List (Fin r → K)) : Set (Fi
     within-group and cross-group multiplicity) is linearly independent over `K`. -/
 def AreGroupedColsIndep {K : Type*} [Field K] {r n : ℕ}
     (P : Fin n → List (Fin r → K)) (I : Finset (Fin n)) : Prop :=
-  LinearIndependent K (fun p : (Σ i : I, Fin (P i.1).length) => (P p.1.1)[p.2])
+  LinearIndependent K (fun p : (Σ i : I, Fin (P i.1).length) => (P p.1.1).get p.2)
 
 lemma linearIndependent_of_finrank_span_eq_card {K : Type*} [Field K] {r : ℕ}
     {ι : Type*} [Fintype ι] (f : ι → (Fin r → K))
@@ -1290,7 +1290,7 @@ lemma linearIndependent_of_finrank_span_eq_card {K : Type*} [Field K] {r : ℕ}
        every fractional flat packing `x` and every grouped-column independent set `O`. -/
 theorem linearMatroidParity_grouped_columns_streaming (K : Type*) [Field K] {r n k : ℕ}
     (hk : 1 ≤ k) (P : Fin n → List (Fin r → K)) (w : Fin n → ℝ)
-    (hgi : ∀ i : Fin n, LinearIndependent K (fun j : Fin (P i).length => (P i)[j]))
+    (hgi : ∀ i : Fin n, LinearIndependent K (fun j : Fin (P i).length => (P i).get j))
     (hlen : ∀ i : Fin n, 1 ≤ (P i).length ∧ (P i).length ≤ k) :
     let M := linearSubspaceMatroid K r
     let B : Fin n → Set (Fin r → K) := fun i => groupSpan (P i)
@@ -1341,12 +1341,9 @@ theorem linearMatroidParity_grouped_columns_streaming (K : Type*) [Field K] {r n
     have hspan : Submodule.span K (B i) = Submodule.span K {v : Fin r → K | v ∈ P i} :=
       Submodule.span_eq (Submodule.span K {v : Fin r → K | v ∈ P i})
     rw [hMrank_eq, hspan]
-    have hrange : Set.range (fun j : Fin (P i).length => (P i)[j]) = {v : Fin r → K | v ∈ P i} := by
+    have hrange : Set.range (fun j : Fin (P i).length => (P i).get j) = {v : Fin r → K | v ∈ P i} := by
       ext v
-      simp only [Set.mem_range, Set.mem_ofPred_eq, List.mem_iff_getElem]
-      constructor
-      · rintro ⟨j, rfl⟩; exact ⟨j.val, j.isLt, rfl⟩
-      · rintro ⟨j, hj, rfl⟩; exact ⟨⟨j, hj⟩, rfl⟩
+      simp only [Set.mem_range, Set.mem_ofPred_eq, List.mem_iff_get]
     rw [← hrange, finrank_span_eq_card (hgi i), Fintype.card_fin]
   have hrk_bounds : ∀ i : Fin n, 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k := fun i => by
     rw [hrk_eq i]; exact hlen i
@@ -1376,14 +1373,11 @@ theorem linearMatroidParity_grouped_columns_streaming (K : Type*) [Field K] {r n
         exact ⟨i, hiI, Submodule.subset_span hvP⟩
     have hsum_eq : ∑ i ∈ I, M.rank (B i) = ∑ i ∈ I, (P i).length :=
       Finset.sum_congr rfl (fun i _ => hrk_eq i)
-    let f : (Σ i : I, Fin (P i.1).length) → (Fin r → K) := fun p => (P p.1.1)[p.2]
+    let f : (Σ i : I, Fin (P i.1).length) → (Fin r → K) := fun p => (P p.1.1).get p.2
     have hrange_f : Set.range f = ⋃ i ∈ I, {v : Fin r → K | v ∈ P i} := by
       ext v
-      simp only [Set.mem_range, Set.mem_iUnion, Set.mem_ofPred_eq, List.mem_iff_getElem,
+      simp only [f, Set.mem_range, Set.mem_iUnion, Set.mem_ofPred_eq, List.mem_iff_get,
         Sigma.exists, Subtype.exists]
-      constructor
-      · rintro ⟨i, hiI, j, rfl⟩; exact ⟨i, hiI, j.val, j.isLt, rfl⟩
-      · rintro ⟨i, hiI, j, hj, rfl⟩; exact ⟨i, hiI, ⟨j, hj⟩, rfl⟩
     have hcard_f : Fintype.card (Σ i : I, Fin (P i.1).length) = ∑ i ∈ I, (P i).length := by
       rw [Fintype.card_sigma]
       simp only [Fintype.card_fin]

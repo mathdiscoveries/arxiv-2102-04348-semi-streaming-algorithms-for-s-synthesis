@@ -1114,7 +1114,7 @@ theorem sanity_gjs_and_grouped_cols_pos :
     unfold AreGroupedColsIndep
     rw [linearIndependent_iff']
     intro s g hsum p hp
-    have heq : ∑ q ∈ s, g q • ([v0])[q.2] = g p • v0 := by
+    have heq : ∑ q ∈ s, g q • ([v0]).get q.2 = g p • v0 := by
       rw [Finset.sum_eq_single p]
       · simp
       · intro q _ hqp
@@ -1157,7 +1157,7 @@ theorem sanity_neg_gjs_and_grouped_cols :
       ⟨⟨0, Finset.mem_singleton_self 0⟩, ⟨0, by decide⟩⟩
     let p1 : Σ _i : ({0} : Finset (Fin 1)), Fin ([v0, v0]).length :=
       ⟨⟨0, Finset.mem_singleton_self 0⟩, ⟨1, by decide⟩⟩
-    have heq := hinj (show ([v0, v0])[p0.2] = ([v0, v0])[p1.2] by rfl)
+    have heq := hinj (show ([v0, v0]).get p0.2 = ([v0, v0]).get p1.2 by rfl)
     have hne : p0 ≠ p1 := by
       intro h
       have hv : p0.2.val = p1.2.val := congrArg (fun q => q.2.val) h

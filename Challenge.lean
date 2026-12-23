@@ -684,7 +684,7 @@ def groupSpan {K : Type*} [Field K] {r : ℕ} (P : List (Fin r → K)) : Set (Fi
 /-- Conventional grouped-column linear independence for a subset `I` of groups `P`. -/
 def AreGroupedColsIndep {K : Type*} [Field K] {r n : ℕ}
     (P : Fin n → List (Fin r → K)) (I : Finset (Fin n)) : Prop :=
-  LinearIndependent K (fun p : (Σ i : I, Fin (P i.1).length) => (P p.1.1)[p.2])
+  LinearIndependent K (fun p : (Σ i : I, Fin (P i.1).length) => (P p.1.1).get p.2)
 
 /-! ### Compared Theorem Statements (20 total: 10 core + 10 auxiliary) -/
 
@@ -917,7 +917,7 @@ theorem linearSubspaceMatroid_submodule_isModularFlat (K : Type*) [Field K] (r :
 
 theorem linearMatroidParity_grouped_columns_streaming (K : Type*) [Field K] {r n k : ℕ}
     (hk : 1 ≤ k) (P : Fin n → List (Fin r → K)) (w : Fin n → ℝ)
-    (hgi : ∀ i : Fin n, LinearIndependent K (fun j : Fin (P i).length => (P i)[j]))
+    (hgi : ∀ i : Fin n, LinearIndependent K (fun j : Fin (P i).length => (P i).get j))
     (hlen : ∀ i : Fin n, 1 ≤ (P i).length ∧ (P i).length ≤ k) :
     let M := linearSubspaceMatroid K r
     let B : Fin n → Set (Fin r → K) := fun i => groupSpan (P i)
