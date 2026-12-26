@@ -1,0 +1,537 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "u34_exact_match",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "all_runs_passed",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gjs_examples_passed",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "coin_vectors": {
+      "auxiliary": false,
+      "key": "coin_vectors",
+      "note": "Exact coin-cube paths evaluated for randomized directed cut",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1024",
+      "word": "one thousand twenty-four"
+    },
+    "extra_slot_hits": {
+      "auxiliary": false,
+      "key": "extra_slot_hits",
+      "note": "Total instances reaching exact r*L live records before incoming insertion across all suites",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "f2_planes": {
+      "auxiliary": false,
+      "key": "f2_planes",
+      "note": "Number of 2-dimensional subspaces in F_2^3",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "f2_triple_restrictions": {
+      "auxiliary": false,
+      "key": "f2_triple_restrictions",
+      "note": "Retained-subset reverse-scan checks across the exhaustive F_2^3 plane triples",
+      "ratio": null,
+      "raw": "28168",
+      "tex": "28{,}168",
+      "word": "twenty-eight thousand one hundred sixty-eight"
+    },
+    "f2_triple_streams": {
+      "auxiliary": false,
+      "key": "f2_triple_streams",
+      "note": "Exhaustive ordered plane triples times weight triples in {1,2,4}^3",
+      "ratio": null,
+      "raw": "9261",
+      "tex": "9261",
+      "word": "nine thousand two hundred sixty-one"
+    },
+    "fig1b_l1_k2": {
+      "auxiliary": false,
+      "key": "fig1b_l1_k2",
+      "note": "Exact ratio alpha*k/(1-alpha^(-1)) at alpha=5/4, L=1, k=2",
+      "ratio": null,
+      "raw": "12.5",
+      "tex": "12.5",
+      "word": null
+    },
+    "fig1b_l1_k3": {
+      "auxiliary": false,
+      "key": "fig1b_l1_k3",
+      "note": "Exact ratio alpha*k/(1-alpha^(-1)) at alpha=5/4, L=1, k=3",
+      "ratio": null,
+      "raw": "18.75",
+      "tex": "18.75",
+      "word": null
+    },
+    "fig1b_l1_k4": {
+      "auxiliary": false,
+      "key": "fig1b_l1_k4",
+      "note": "Exact ratio alpha*k/(1-alpha^(-1)) at alpha=5/4, L=1, k=4",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": null
+    },
+    "gjs_l1_guarded": {
+      "auxiliary": false,
+      "key": "gjs_l1_guarded",
+      "note": "Label-guarded reverse scan weight on GJS Lemma 1 instance at eps=1/10",
+      "ratio": null,
+      "raw": "13/10",
+      "tex": "13/10",
+      "word": null
+    },
+    "gjs_l1_naive": {
+      "auxiliary": false,
+      "key": "gjs_l1_naive",
+      "note": "Naive reverse greedy weight on GJS Lemma 1 instance at eps=1/10",
+      "ratio": null,
+      "raw": "1/2",
+      "tex": "1/2",
+      "word": null
+    },
+    "gjs_l1_opt": {
+      "auxiliary": false,
+      "key": "gjs_l1_opt",
+      "note": "Optimal weight on GJS Lemma 1 instance at eps=1/10",
+      "ratio": null,
+      "raw": "7/5",
+      "tex": "7/5",
+      "word": null
+    },
+    "gjs_p21_gain": {
+      "auxiliary": false,
+      "key": "gjs_p21_gain",
+      "note": "Total admission gain g(S) on GJS Proposition 21 instance",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "gjs_p21_guarded": {
+      "auxiliary": false,
+      "key": "gjs_p21_guarded",
+      "note": "Label-guarded reverse scan weight on GJS Proposition 21 instance",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "loss_l1_exact": {
+      "auxiliary": false,
+      "key": "loss_l1_exact",
+      "note": "Exact rational fraction (W_del/W)/q reached at L=1, alpha=2, beta=20001/10000",
+      "ratio": null,
+      "raw": "20000/20001",
+      "tex": "20000/20001",
+      "word": null
+    },
+    "loss_l1_pct": {
+      "auxiliary": false,
+      "key": "loss_l1_pct",
+      "note": "Directed-downward 3-decimal percentage lower bound on (W_del/W)/q at L=1, alpha=2, beta=20001/10000",
+      "ratio": null,
+      "raw": "99.995",
+      "tex": "99.995",
+      "word": null
+    },
+    "loss_l6_pct": {
+      "auxiliary": false,
+      "key": "loss_l6_pct",
+      "note": "Directed-downward 3-decimal percentage lower bound on (W_del/W)/q at L=6, alpha=2, beta=20001/10000",
+      "ratio": null,
+      "raw": "99.970",
+      "tex": "99.970",
+      "word": null
+    },
+    "param_k2e10_L": {
+      "auxiliary": false,
+      "key": "param_k2e10_L",
+      "note": "Minimal integer tail length L for k=2, eps=1/10",
+      "ratio": null,
+      "raw": "152",
+      "tex": "152",
+      "word": "one hundred fifty-two"
+    },
+    "param_k2e10_alpha": {
+      "auxiliary": false,
+      "key": "param_k2e10_alpha",
+      "note": "Exact rational threshold alpha for k=2, eps=1/10",
+      "ratio": null,
+      "raw": "41/40",
+      "tex": "41/40",
+      "word": null
+    },
+    "param_k2e10_ratio": {
+      "auxiliary": false,
+      "key": "param_k2e10_ratio",
+      "note": "Directed-upward 4-decimal certified upper bound on alpha*k/(1-q) for k=2, eps=1/10",
+      "ratio": null,
+      "raw": "2.0993",
+      "tex": "2.0993",
+      "word": null
+    },
+    "param_k2e50_L": {
+      "auxiliary": false,
+      "key": "param_k2e50_L",
+      "note": "Minimal integer tail length L for k=2, eps=1/2",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "param_k2e50_alpha": {
+      "auxiliary": false,
+      "key": "param_k2e50_alpha",
+      "note": "Exact rational threshold alpha for k=2, eps=1/2",
+      "ratio": null,
+      "raw": "9/8",
+      "tex": "9/8",
+      "word": null
+    },
+    "param_k2e50_ratio": {
+      "auxiliary": false,
+      "key": "param_k2e50_ratio",
+      "note": "Directed-upward 4-decimal certified upper bound on alpha*k/(1-q) for k=2, eps=1/2",
+      "ratio": null,
+      "raw": "2.4858",
+      "tex": "2.4858",
+      "word": null
+    },
+    "param_k3e10_L": {
+      "auxiliary": false,
+      "key": "param_k3e10_L",
+      "note": "Minimal integer tail length L for k=3, eps=1/10",
+      "ratio": null,
+      "raw": "250",
+      "tex": "250",
+      "word": "two hundred fifty"
+    },
+    "param_k3e10_alpha": {
+      "auxiliary": false,
+      "key": "param_k3e10_alpha",
+      "note": "Exact rational threshold alpha for k=3, eps=1/10",
+      "ratio": null,
+      "raw": "61/60",
+      "tex": "61/60",
+      "word": null
+    },
+    "param_k3e10_ratio": {
+      "auxiliary": false,
+      "key": "param_k3e10_ratio",
+      "note": "Directed-upward 4-decimal certified upper bound on alpha*k/(1-q) for k=3, eps=1/10",
+      "ratio": null,
+      "raw": "3.0998",
+      "tex": "3.0998",
+      "word": null
+    },
+    "param_k3e50_L": {
+      "auxiliary": false,
+      "key": "param_k3e50_L",
+      "note": "Minimal integer tail length L for k=3, eps=1/2",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "param_k3e50_alpha": {
+      "auxiliary": false,
+      "key": "param_k3e50_alpha",
+      "note": "Exact rational threshold alpha for k=3, eps=1/2",
+      "ratio": null,
+      "raw": "13/12",
+      "tex": "13/12",
+      "word": null
+    },
+    "param_k3e50_ratio": {
+      "auxiliary": false,
+      "key": "param_k3e50_ratio",
+      "note": "Directed-upward 4-decimal certified upper bound on alpha*k/(1-q) for k=3, eps=1/2",
+      "ratio": null,
+      "raw": "3.4994",
+      "tex": "3.4994",
+      "word": null
+    },
+    "param_k4e10_L": {
+      "auxiliary": false,
+      "key": "param_k4e10_L",
+      "note": "Minimal integer tail length L for k=4, eps=1/10",
+      "ratio": null,
+      "raw": "355",
+      "tex": "355",
+      "word": "three hundred fifty-five"
+    },
+    "param_k4e10_alpha": {
+      "auxiliary": false,
+      "key": "param_k4e10_alpha",
+      "note": "Exact rational threshold alpha for k=4, eps=1/10",
+      "ratio": null,
+      "raw": "81/80",
+      "tex": "81/80",
+      "word": null
+    },
+    "param_k4e10_ratio": {
+      "auxiliary": false,
+      "key": "param_k4e10_ratio",
+      "note": "Directed-upward 4-decimal certified upper bound on alpha*k/(1-q) for k=4, eps=1/10",
+      "ratio": null,
+      "raw": "4.0999",
+      "tex": "4.0999",
+      "word": null
+    },
+    "param_k4e50_L": {
+      "auxiliary": false,
+      "key": "param_k4e50_L",
+      "note": "Minimal integer tail length L for k=4, eps=1/2",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "param_k4e50_alpha": {
+      "auxiliary": false,
+      "key": "param_k4e50_alpha",
+      "note": "Exact rational threshold alpha for k=4, eps=1/2",
+      "ratio": null,
+      "raw": "17/16",
+      "tex": "17/16",
+      "word": null
+    },
+    "param_k4e50_ratio": {
+      "auxiliary": false,
+      "key": "param_k4e50_ratio",
+      "note": "Directed-upward 4-decimal certified upper bound on alpha*k/(1-q) for k=4, eps=1/2",
+      "ratio": null,
+      "raw": "4.4949",
+      "tex": "4.4949",
+      "word": null
+    },
+    "probe_evictions": {
+      "auxiliary": false,
+      "key": "probe_evictions",
+      "note": "Record evictions in the explicit 3-item rank-1 peak-slot probe",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "probe_extra_slots": {
+      "auxiliary": false,
+      "key": "probe_extra_slots",
+      "note": "Peak r*L arrival-slot hits in the explicit 3-item rank-1 peak-slot probe",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "random_evictions": {
+      "auxiliary": false,
+      "key": "random_evictions",
+      "note": "Record evictions observed on the 360 seeded 8-block streams over F_2^5",
+      "ratio": null,
+      "raw": "61",
+      "tex": "61",
+      "word": "sixty-one"
+    },
+    "random_extra_slots": {
+      "auxiliary": false,
+      "key": "random_extra_slots",
+      "note": "Peak r*L arrival-slot hits observed on the 360 seeded 8-block streams over F_2^5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "random_restrictions": {
+      "auxiliary": false,
+      "key": "random_restrictions",
+      "note": "Retained-subset reverse-scan checks on the 360 seeded 8-block streams over F_2^5",
+      "ratio": null,
+      "raw": "10080",
+      "tex": "10{,}080",
+      "word": "ten thousand eighty"
+    },
+    "random_runs": {
+      "auxiliary": false,
+      "key": "random_runs",
+      "note": "Total runs (unpruned plus pruned) on the 360 seeded 8-block streams over F_2^5",
+      "ratio": null,
+      "raw": "720",
+      "tex": "720",
+      "word": "seven hundred twenty"
+    },
+    "random_streams": {
+      "auxiliary": false,
+      "key": "random_streams",
+      "note": "Seeded 8-block random streams over F_2^5 tested unpruned and pruned",
+      "ratio": null,
+      "raw": "360",
+      "tex": "360",
+      "word": "three hundred sixty"
+    },
+    "rank1_evictions": {
+      "auxiliary": false,
+      "key": "rank1_evictions",
+      "note": "Record evictions observed in the 6 geometric rank-1 sharpness runs (L=1..6)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "rank1_extra_slots": {
+      "auxiliary": false,
+      "key": "rank1_extra_slots",
+      "note": "Peak r*L arrival-slot hits observed in the 6 geometric rank-1 sharpness runs (L=1..6)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "submod_evictions": {
+      "auxiliary": false,
+      "key": "submod_evictions",
+      "note": "Record evictions observed across the submodular suite",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "submod_gen_k1": {
+      "auxiliary": false,
+      "key": "submod_gen_k1",
+      "note": "Directed-upward 3-decimal upper bound on unpruned optimal general ratio k+2+2*sqrt(k+1) at k=1",
+      "ratio": null,
+      "raw": "5.829",
+      "tex": "5.829",
+      "word": null
+    },
+    "submod_gen_k2": {
+      "auxiliary": false,
+      "key": "submod_gen_k2",
+      "note": "Directed-upward 3-decimal upper bound on unpruned optimal general ratio k+2+2*sqrt(k+1) at k=2",
+      "ratio": null,
+      "raw": "7.465",
+      "tex": "7.465",
+      "word": null
+    },
+    "submod_gen_k4": {
+      "auxiliary": false,
+      "key": "submod_gen_k4",
+      "note": "Directed-upward 3-decimal upper bound on unpruned optimal general ratio k+2+2*sqrt(k+1) at k=4",
+      "ratio": null,
+      "raw": "10.473",
+      "tex": "10.473",
+      "word": null
+    },
+    "submod_instances": {
+      "auxiliary": false,
+      "key": "submod_instances",
+      "note": "Random 5-item submodular test instances over F_2^5",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "submod_mono_k2": {
+      "auxiliary": false,
+      "key": "submod_mono_k2",
+      "note": "Directed-upward 3-decimal upper bound on unpruned optimal monotone ratio k+1+2*sqrt(k) at k=2",
+      "ratio": null,
+      "raw": "5.829",
+      "tex": "5.829",
+      "word": null
+    },
+    "submod_mono_k3": {
+      "auxiliary": false,
+      "key": "submod_mono_k3",
+      "note": "Directed-upward 3-decimal upper bound on unpruned optimal monotone ratio k+1+2*sqrt(k) at k=3",
+      "ratio": null,
+      "raw": "7.465",
+      "tex": "7.465",
+      "word": null
+    },
+    "submod_runs": {
+      "auxiliary": false,
+      "key": "submod_runs",
+      "note": "Total deterministic monotone plus randomized directed-cut runs",
+      "ratio": null,
+      "raw": "1056",
+      "tex": "1056",
+      "word": "one thousand fifty-six"
+    },
+    "total_evictions": {
+      "auxiliary": false,
+      "key": "total_evictions",
+      "note": "Total record evictions observed across all pruned runs",
+      "ratio": null,
+      "raw": "69",
+      "tex": "69",
+      "word": "sixty-nine"
+    },
+    "total_restrictions": {
+      "auxiliary": false,
+      "key": "total_restrictions",
+      "note": "Total retained-subset reverse-scan checks verified",
+      "ratio": null,
+      "raw": "38248",
+      "tex": "38{,}248",
+      "word": "thirty-eight thousand two hundred forty-eight"
+    },
+    "total_runs": {
+      "auxiliary": false,
+      "key": "total_runs",
+      "note": "Total deterministic and randomized algorithm runs verified",
+      "ratio": null,
+      "raw": "11048",
+      "tex": "11{,}048",
+      "word": "eleven thousand forty-eight"
+    },
+    "u34_fail": {
+      "auxiliary": false,
+      "key": "u34_fail",
+      "note": "U(3,4) configurations failing both local modularity and sequential ordering",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "u34_ok": {
+      "auxiliary": false,
+      "key": "u34_ok",
+      "note": "U(3,4) configurations satisfying both local modularity and sequential ordering",
+      "ratio": null,
+      "raw": "849",
+      "tex": "849",
+      "word": "eight hundred forty-nine"
+    },
+    "u34_total": {
+      "auxiliary": false,
+      "key": "u34_total",
+      "note": "Total two-level U(3,4) prefix-flat configurations tested",
+      "ratio": null,
+      "raw": "891",
+      "tex": "891",
+      "word": "eight hundred ninety-one"
+    }
+  }
+}
