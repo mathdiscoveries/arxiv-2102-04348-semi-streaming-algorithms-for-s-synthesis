@@ -23,7 +23,7 @@ Programs of which more than a comment is changed:
 
 - `compute.py`: a copy; a parameter of `make_p21` is renamed. SHA-256 of the original: `dc91c7cf597a5d1d94236e519cfbe52416d4b40e35fcabd5868aa059e047f3ca`; of this copy: `8aef30a37226823a6efca495fe5eccb2f38ffe0ae5aa5d5c7b233df6b14a01ac`.
 
-These files belong to the edition 2026-12-25-v3 of the paper.
+These files belong to the edition 2026-12-26-v4 of the paper.
 
 ## Checksums
 
