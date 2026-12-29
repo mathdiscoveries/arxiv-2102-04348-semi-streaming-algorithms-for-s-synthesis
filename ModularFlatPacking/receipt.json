@@ -20,7 +20,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 437,
+      "line": 438,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.IsNonnegSubmodular",
       "snippet": "f (insert e B) - f B ≤ f (insert e A) - f A)",
@@ -31,7 +31,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 488,
+      "line": 489,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.IsSubmodularPathRun",
       "snippet": "let wi := f (insert i S) - f S",
@@ -42,7 +42,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 469,
+      "line": 470,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.coinProb",
       "snippet": "∏ i : Fin n, if ω i then p else 1 - p",
@@ -53,7 +53,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 810,
+      "line": 812,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "snippet": "let α : ℝ := 1 + ε / (2 * (k : ℝ))",
@@ -70,7 +70,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 813,
+      "line": 815,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "api": "Real.log",
@@ -85,7 +85,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 814,
+      "line": 816,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
       "snippet": "α * (k : ℝ) / (1 - (α ^ L)⁻¹) ≤ (k : ℝ) + ε",
@@ -96,7 +96,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 877,
+      "line": 879,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "snippet": "let α : ℝ := 1 + Real.sqrt ((k : ℝ) + 1) / (k : ℝ)",
@@ -111,7 +111,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 877,
+      "line": 879,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "api": "Real.sqrt",
@@ -126,7 +126,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 880,
+      "line": 882,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
       "snippet": "(1 / (1 - p)) * (α * (k : ℝ) + α / (α - 1)) = (k : ℝ) + 2 + 2 * Real.sqrt ((k : ℝ) + 1) ∧",
@@ -137,7 +137,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 592,
+      "line": 594,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.gjsAlg2Step",
       "snippet": "(S ++ [(i, fun j => a j + (w i - c))]) S",
@@ -148,7 +148,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 959,
+      "line": 961,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
       "snippet": "let α : ℝ := 1 + ε / (2 * (k : ℝ))",
@@ -163,7 +163,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 961,
+      "line": 963,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
       "api": "Real.log",
@@ -178,7 +178,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 853,
+      "line": 855,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "snippet": "let α : ℝ := 1 + 1 / Real.sqrt (k : ℝ)",
@@ -193,7 +193,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 853,
+      "line": 855,
       "kind": "junk_value_api",
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "api": "Real.sqrt",
@@ -208,7 +208,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 855,
+      "line": 857,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
       "snippet": "α * (k : ℝ) + α / (α - 1) = (k : ℝ) + 1 + 2 * Real.sqrt (k : ℝ) ∧",
@@ -219,7 +219,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 465,
+      "line": 466,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.optGainFactor",
       "snippet": "1 + (k : ℝ) * q / (1 - q)",
@@ -234,7 +234,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 465,
+      "line": 466,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.optGainFactor",
       "snippet": "1 + (k : ℝ) * q / (1 - q)",
@@ -259,7 +259,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 807,
+      "line": 809,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.pruned_fractional_approximation",
       "snippet": "(α * (k : ℝ) / (1 - (α ^ L)⁻¹)) * ∑ e ∈ Tids, w e)",
@@ -276,7 +276,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 807,
+      "line": 809,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.pruned_fractional_approximation",
       "snippet": "(α * (k : ℝ) / (1 - (α ^ L)⁻¹)) * ∑ e ∈ Tids, w e)",
@@ -301,7 +301,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 868,
+      "line": 870,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.submodular_general_approximation",
       "snippet": "let p : ℝ := 1 / (1 + α * (k : ℝ))",
@@ -316,7 +316,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 874,
+      "line": 876,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.submodular_general_approximation",
       "snippet": "f O ≤ (C / (1 - p)) * (α * (k : ℝ) + α / (α - 1)) * coinExpect p (fun ω => f (Tids ω))",
@@ -327,7 +327,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 850,
+      "line": 852,
       "kind": "division_operator",
       "declaration": "ModularFlatPacking.submodular_monotone_approximation",
       "snippet": "f O ≤ C * (α * (k : ℝ) + α / (α - 1)) * f Tids",
@@ -342,7 +342,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 850,
+      "line": 852,
       "kind": "nat_truncating_sub",
       "declaration": "ModularFlatPacking.submodular_monotone_approximation",
       "snippet": "f O ≤ C * (α * (k : ℝ) + α / (α - 1)) * f Tids",
@@ -373,29 +373,29 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "ModularFlatPacking/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "be866ed7e783721b422640b2e362a33dd5bcaa25f1892309998db4676adbdf04",
+  "sources_sha256": "7ac4767857824e6f273dd2fb6b921db954e411c4b73ad2a927dddc1e1b2a5038",
   "per_file_sha256": {
     "ModularFlatPacking.lean": "eb287156d94a9220b796d7357d07b8d31db512b8b599cbe2789c877d905e3751",
-    "ModularFlatPacking/Chains.lean": "00975f59540465a24a6db97c7cd8c774897b9f092127a44dcc2eee7c6c24528b",
+    "ModularFlatPacking/Chains.lean": "4c41d037c511e9f417511f95aa6057c678a76271b7e7c1f65cde2e8e1a1a1c73",
     "ModularFlatPacking/Defs.lean": "605ca9db12db1ee188c3ce361a3903c8d18fae4fda4deff58ca59db9dd0d6716",
-    "ModularFlatPacking/LocalCriterion.lean": "7e0cf6f4868720314245086a3da49b783317785673b43a296fd93ac44773539a",
+    "ModularFlatPacking/LocalCriterion.lean": "86b5cc46c535e842ebd9a183b6c241f12bdc717cf6effc1864586e8c5d9793b2",
     "ModularFlatPacking/Sanity.lean": "a95347c8092bce69c0e11db60ee493b8420f07d75292d6913f4df9e41dee0d75",
-    "ModularFlatPacking/ScopeAndSharpness.lean": "0eb41a584a26ea3adb33557c60c5663451a3c1c62cabf9fa611e36f213a735c4",
-    "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
-    "ModularFlatPacking/StreamAndReverse.lean": "df3ca9fec150980950121aaa4ecc53a2169a85a0da9f72795b2640997cb52e20",
-    "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
-    "ModularFlatPacking/Verify.lean": "ea83dfc6260083b975892eba2200c0d514425bea1933688c0f9d6e08e563cbe1"
+    "ModularFlatPacking/ScopeAndSharpness.lean": "9b3ae83307d37425b1076238c691a5c26509159348121a21db9eb4549875e847",
+    "ModularFlatPacking/StepIntegral.lean": "20d6225368e98aa5f0c84fbd919568a99584bfaf8bb93079fbd75f21d486f5df",
+    "ModularFlatPacking/StreamAndReverse.lean": "9326cb8000855a0ae1444b8a12904ef0ab44690fc75ffe0a1f6ebb65c45a5ca9",
+    "ModularFlatPacking/Submodular.lean": "1ba93047d3066f704c9c1ad165105c39a82cf2e6655c32a6c92eb0a53998d005",
+    "ModularFlatPacking/Verify.lean": "db4d4d2d013c93b7039edabe69042069e90c7c7ba4d0bea99d12c2e671c5be57"
   },
   "inputs_sha256": {
-    "ModularFlatPacking/Verify.lean": "ea83dfc6260083b975892eba2200c0d514425bea1933688c0f9d6e08e563cbe1",
+    "ModularFlatPacking/Verify.lean": "db4d4d2d013c93b7039edabe69042069e90c7c7ba4d0bea99d12c2e671c5be57",
     "ModularFlatPacking.lean": "eb287156d94a9220b796d7357d07b8d31db512b8b599cbe2789c877d905e3751",
-    "ModularFlatPacking/Chains.lean": "00975f59540465a24a6db97c7cd8c774897b9f092127a44dcc2eee7c6c24528b",
+    "ModularFlatPacking/Chains.lean": "4c41d037c511e9f417511f95aa6057c678a76271b7e7c1f65cde2e8e1a1a1c73",
     "ModularFlatPacking/Defs.lean": "605ca9db12db1ee188c3ce361a3903c8d18fae4fda4deff58ca59db9dd0d6716",
-    "ModularFlatPacking/LocalCriterion.lean": "7e0cf6f4868720314245086a3da49b783317785673b43a296fd93ac44773539a",
-    "ModularFlatPacking/ScopeAndSharpness.lean": "0eb41a584a26ea3adb33557c60c5663451a3c1c62cabf9fa611e36f213a735c4",
-    "ModularFlatPacking/StepIntegral.lean": "60f8d719d37acb8f586d5add43217abd23d8ed25ad41cfda8cd5f28eb4c75ba8",
-    "ModularFlatPacking/StreamAndReverse.lean": "df3ca9fec150980950121aaa4ecc53a2169a85a0da9f72795b2640997cb52e20",
-    "ModularFlatPacking/Submodular.lean": "2b903fa8503a4427de1c91dc42063e2f4fbb8a5e522bf2c7b1b44a2c69038bd0",
+    "ModularFlatPacking/LocalCriterion.lean": "86b5cc46c535e842ebd9a183b6c241f12bdc717cf6effc1864586e8c5d9793b2",
+    "ModularFlatPacking/ScopeAndSharpness.lean": "9b3ae83307d37425b1076238c691a5c26509159348121a21db9eb4549875e847",
+    "ModularFlatPacking/StepIntegral.lean": "20d6225368e98aa5f0c84fbd919568a99584bfaf8bb93079fbd75f21d486f5df",
+    "ModularFlatPacking/StreamAndReverse.lean": "9326cb8000855a0ae1444b8a12904ef0ab44690fc75ffe0a1f6ebb65c45a5ca9",
+    "ModularFlatPacking/Submodular.lean": "1ba93047d3066f704c9c1ad165105c39a82cf2e6655c32a6c92eb0a53998d005",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "1317b8598a6640f32a6fc905e83dcd74c5a2f25fb3685f6b7cfb9822a93337df"
   },
@@ -1438,7 +1438,41 @@
   "declarations_verified": 239,
   "axioms_stdout_sha256": "2d00d831efec2a687e472704cc4382f0813afe23e39971d84e6ae2a36b3c3e66",
   "kernel_audit": {
+    "custom_definition_count": 118,
     "ok": true,
+    "spec_comparator_checked": 148,
+    "spec_comparator_definitions_checked": 128,
+    "spec_comparator_theorems_checked": 20,
+    "spec_helpers_compared": [
+      "ModularFlatPacking.FiniteRankMatroid.rank_card_le",
+      "ModularFlatPacking.FiniteRankMatroid.rank_empty",
+      "ModularFlatPacking.FiniteRankMatroid.rank_finite_witness",
+      "ModularFlatPacking.FiniteRankMatroid.rank_mono",
+      "ModularFlatPacking.FiniteRankMatroid.rank_submod",
+      "ModularFlatPacking.directSumMatroid_rank_card_le",
+      "ModularFlatPacking.directSumMatroid_rank_empty",
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness",
+      "ModularFlatPacking.directSumMatroid_rank_mono",
+      "ModularFlatPacking.directSumMatroid_rank_submod",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_empty",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_mono",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_submod",
+      "ModularFlatPacking.rankOneMatroid_rank_card_le",
+      "ModularFlatPacking.rankOneMatroid_rank_empty",
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness",
+      "ModularFlatPacking.rankOneMatroid_rank_mono",
+      "ModularFlatPacking.rankOneMatroid_rank_submod",
+      "ModularFlatPacking.sharpLinearBlock_idx0_lt",
+      "ModularFlatPacking.sharpLinearBlock_idxRow_lt",
+      "ModularFlatPacking.uniform34_rank_card_le",
+      "ModularFlatPacking.uniform34_rank_empty",
+      "ModularFlatPacking.uniform34_rank_finite_witness",
+      "ModularFlatPacking.uniform34_rank_mono",
+      "ModularFlatPacking.uniform34_rank_submod"
+    ],
+    "spec_mismatches": [],
     "theorem_types": {
       "ModularFlatPacking.FiniteRankMatroid.adapted_basis_span_iff": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (Prod α Real)) {B : Set α} {b : List α},   ModularFlatPacking.IsAdaptedBasis M P B b →     (∀ (t : Real),         Real.instLT.lt 0 t →           Eq (M.rankDrop B (ModularFlatPacking.levelFlat M P t))             (M.rank (Set.instInter.inter B (ModularFlatPacking.levelFlat M P t)))) →       ∀ {j : Nat} (hj : instLTNat.lt j b.length) {t : Real},         Real.instLT.lt 0 t →           Iff             (Set.instMembership.mem               (M.cl                 (Set.instUnion.union (ModularFlatPacking.levelFlat M P t)                   (Set.ofPred fun x => List.instMembership.mem (List.take j b) x)))               (List.instGetElemNatLtLength.getElem b j hj))             (Real.instLE.le t (ModularFlatPacking.ptHeight M P (List.instGetElemNatLtLength.getElem b j hj)))",
       "ModularFlatPacking.FiniteRankMatroid.card_filter_le_rank_inter": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (Prod α Real)) {B : Set α} {S : Finset α},   M.IsBasis B S →     ∀ (t : Real),       instLENat.le (Finset.filter (fun x => Set.instMembership.mem (ModularFlatPacking.levelFlat M P t) x) S).card         (M.rank (Set.instInter.inter B (ModularFlatPacking.levelFlat M P t)))",
@@ -1614,12 +1648,12 @@
       "ModularFlatPacking.pruning_mass_loss_sharp": "∀ (α : Real),   Real.instLT.lt 1 α →     ∀ (L : Nat),       instLENat.le 1 L →         ∀ (β : Real),           Real.instLT.lt α β →             have B := fun x => Set.instSingletonSet.singleton Unit.unit;             have w := fun i => instHPow.hPow β i.val;             And               (Exists fun hist =>                 Exists fun chains =>                   And (ModularFlatPacking.IsPrunedRun ModularFlatPacking.rankOneMatroid B w α L hist chains)                     (And                       (Eq                         (ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid                           (hist (Fin.last (instHAdd.hAdd L 1))))                         (instHPow.hPow β L))                       (Eq                         (ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid                           (ModularFlatPacking.droppedRecords L (chains (Fin.last (instHAdd.hAdd L 1)))                             (hist (Fin.last (instHAdd.hAdd L 1)))))                         1)))               (∀ (c : Real),                 Real.instLT.lt c (Real.instInv.inv (instHPow.hPow α L)) →                   Exists fun β' =>                     Exists fun hist =>                       Exists fun chains =>                         And (Real.instLT.lt α β')                           (And                             (ModularFlatPacking.IsPrunedRun ModularFlatPacking.rankOneMatroid B                               (fun i => instHPow.hPow β' i.val) α L hist chains)                             (Real.instLT.lt                               (instHMul.hMul c                                 (ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid                                   (hist (Fin.last (instHAdd.hAdd L 1)))))                               (ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid                                 (ModularFlatPacking.droppedRecords L (chains (Fin.last (instHAdd.hAdd L 1)))                                   (hist (Fin.last (instHAdd.hAdd L 1))))))))",
       "ModularFlatPacking.ptHeight_eq_min_circuit_tip": "∀ {E : Type u_1} {ι : Type u_2} (M : ModularFlatPacking.FiniteRankMatroid E)   {chains : List (ModularFlatPacking.Chain E ι)},   (List.map (fun c => c.tip.pt) chains).Nodup →     M.IsIndep (ModularFlatPacking.chainTipSet chains) →       (∀ (c : ModularFlatPacking.Chain E ι), List.instMembership.mem chains c → Real.instLT.lt 0 c.tip.label) →         ∀ {b : E},           Not (Set.instMembership.mem (M.cl Set.instEmptyCollection.emptyCollection) b) →             Set.instMembership.mem (M.cl (Finset.instSetLike.coe (ModularFlatPacking.chainTipSet chains))) b →               ∀ {c : ModularFlatPacking.Chain E ι},                 List.instMembership.mem chains c →                   SetLike.instMembership.mem (M.fundamentalCircuit (ModularFlatPacking.chainTipSet chains) b) c.tip.pt →                     (∀ (c' : ModularFlatPacking.Chain E ι),                         List.instMembership.mem chains c' →                           SetLike.instMembership.mem (M.fundamentalCircuit (ModularFlatPacking.chainTipSet chains) b)                               c'.tip.pt →                             Real.instLE.le c.tip.label c'.tip.label) →                       Eq (ModularFlatPacking.ptHeight M (ModularFlatPacking.chainTipPts chains) b) c.tip.label",
       "ModularFlatPacking.ptLabels_subset_of_pts_subset": "∀ {E : Type u_1} {P₁ P₂ : List (Prod E Real)},   (∀ (p : Prod E Real), List.instMembership.mem P₁ p → List.instMembership.mem P₂ p) →     Finset.instPartialOrder.le (ModularFlatPacking.ptLabels P₁) (ModularFlatPacking.ptLabels P₂)",
+      "ModularFlatPacking.rankDrop_cl_singleton_flat": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {e : E},   Not (Set.instMembership.mem (M.cl Set.instEmptyCollection.emptyCollection) e) →     ∀ {F : Set E},       M.IsFlat F → Eq (M.rankDrop (M.cl (Set.instSingletonSet.singleton e)) F) (ite (Set.instMembership.mem F e) 1 0)",
       "ModularFlatPacking.rankOneMatroid_rank_card_le": "∀ (s : Finset Unit), instLENat.le (ite (Finset.instSetLike.coe s).Nonempty 1 0) s.card",
       "ModularFlatPacking.rankOneMatroid_rank_empty": "Eq (ite Set.instEmptyCollection.emptyCollection.Nonempty 1 0) 0",
       "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "∀ (X : Set Unit),   Exists fun s =>     And (Set.instLE.le (Finset.instSetLike.coe s) X)       (Eq (ite (Finset.instSetLike.coe s).Nonempty 1 0) (ite X.Nonempty 1 0))",
       "ModularFlatPacking.rankOneMatroid_rank_mono": "∀ ⦃X Y : Set Unit⦄, Set.instLE.le X Y → instLENat.le (ite X.Nonempty 1 0) (ite Y.Nonempty 1 0)",
       "ModularFlatPacking.rankOneMatroid_rank_submod": "∀ (X Y : Set Unit),   instLENat.le (instHAdd.hAdd (ite (Set.instUnion.union X Y).Nonempty 1 0) (ite (Set.instInter.inter X Y).Nonempty 1 0))     (instHAdd.hAdd (ite X.Nonempty 1 0) (ite Y.Nonempty 1 0))",
-      "ModularFlatPacking.rankDrop_cl_singleton_flat": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {e : E},   Not (Set.instMembership.mem (M.cl Set.instEmptyCollection.emptyCollection) e) →     ∀ {F : Set E},       M.IsFlat F → Eq (M.rankDrop (M.cl (Set.instSingletonSet.singleton e)) F) (ite (Set.instMembership.mem F e) 1 0)",
       "ModularFlatPacking.rank_integral_eq_totalRankGain": "∀ {E : Type u_1} {ι : Type u_2} (M : ModularFlatPacking.FiniteRankMatroid E)   {H : List (ModularFlatPacking.SavedRecord E ι)},   ModularFlatPacking.IsValidHistory M H →     Eq       (ModularFlatPacking.stepIntegral (ModularFlatPacking.ptLabels (ModularFlatPacking.stackPts H)) fun t =>         (M.rank (ModularFlatPacking.levelFlat M (ModularFlatPacking.stackPts H) t)).cast)       (ModularFlatPacking.totalRankGain M H)",
       "ModularFlatPacking.rank_levelFlat_snoc_sub": "∀ {E : Type u_1} {ι : Type u_2} (M : ModularFlatPacking.FiniteRankMatroid E)   {H : List (ModularFlatPacking.SavedRecord E ι)} {r : ModularFlatPacking.SavedRecord E ι},   ModularFlatPacking.IsValidAdmissionStep M H r →     ∀ {t : Real},       Real.instLT.lt 0 t →         Eq           (instHSub.hSub             (M.rank                 (ModularFlatPacking.levelFlat M                   (ModularFlatPacking.stackPts (instHAppendOfAppend.hAppend H (List.cons r List.nil))) t)).cast             (M.rank (ModularFlatPacking.levelFlat M (ModularFlatPacking.stackPts H) t)).cast)           ((Finset.range r.basis.length).sum fun j =>             if hj : instLTNat.lt j r.basis.length then               ite                 (And                   (Real.instLT.lt                     (ModularFlatPacking.ptHeight M (ModularFlatPacking.stackPts H)                       (List.instGetElemNatLtLength.getElem r.basis j hj))                     t)                   (Real.instLE.le t                     (instHAdd.hAdd                       (ModularFlatPacking.ptHeight M (ModularFlatPacking.stackPts H)                         (List.instGetElemNatLtLength.getElem r.basis j hj))                       r.gain)))                 1 0             else 0)",
       "ModularFlatPacking.rank_singleton_eq_one_of_not_mem_cl_empty": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {x : E},   Not (Set.instMembership.mem (M.cl Set.instEmptyCollection.emptyCollection) x) →     Eq (M.rank (Set.instSingletonSet.singleton x)) 1",
@@ -1680,7 +1714,6 @@
       "ModularFlatPacking.unprunedRun_ids_lt": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n : Nat} {B : Fin n → Set E} {w : Fin n → Real}   {α : Real} {hist : Fin (instHAdd.hAdd n 1) → List (ModularFlatPacking.SavedRecord E (Fin n))},   ModularFlatPacking.IsUnprunedRun M B w α hist →     ∀ (k : Fin (instHAdd.hAdd n 1)),       And (List.map ModularFlatPacking.SavedRecord.id (hist k)).Nodup         (∀ (r : ModularFlatPacking.SavedRecord E (Fin n)),           List.instMembership.mem (hist k) r →             And (instLTNat.lt r.id.val k.val) (And (Eq r.block (B r.id)) (Eq r.weight (w r.id))))",
       "ModularFlatPacking.unpruned_fractional_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : Nat} (α : Real),   Real.instLE.le 1 α →     ∀ (B : Fin n → Set E) (w : Fin n → Real),       (∀ (i : Fin n), And (instLENat.le 1 (M.rank (B i))) (instLENat.le (M.rank (B i)) k)) →         ∀ (hist : Fin (instHAdd.hAdd n 1) → List (ModularFlatPacking.SavedRecord E (Fin n))),           ModularFlatPacking.IsUnprunedRun M B w α hist →             have H := hist (Fin.last n);             have T := ModularFlatPacking.reverseScan M H;             have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;             And (ModularFlatPacking.IsPacking M B Tids)               (And (Eq (ModularFlatPacking.recordWeightSum T) (Tids.sum fun e => w e))                 (∀ (x : Fin n → Real),                   ModularFlatPacking.IsFractionalPacking M B x →                     And                       (Real.instLE.le (Finset.univ.sum fun e => instHMul.hMul (w e) (x e))                         (instHMul.hMul α (ModularFlatPacking.totalRankGain M H)))                       (Real.instLE.le (Finset.univ.sum fun e => instHMul.hMul (w e) (x e))                         (instHMul.hMul (instHMul.hMul α k.cast) (Tids.sum fun e => w e)))))"
     },
-    "verify_axiom_queries_count": 239,
     "trusted_definition_surface": [
       "ModularFlatPacking.AreGroupedColsIndep (ModularFlatPacking.ScopeAndSharpness)",
       "ModularFlatPacking.Chain (ModularFlatPacking.Chains)",
@@ -1801,431 +1834,76 @@
       "ModularFlatPacking.totalRankGain (ModularFlatPacking.StreamAndReverse)",
       "ModularFlatPacking.uniform34 (ModularFlatPacking.LocalCriterion)"
     ],
-    "custom_definition_count": 118,
-    "spec_comparator_checked": 148,
-    "spec_comparator_theorems_checked": 20,
-    "spec_comparator_definitions_checked": 128,
-    "spec_mismatches": []
+    "verify_axiom_queries_count": 239
   },
   "kernel_fidelity": {
-    "ok": true,
-    "errors": [],
-    "spec_module": "Challenge",
-    "statements": {
-      "ModularFlatPacking.uniform34_rank_empty": "min 3 {z : Fin 4 | z ∈ ∅}.card = 0",
-      "ModularFlatPacking.uniform34_rank_mono": "∀ ⦃X Y : Set (Fin 4)⦄, X ⊆ Y → min 3 {z : Fin 4 | z ∈ X}.card ≤ min 3 {z : Fin 4 | z ∈ Y}.card",
-      "ModularFlatPacking.uniform34_rank_submod": "∀ (X Y : Set (Fin 4)), min 3 {z : Fin 4 | z ∈ X ∪ Y}.card + min 3 {z : Fin 4 | z ∈ X ∩ Y}.card ≤ min 3 {z : Fin 4 | z ∈ X}.card + min 3 {z : Fin 4 | z ∈ Y}.card",
-      "ModularFlatPacking.uniform34_rank_card_le": "∀ (s : Finset (Fin 4)), min 3 {z : Fin 4 | z ∈ ↑s}.card ≤ s.card",
-      "ModularFlatPacking.uniform34_rank_finite_witness": "∀ (X : Set (Fin 4)), ∃ (s : Finset (Fin 4)), ↑s ⊆ X ∧ min 3 {z : Fin 4 | z ∈ ↑s}.card = min 3 {z : Fin 4 | z ∈ X}.card",
-      "ModularFlatPacking.rankOneMatroid_rank_empty": "(if ∅.Nonempty then 1 else 0) = 0",
-      "ModularFlatPacking.rankOneMatroid_rank_mono": "∀ ⦃X Y : Set Unit⦄, X ⊆ Y → (if X.Nonempty then 1 else 0) ≤ if Y.Nonempty then 1 else 0",
-      "ModularFlatPacking.rankOneMatroid_rank_submod": "∀ (X Y : Set Unit), ((if (X ∪ Y).Nonempty then 1 else 0) + if (X ∩ Y).Nonempty then 1 else 0) ≤ (if X.Nonempty then 1 else 0) + if Y.Nonempty then 1 else 0",
-      "ModularFlatPacking.rankOneMatroid_rank_card_le": "∀ (s : Finset Unit), (if (↑s).Nonempty then 1 else 0) ≤ s.card",
-      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "∀ (X : Set Unit), ∃ (s : Finset Unit), ↑s ⊆ X ∧ (if (↑s).Nonempty then 1 else 0) = if X.Nonempty then 1 else 0",
-      "ModularFlatPacking.directSumMatroid_rank_empty": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E), ∑ j : J, (M j).rank (ModularFlatPacking.compSlice ∅ j) = 0",
-      "ModularFlatPacking.directSumMatroid_rank_mono": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) ⦃X Y : Set (J × E)⦄, X ⊆ Y → ∑ j : J, (M j).rank (ModularFlatPacking.compSlice X j) ≤ ∑ j : J, (M j).rank (ModularFlatPacking.compSlice Y j)",
-      "ModularFlatPacking.directSumMatroid_rank_submod": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) (X Y : Set (J × E)), ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (X ∪ Y) j) + ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (X ∩ Y) j) ≤ ∑ j : J, (M j).rank (ModularFlatPacking.compSlice X j) + ∑ j : J, (M j).rank (ModularFlatPacking.compSlice Y j)",
-      "ModularFlatPacking.directSumMatroid_rank_card_le": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) (s : Finset (J × E)), ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (↑s) j) ≤ s.card",
-      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)), ∃ (s : Finset (J × E)), ↑s ⊆ X ∧ ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (↑s) j) = ∑ j : J, (M j).rank (ModularFlatPacking.compSlice X j)",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "∀ (K : Type u_1) [inst : Field K] (r : ℕ), Module.finrank K ↥(Submodule.span K ∅) = 0",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) ⦃X Y : Set (Fin r → K)⦄, X ⊆ Y → Module.finrank K ↥(Submodule.span K X) ≤ Module.finrank K ↥(Submodule.span K Y)",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (X Y : Set (Fin r → K)), Module.finrank K ↥(Submodule.span K (X ∪ Y)) + Module.finrank K ↥(Submodule.span K (X ∩ Y)) ≤ Module.finrank K ↥(Submodule.span K X) + Module.finrank K ↥(Submodule.span K Y)",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (s : Finset (Fin r → K)), Module.finrank K ↥(Submodule.span K ↑s) ≤ s.card",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (X : Set (Fin r → K)), ∃ (t : Finset (Fin r → K)), ↑t ⊆ X ∧ Module.finrank K ↥(Submodule.span K ↑t) = Module.finrank K ↥(Submodule.span K X)",
-      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "∀ {k : ℕ} (a : Fin k), ↑a * k < k * k",
-      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "∀ {k j : ℕ} (i : Fin (k + 1)), ↑i = j + 1 → ∀ (b : Fin k), j * k + ↑b < k * k",
-      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] (B : ι → Set α) {I : Finset ι}, ModularFlatPacking.IsPacking M B I → ModularFlatPacking.IsFractionalPacking M B fun (e : ι) => if e ∈ I then 1 else 0",
-      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), ∃ (b : List α), ModularFlatPacking.IsAdaptedBasis M P B b",
-      "ModularFlatPacking.local_modularity_criterion": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), ((∀ (t : ℝ), 0 < t → M.rankDrop B (ModularFlatPacking.levelFlat M P t) = M.rank (B ∩ ModularFlatPacking.levelFlat M P t)) ↔ ∃ (b : List α), b.Nodup ∧ M.IsBasis B b.toFinset ∧ List.Pairwise (fun (x y : α) => ModularFlatPacking.ptHeight M P y ≤ ModularFlatPacking.ptHeight M P x) b ∧ (List.map (ModularFlatPacking.ptHeight M P) b).sum = ModularFlatPacking.flatPrice M P B) ∧ ((∀ (t : ℝ), 0 < t → M.rankDrop B (ModularFlatPacking.levelFlat M P t) = M.rank (B ∩ ModularFlatPacking.levelFlat M P t)) ↔ ∃ (b : List α), b.Nodup ∧ M.IsBasis B b.toFinset ∧ ∀ (g : ℝ), 0 < g → List.Pairwise (fun (u v : ℝ) => v ≤ u) (ModularFlatPacking.seqLabels M P g b) ∧ (ModularFlatPacking.seqHeights M P g b).sum = ModularFlatPacking.flatPrice M P B)",
-      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "have B := {0, 1};\nhave P := [(2, 1), (3, 1)];\nModularFlatPacking.uniform34.IsFlat B ∧ ModularFlatPacking.flatPrice ModularFlatPacking.uniform34 P B = 1 ∧ ModularFlatPacking.ptHeight ModularFlatPacking.uniform34 P 0 = 0 ∧ ModularFlatPacking.ptHeight ModularFlatPacking.uniform34 P 1 = 0 ∧ ¬∀ (t : ℝ), 0 < t → ModularFlatPacking.uniform34.rankDrop B (ModularFlatPacking.levelFlat ModularFlatPacking.uniform34 P t) = ModularFlatPacking.uniform34.rank (B ∩ ModularFlatPacking.levelFlat ModularFlatPacking.uniform34 P t)",
-      "ModularFlatPacking.reverseScan_guarantees": "∀ {E : Type u_1} {ι : Type u_2} (M : ModularFlatPacking.FiniteRankMatroid E) {H R : List (ModularFlatPacking.SavedRecord E ι)},\n  ModularFlatPacking.IsValidHistory M H →\n    R.Sublist H →\n      have T := ModularFlatPacking.reverseScan M R;\n      T.Sublist R ∧ M.rank (⋃ r ∈ T, r.block) = (List.map (fun (r : ModularFlatPacking.SavedRecord E ι) => M.rank r.block) T).sum ∧ ModularFlatPacking.recordGainSum R ≤ ModularFlatPacking.recordWeightSum T",
-      "ModularFlatPacking.unpruned_fractional_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ} (α : ℝ),\n  1 ≤ α →\n    ∀ (B : Fin n → Set E) (w : Fin n → ℝ),\n      (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n        ∀ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))),\n          ModularFlatPacking.IsUnprunedRun M B w α hist →\n            have H := hist (Fin.last n);\n            have T := ModularFlatPacking.reverseScan M H;\n            have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;\n            ModularFlatPacking.IsPacking M B Tids ∧ ModularFlatPacking.recordWeightSum T = ∑ e ∈ Tids, w e ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ e : Fin n, w e * x e ≤ α * ModularFlatPacking.totalRankGain M H ∧ ∑ e : Fin n, w e * x e ≤ α * ↑k * ∑ e ∈ Tids, w e",
-      "ModularFlatPacking.conjecture23_fractional_bound": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ),\n  (∀ (i : Fin n), M.IsModularFlat (B i)) →\n    (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n      ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))),\n        ModularFlatPacking.IsUnprunedRun M B w 1 hist ∧\n          have T := ModularFlatPacking.reverseScan M (hist (Fin.last n));\n          have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;\n          ModularFlatPacking.IsPacking M B Tids ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ e : Fin n, w e * x e ≤ ↑k * ∑ e ∈ Tids, w e",
-      "ModularFlatPacking.exists_prunedRun": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ), 1 < α → ∀ (L : ℕ), 1 ≤ L → (∀ (i : Fin n), M.IsModularFlat (B i)) → ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))), ModularFlatPacking.IsPrunedRun M B w α L hist chains",
-      "ModularFlatPacking.pruned_fractional_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k L : ℕ},\n  1 ≤ L →\n    ∀ (α : ℝ),\n      1 < α →\n        ∀ (B : Fin n → Set E) (w : Fin n → ℝ),\n          (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n            ∀ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))),\n              ModularFlatPacking.IsPrunedRun M B w α L hist chains →\n                have H := hist (Fin.last n);\n                have R := ModularFlatPacking.liveRecords L (chains (Fin.last n)) H;\n                have T := ModularFlatPacking.reverseScan M R;\n                have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;\n                (∀ (t : Fin (n + 1)), ModularFlatPacking.totalRankGain M (ModularFlatPacking.droppedRecords L (chains t) (hist t)) ≤ (α ^ L)⁻¹ * ModularFlatPacking.totalRankGain M (hist t) ∧ (ModularFlatPacking.liveRecordIds L (chains t)).card ≤ M.rank Set.univ * L ∧ ∀ (incoming : Fin n), (insert incoming (ModularFlatPacking.liveRecordIds L (chains t))).card ≤ M.rank Set.univ * L + 1) ∧ ModularFlatPacking.IsPacking M B Tids ∧ ModularFlatPacking.recordWeightSum T = ∑ e ∈ Tids, w e ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ e : Fin n, w e * x e ≤ α * ModularFlatPacking.totalRankGain M H ∧ ∑ e : Fin n, w e * x e ≤ α * ↑k / (1 - (α ^ L)⁻¹) * ∑ e ∈ Tids, w e",
-      "ModularFlatPacking.epsilon_approximation_parameters": "∀ (k : ℕ),\n  1 ≤ k →\n    ∀ (ε : ℝ),\n      0 < ε →\n        have α := 1 + ε / (2 * ↑k);\n        1 < α ∧ ∀ (L : ℕ), 1 ≤ L → Real.log (2 * (↑k + ε) / ε) / Real.log α ≤ ↑L → α * ↑k / (1 - (α ^ L)⁻¹) ≤ ↑k + ε",
-      "ModularFlatPacking.pruning_mass_loss_sharp": "∀ (α : ℝ),\n  1 < α →\n    ∀ (L : ℕ),\n      1 ≤ L →\n        ∀ (β : ℝ),\n          α < β →\n            have B := fun (x : Fin (L + 1)) => {()};\n            have w := fun (i : Fin (L + 1)) => β ^ ↑i;\n            (∃ (hist : Fin (L + 2) → List (ModularFlatPacking.SavedRecord Unit (Fin (L + 1)))) (chains : Fin (L + 2) → List (ModularFlatPacking.Chain Unit (Fin (L + 1)))), ModularFlatPacking.IsPrunedRun ModularFlatPacking.rankOneMatroid B w α L hist chains ∧ ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (hist (Fin.last (L + 1))) = β ^ L ∧ ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (ModularFlatPacking.droppedRecords L (chains (Fin.last (L + 1))) (hist (Fin.last (L + 1)))) = 1) ∧ ∀ c < (α ^ L)⁻¹, ∃ (β' : ℝ) (hist : Fin (L + 2) → List (ModularFlatPacking.SavedRecord Unit (Fin (L + 1)))) (chains : Fin (L + 2) → List (ModularFlatPacking.Chain Unit (Fin (L + 1)))), α < β' ∧ ModularFlatPacking.IsPrunedRun ModularFlatPacking.rankOneMatroid B (fun (i : Fin (L + 1)) => β' ^ ↑i) α L hist chains ∧ c * ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (hist (Fin.last (L + 1))) < ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (ModularFlatPacking.droppedRecords L (chains (Fin.last (L + 1))) (hist (Fin.last (L + 1))))",
-      "ModularFlatPacking.submodular_monotone_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ},\n  1 ≤ k →\n    ∀ (α : ℝ),\n      1 < α →\n        ∀ (tailLen : Option ℕ),\n          (∀ (L : ℕ), tailLen = some L → 1 ≤ L) →\n            ∀ (B : Fin n → Set E) (f : Finset (Fin n) → ℝ),\n              ModularFlatPacking.IsNonnegSubmodular f →\n                ModularFlatPacking.IsMonotoneSetFn f →\n                  (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n                    ∀ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))),\n                      ModularFlatPacking.IsSubmodularPathRun M B f α tailLen (fun (x : Fin n) => true) hist chains →\n                        have R := ModularFlatPacking.optLiveRecords tailLen (chains (Fin.last n)) (hist (Fin.last n));\n                        have Tids := ModularFlatPacking.recordIdSet (ModularFlatPacking.reverseScan M R);\n                        have C := ModularFlatPacking.optGainFactor k α tailLen;\n                        ModularFlatPacking.IsPacking M B Tids ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.IsPacking M B O → f O ≤ C * (α * ↑k + α / (α - 1)) * f Tids",
-      "ModularFlatPacking.monotone_submodular_optimal_alpha": "∀ (k : ℕ),\n  1 ≤ k →\n    have α := 1 + 1 / √↑k;\n    1 < α ∧ α * ↑k + α / (α - 1) = ↑k + 1 + 2 * √↑k ∧ ∀ (α' : ℝ), 1 < α' → ↑k + 1 + 2 * √↑k ≤ α' * ↑k + α' / (α' - 1)",
-      "ModularFlatPacking.submodular_general_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ},\n  1 ≤ k →\n    ∀ (α : ℝ),\n      1 < α →\n        ∀ (tailLen : Option ℕ),\n          (∀ (L : ℕ), tailLen = some L → 1 ≤ L) →\n            ∀ (B : Fin n → Set E) (f : Finset (Fin n) → ℝ),\n              ModularFlatPacking.IsNonnegSubmodular f →\n                (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n                  ∀ (hist : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))),\n                    ModularFlatPacking.IsRandomizedSubmodularRun M B f α tailLen hist chains →\n                      have p := 1 / (1 + α * ↑k);\n                      have C := ModularFlatPacking.optGainFactor k α tailLen;\n                      have Tids := fun (ω : Fin n → Bool) => ModularFlatPacking.recordIdSet (ModularFlatPacking.reverseScan M (ModularFlatPacking.optLiveRecords tailLen (chains ω (Fin.last n)) (hist ω (Fin.last n))));\n                      (∀ (ω : Fin n → Bool), ModularFlatPacking.IsPacking M B (Tids ω)) ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.IsPacking M B O → f O ≤ C / (1 - p) * (α * ↑k + α / (α - 1)) * ModularFlatPacking.coinExpect p fun (ω : Fin n → Bool) => f (Tids ω)",
-      "ModularFlatPacking.general_submodular_optimal_alpha": "∀ (k : ℕ),\n  1 ≤ k →\n    have α := 1 + √(↑k + 1) / ↑k;\n    have p := 1 / (1 + α * ↑k);\n    1 < α ∧\n      1 / (1 - p) * (α * ↑k + α / (α - 1)) = ↑k + 2 + 2 * √(↑k + 1) ∧\n        ∀ (α' : ℝ),\n          1 < α' →\n            have p' := 1 / (1 + α' * ↑k);\n            ↑k + 2 + 2 * √(↑k + 1) ≤ 1 / (1 - p') * (α' * ↑k + α' / (α' - 1))",
-      "ModularFlatPacking.kMatroidIntersection_conjecture23": "∀ {E : Type u_1} {n k : ℕ},\n  1 ≤ k →\n    ∀ (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ),\n      (∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅) →\n        have B := fun (i : Fin n) => ModularFlatPacking.matchoidItemFlat M Finset.univ (elem i);\n        ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin k × E) (Fin n))),\n          ModularFlatPacking.IsUnprunedRun (ModularFlatPacking.directSumMatroid M) B w 1 hist ∧\n            have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan (ModularFlatPacking.directSumMatroid M) (hist (Fin.last n)))).toFinset;\n            (∀ (j : Fin k), (M j).rank (⋃ i ∈ Tids, {elem i}) = Tids.card) ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking (ModularFlatPacking.directSumMatroid M) B x → ∑ e : Fin n, w e * x e ≤ ↑k * ∑ e ∈ Tids, w e",
-      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "∀ {E : Type u_1} {n k : ℕ},\n  1 ≤ k →\n    ∀ (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ),\n      (∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅) →\n        have B := fun (i : Fin n) => ModularFlatPacking.matchoidItemFlat M Finset.univ (elem i);\n        (∀ (α : ℝ) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin k × E) (Fin n))),\n            ModularFlatPacking.IsUnprunedRun (ModularFlatPacking.directSumMatroid M) B w α hist →\n              (∀ (t : Fin (n + 1)),\n                  have S := ModularFlatPacking.gjsAlg2Prefix M elem w α ↑t ⋯;\n                  List.map ModularFlatPacking.SavedRecord.id (hist t) = List.map Prod.fst S ∧ ∀ (j : Fin k) (τ : ℝ), 0 < τ → ModularFlatPacking.compSlice (ModularFlatPacking.levelFlat (ModularFlatPacking.directSumMatroid M) (ModularFlatPacking.stackPts (hist t)) τ) j = ModularFlatPacking.levelFlat (M j) (ModularFlatPacking.gjsCompPts elem S j) τ) ∧\n                ∀ (i : Fin n),\n                  have S := ModularFlatPacking.gjsAlg2Prefix M elem w α ↑i ⋯;\n                  (∀ (τ : ℝ), 0 < τ → ↑((ModularFlatPacking.directSumMatroid M).rankDrop (B i) (ModularFlatPacking.levelFlat (ModularFlatPacking.directSumMatroid M) (ModularFlatPacking.stackPts (hist i.castSucc)) τ)) = ∑ j : Fin k, if τ ≤ ModularFlatPacking.ptHeight (M j) (ModularFlatPacking.gjsCompPts elem S j) (elem i) then 1 else 0) ∧ ModularFlatPacking.flatPrice (ModularFlatPacking.directSumMatroid M) (ModularFlatPacking.stackPts (hist i.castSucc)) (B i) = ∑ j : Fin k, ModularFlatPacking.ptHeight (M j) (ModularFlatPacking.gjsCompPts elem S j) (elem i)) ∧\n          have S_final := ModularFlatPacking.gjsAlg2Prefix M elem w 1 n ⋯;\n          ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin k × E) (Fin n))),\n            ModularFlatPacking.IsUnprunedRun (ModularFlatPacking.directSumMatroid M) B w 1 hist ∧\n              List.map ModularFlatPacking.SavedRecord.id (hist (Fin.last n)) = List.map Prod.fst S_final ∧\n                have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan (ModularFlatPacking.directSumMatroid M) (hist (Fin.last n)))).toFinset;\n                Tids ⊆ (List.map Prod.fst S_final).toFinset ∧ (∀ (j : Fin k), (M j).rank (⋃ i ∈ Tids, {elem i}) = Tids.card) ∧ ∀ (x : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ x i) → (∀ (j : Fin k) (F : Set E), (M j).IsFlat F → ∑ i : Fin n, (if elem i ∈ F then 1 else 0) * x i ≤ ↑((M j).rank F)) → ∑ e : Fin n, w e * x e ≤ ↑k * ∑ e ∈ Tids, w e",
-      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (W : Submodule K (Fin r → K)), (ModularFlatPacking.linearSubspaceMatroid K r).IsModularFlat ↑W",
-      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "∀ (K : Type u_1) [inst : Field K] {r n k : ℕ},\n  1 ≤ k →\n    ∀ (P : Fin n → List (Fin r → K)) (w : Fin n → ℝ),\n      (∀ (i : Fin n), LinearIndependent K fun (j : Fin (P i).length) => (P i).get j) →\n        (∀ (i : Fin n), 1 ≤ (P i).length ∧ (P i).length ≤ k) →\n          have M := ModularFlatPacking.linearSubspaceMatroid K r;\n          have B := fun (i : Fin n) => ModularFlatPacking.groupSpan (P i);\n          (∀ (I : Finset (Fin n)), (ModularFlatPacking.IsPacking M B I ↔ Module.finrank K ↥(Submodule.span K (⋃ i ∈ I, {v : Fin r → K | v ∈ P i})) = ∑ i ∈ I, (P i).length) ∧ (Module.finrank K ↥(Submodule.span K (⋃ i ∈ I, {v : Fin r → K | v ∈ P i})) = ∑ i ∈ I, (P i).length ↔ ModularFlatPacking.AreGroupedColsIndep P I)) ∧\n            (∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin r → K) (Fin n))),\n                ModularFlatPacking.IsUnprunedRun M B w 1 hist ∧\n                  have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan M (hist (Fin.last n)))).toFinset;\n                  ModularFlatPacking.AreGroupedColsIndep P Tids ∧ (∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ i : Fin n, w i * x i ≤ ↑k * ∑ i ∈ Tids, w i) ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.AreGroupedColsIndep P O → ∑ i ∈ O, w i ≤ ↑k * ∑ i ∈ Tids, w i) ∧\n              ∀ (ε : ℝ),\n                0 < ε →\n                  have α := 1 + ε / (2 * ↑k);\n                  ∀ (L : ℕ),\n                    1 ≤ L →\n                      Real.log (2 * (↑k + ε) / ε) / Real.log α ≤ ↑L →\n                        ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin r → K) (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain (Fin r → K) (Fin n))),\n                          ModularFlatPacking.IsPrunedRun M B w α L hist chains ∧\n                            (∀ (t : Fin (n + 1)), (ModularFlatPacking.liveRecordIds L (chains t)).card ≤ r * L ∧ ∀ (incoming : Fin n), (insert incoming (ModularFlatPacking.liveRecordIds L (chains t))).card ≤ r * L + 1) ∧\n                              have R := ModularFlatPacking.liveRecords L (chains (Fin.last n)) (hist (Fin.last n));\n                              have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan M R)).toFinset;\n                              ModularFlatPacking.AreGroupedColsIndep P Tids ∧ (∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ i : Fin n, w i * x i ≤ (↑k + ε) * ∑ i ∈ Tids, w i) ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.AreGroupedColsIndep P O → ∑ i ∈ O, w i ≤ (↑k + ε) * ∑ i ∈ Tids, w i",
-      "ModularFlatPacking.factor_k_sharp_linear_blocks": "∀ (K : Type u_1) [inst : Field K] (k : ℕ),\n  1 ≤ k →\n    ∀ (α : ℝ),\n      1 ≤ α →\n        have M := ModularFlatPacking.linearSubspaceMatroid K (k * k);\n        have B := ModularFlatPacking.sharpLinearBlock K k;\n        have w := fun (x : Fin (k + 1)) => 1;\n        (∀ (i : Fin (k + 1)), M.IsModularFlat (B i) ∧ M.rank (B i) = k) ∧\n          (∃ (O : Finset (Fin (k + 1))), ModularFlatPacking.IsPacking M B O ∧ ∑ x ∈ O, 1 = ↑k) ∧\n            (∀ (I : Finset (Fin (k + 1))), ModularFlatPacking.IsPacking M B I → ∑ x ∈ I, 1 ≤ ↑k) ∧\n              ∀ (hist : Fin (k + 2) → List (ModularFlatPacking.SavedRecord (Fin (k * k) → K) (Fin (k + 1)))),\n                ModularFlatPacking.IsUnprunedRun M B w α hist →\n                  have H := hist (Fin.last (k + 1));\n                  (List.map ModularFlatPacking.SavedRecord.id H).toFinset = {0} ∧ ∀ I ⊆ (List.map ModularFlatPacking.SavedRecord.id H).toFinset, ModularFlatPacking.IsPacking M B I → ∑ x ∈ I, 1 ≤ 1"
-    },
-    "statement_sha256": {
-      "ModularFlatPacking.uniform34_rank_empty": "3d585e6e1b8f5b3e01e34ec90a8417287ec3f0970028c8e2570a7baa9170e518",
-      "ModularFlatPacking.uniform34_rank_mono": "c164154e7621c797931fdf9c089a1f86dfac093ba46f29961cfb49bc4986b254",
-      "ModularFlatPacking.uniform34_rank_submod": "ce02fb544539d97f517902279876c89bced54945a9901b830ee2fa10225ce4b2",
-      "ModularFlatPacking.uniform34_rank_card_le": "c3e04fc2be9b85d6c4a00e9a88d28b33d317897724466ffeda845c5d624ea597",
-      "ModularFlatPacking.uniform34_rank_finite_witness": "65b86e984fcb92c98ea2204de398a58fb03d27ca518fafaf2cc7faae127fabfe",
-      "ModularFlatPacking.rankOneMatroid_rank_empty": "d5ef91ac5cacd681a7f851962fd10a096c4b56b60f0ca28a9e83ebb12ad94502",
-      "ModularFlatPacking.rankOneMatroid_rank_mono": "6a0f1b61eed61573789e43584fe4f8637fcfa30c98078a76a4c56d5ac31a82cd",
-      "ModularFlatPacking.rankOneMatroid_rank_submod": "2b0189a76acdeeb2bc67bfde38ec244b416a5451be5e9a9d9a8e72491acea41a",
-      "ModularFlatPacking.rankOneMatroid_rank_card_le": "a982d933c94d0da3e5c23b59cfd77c4164fd97e8d205721ec0cacf7a1d82552f",
-      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "24313828322edcbe2593dc885ee5cd11a5e2aa71577c55af63d561b3227fae8e",
-      "ModularFlatPacking.directSumMatroid_rank_empty": "345c94ad572532684c601e5819f8a5c91c15e109dd288edf0dbb23174137b9e3",
-      "ModularFlatPacking.directSumMatroid_rank_mono": "bf7a815c033897f853d1a783f3ecca743a29a9c7054d2d49cd98905fe49e7ebe",
-      "ModularFlatPacking.directSumMatroid_rank_submod": "0ea829bfe801e54c360a0e51c5a9e4df022ec116bf50a9b71d114f6a49ba4e16",
-      "ModularFlatPacking.directSumMatroid_rank_card_le": "1edb7159dbb3e3f1ad4ee10ff219971d6f9ce9c293ea6323d5c007a2c40f8016",
-      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "b95db633e4cc0ab518827e701deff87f9d821dd055f3dbe037feb179f7287378",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "f537f899a1e4d2c1032d3382b0f8f00c930a0817c2c4c298ae1a238ea4bf5dec",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "843c7a759275f689b7a2049a4bc4cce546715caf4e2bc56c2b76e4ddc23a07c9",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "2a5258d3bca45c433f5f271f9675b47d2557a49026854dad2d7794e88773ad27",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "0deaf925d8bee11fcc2ddd88839478f66d18999caa0648df851ac0aecfc6e7a1",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "d47e9dc3a42f1260a7070c960fbb643a81e489fedbdd754ba85804e0471d33f5",
-      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "fe1fef8d826e1ce8cfcff0238e60b0db8906cd005bb7528b2514a123529752d6",
-      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "4ae3d8210ac83e42ab536ca0b2ecb21c5b0cf34fcc1036ccb324bfef1208b79e",
-      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "86f2f4f518d7a102fec2a001c59851db12eade1b69ec04441db0363a1e7222e3",
-      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "c6056e5e0cc9a4c83f5d4ab40001614b2fe4e7264f75a1c61497efeb433ff974",
-      "ModularFlatPacking.local_modularity_criterion": "e04a5b262096ffb8614f55e08de784dddf46b9973925411d46f7a234e9e205bd",
-      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "fe47643bbf029748a31a82bcfd3e864c4e11e07e0a0a66b2b473d1624d79a575",
-      "ModularFlatPacking.reverseScan_guarantees": "45cb1f2b034a8a0a2d77f0d8daca5bcd6b1d52934894b24c45835d926f687299",
-      "ModularFlatPacking.unpruned_fractional_approximation": "7eb198946cadee88e40d0baa7d3c4f31e90690cf6844c00aa1d7be900376ba55",
-      "ModularFlatPacking.conjecture23_fractional_bound": "ed0ac290f0a11c477aae915aa2d23e9f39d45f74e5322e81172af5ec095669ec",
-      "ModularFlatPacking.exists_prunedRun": "f7f00fe276c16a6c29a0927fc5139834f5e28c56056b185c74c1e63c931b6236",
-      "ModularFlatPacking.pruned_fractional_approximation": "3eb45c90ad40adf006cff7bc2716cdbb5d8ac7d52263c966c1ec200f71bf92bc",
-      "ModularFlatPacking.epsilon_approximation_parameters": "5df13b9362b07de45ee717df91986c878bce937db75e10d94ab91706f97564b4",
-      "ModularFlatPacking.pruning_mass_loss_sharp": "5e5b5e0797a88ca278fc6c30d455ad44588dd3461f54c4413d90a53f07afecd0",
-      "ModularFlatPacking.submodular_monotone_approximation": "39a6ea781e41f7425d8ca822316dcc00cf0075ac0986c7cf0d73c45184a32383",
-      "ModularFlatPacking.monotone_submodular_optimal_alpha": "f864eaf360ee00d4236696bfba4e0df153248c9707290365b33edfd8e6b71331",
-      "ModularFlatPacking.submodular_general_approximation": "b83ce86947706cb7346b8d4659bed9f9c7d40f7f293ae545543f48d4e6d78cca",
-      "ModularFlatPacking.general_submodular_optimal_alpha": "2114d4d75fa89c610cb0381f3f166f0a8cfc7846dbbf8b9bb17c16ee96e332bb",
-      "ModularFlatPacking.kMatroidIntersection_conjecture23": "8c93d03499092daaa97e00995f23df955783c40ab03491ac7fd74568384fb8cc",
-      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "55d45e5b890ed3ed7cd0cce2159423b781c055861cca868c84a9c3c20ced3ac9",
-      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "6573de62ca2f10edae704607d81811c044a2925db64d41db33a2d55693b89dfe",
-      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "0f1feddaf4e8928891965379c60ee21d71c92108865a2a770091301b07528212",
-      "ModularFlatPacking.factor_k_sharp_linear_blocks": "fea88325c66e2969e61c63bf1c7dbcf8d1b067e9b9d07c2f3be93b3f32fd4b53"
-    },
     "binders": {
-      "ModularFlatPacking.uniform34_rank_empty": 0,
-      "ModularFlatPacking.uniform34_rank_mono": 3,
-      "ModularFlatPacking.uniform34_rank_submod": 2,
-      "ModularFlatPacking.uniform34_rank_card_le": 1,
-      "ModularFlatPacking.uniform34_rank_finite_witness": 1,
-      "ModularFlatPacking.rankOneMatroid_rank_empty": 0,
-      "ModularFlatPacking.rankOneMatroid_rank_mono": 3,
-      "ModularFlatPacking.rankOneMatroid_rank_submod": 2,
-      "ModularFlatPacking.rankOneMatroid_rank_card_le": 1,
-      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": 1,
+      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": 4,
+      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": 8,
+      "ModularFlatPacking.conjecture23_fractional_bound": 8,
+      "ModularFlatPacking.directSumMatroid_rank_card_le": 5,
       "ModularFlatPacking.directSumMatroid_rank_empty": 4,
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness": 5,
       "ModularFlatPacking.directSumMatroid_rank_mono": 7,
       "ModularFlatPacking.directSumMatroid_rank_submod": 6,
-      "ModularFlatPacking.directSumMatroid_rank_card_le": 5,
-      "ModularFlatPacking.directSumMatroid_rank_finite_witness": 5,
+      "ModularFlatPacking.epsilon_approximation_parameters": 4,
+      "ModularFlatPacking.exists_prunedRun": 10,
+      "ModularFlatPacking.factor_k_sharp_linear_blocks": 6,
+      "ModularFlatPacking.general_submodular_optimal_alpha": 2,
+      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": 8,
+      "ModularFlatPacking.kMatroidIntersection_conjecture23": 8,
+      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": 10,
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": 4,
       "ModularFlatPacking.linearSubspaceMatroid_rank_empty": 3,
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": 4,
       "ModularFlatPacking.linearSubspaceMatroid_rank_mono": 6,
       "ModularFlatPacking.linearSubspaceMatroid_rank_submod": 5,
-      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": 4,
-      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": 4,
+      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": 4,
+      "ModularFlatPacking.local_modularity_criterion": 4,
+      "ModularFlatPacking.monotone_submodular_optimal_alpha": 2,
+      "ModularFlatPacking.pruned_fractional_approximation": 14,
+      "ModularFlatPacking.pruning_mass_loss_sharp": 6,
+      "ModularFlatPacking.rankOneMatroid_rank_card_le": 1,
+      "ModularFlatPacking.rankOneMatroid_rank_empty": 0,
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": 1,
+      "ModularFlatPacking.rankOneMatroid_rank_mono": 3,
+      "ModularFlatPacking.rankOneMatroid_rank_submod": 2,
+      "ModularFlatPacking.reverseScan_guarantees": 7,
       "ModularFlatPacking.sharpLinearBlock_idx0_lt": 2,
       "ModularFlatPacking.sharpLinearBlock_idxRow_lt": 5,
-      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": 8,
-      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": 4,
-      "ModularFlatPacking.local_modularity_criterion": 4,
-      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": 0,
-      "ModularFlatPacking.reverseScan_guarantees": 7,
-      "ModularFlatPacking.unpruned_fractional_approximation": 11,
-      "ModularFlatPacking.conjecture23_fractional_bound": 8,
-      "ModularFlatPacking.exists_prunedRun": 10,
-      "ModularFlatPacking.pruned_fractional_approximation": 14,
-      "ModularFlatPacking.epsilon_approximation_parameters": 4,
-      "ModularFlatPacking.pruning_mass_loss_sharp": 6,
-      "ModularFlatPacking.submodular_monotone_approximation": 17,
-      "ModularFlatPacking.monotone_submodular_optimal_alpha": 2,
       "ModularFlatPacking.submodular_general_approximation": 16,
-      "ModularFlatPacking.general_submodular_optimal_alpha": 2,
-      "ModularFlatPacking.kMatroidIntersection_conjecture23": 8,
-      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": 8,
-      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": 4,
-      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": 10,
-      "ModularFlatPacking.factor_k_sharp_linear_blocks": 6
+      "ModularFlatPacking.submodular_monotone_approximation": 17,
+      "ModularFlatPacking.uniform34_rank_card_le": 1,
+      "ModularFlatPacking.uniform34_rank_empty": 0,
+      "ModularFlatPacking.uniform34_rank_finite_witness": 1,
+      "ModularFlatPacking.uniform34_rank_mono": 3,
+      "ModularFlatPacking.uniform34_rank_submod": 2,
+      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": 0,
+      "ModularFlatPacking.unpruned_fractional_approximation": 11
     },
-    "witness_coverage": {
-      "ModularFlatPacking.uniform34_rank_empty": "inapplicable",
-      "ModularFlatPacking.uniform34_rank_mono": "required",
-      "ModularFlatPacking.uniform34_rank_submod": "inapplicable",
-      "ModularFlatPacking.uniform34_rank_card_le": "inapplicable",
-      "ModularFlatPacking.uniform34_rank_finite_witness": "inapplicable",
-      "ModularFlatPacking.rankOneMatroid_rank_empty": "inapplicable",
-      "ModularFlatPacking.rankOneMatroid_rank_mono": "required",
-      "ModularFlatPacking.rankOneMatroid_rank_submod": "inapplicable",
-      "ModularFlatPacking.rankOneMatroid_rank_card_le": "inapplicable",
-      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "inapplicable",
-      "ModularFlatPacking.directSumMatroid_rank_empty": "required",
-      "ModularFlatPacking.directSumMatroid_rank_mono": "required",
-      "ModularFlatPacking.directSumMatroid_rank_submod": "required",
-      "ModularFlatPacking.directSumMatroid_rank_card_le": "required",
-      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "required",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "required",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "required",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "required",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "required",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "required",
-      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "required",
-      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "required",
-      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "required",
-      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "required",
-      "ModularFlatPacking.local_modularity_criterion": "required",
-      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "inapplicable",
-      "ModularFlatPacking.reverseScan_guarantees": "required",
-      "ModularFlatPacking.unpruned_fractional_approximation": "required",
-      "ModularFlatPacking.conjecture23_fractional_bound": "required",
-      "ModularFlatPacking.exists_prunedRun": "required",
-      "ModularFlatPacking.pruned_fractional_approximation": "required",
-      "ModularFlatPacking.epsilon_approximation_parameters": "required",
-      "ModularFlatPacking.pruning_mass_loss_sharp": "required",
-      "ModularFlatPacking.submodular_monotone_approximation": "required",
-      "ModularFlatPacking.monotone_submodular_optimal_alpha": "required",
-      "ModularFlatPacking.submodular_general_approximation": "required",
-      "ModularFlatPacking.general_submodular_optimal_alpha": "required",
-      "ModularFlatPacking.kMatroidIntersection_conjecture23": "required",
-      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "required",
-      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "required",
-      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "required",
-      "ModularFlatPacking.factor_k_sharp_linear_blocks": "required"
-    },
-    "nonvacuity": {
-      "ModularFlatPacking.uniform34_rank_empty": "True",
-      "ModularFlatPacking.uniform34_rank_mono": "∃ (X : Set (Fin 4)) (Y : Set (Fin 4)) (_ : X ⊆ Y), True",
-      "ModularFlatPacking.uniform34_rank_submod": "∃ (X : Set (Fin 4)) (Y : Set (Fin 4)), True",
-      "ModularFlatPacking.uniform34_rank_card_le": "∃ (s : Finset (Fin 4)), True",
-      "ModularFlatPacking.uniform34_rank_finite_witness": "∃ (X : Set (Fin 4)), True",
-      "ModularFlatPacking.rankOneMatroid_rank_empty": "True",
-      "ModularFlatPacking.rankOneMatroid_rank_mono": "∃ (X : Set Unit) (Y : Set Unit) (_ : X ⊆ Y), True",
-      "ModularFlatPacking.rankOneMatroid_rank_submod": "∃ (X : Set Unit) (Y : Set Unit), True",
-      "ModularFlatPacking.rankOneMatroid_rank_card_le": "∃ (s : Finset Unit), True",
-      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "∃ (X : Set Unit), True",
-      "ModularFlatPacking.directSumMatroid_rank_empty": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E), True",
-      "ModularFlatPacking.directSumMatroid_rank_mono": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)) (Y : Set (J × E)) (_ : X ⊆ Y), True",
-      "ModularFlatPacking.directSumMatroid_rank_submod": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)) (Y : Set (J × E)), True",
-      "ModularFlatPacking.directSumMatroid_rank_card_le": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (s : Finset (J × E)), True",
-      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)), True",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "∃ (K : Type u_1) (inst : Field K) (r : ℕ), True",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (X : Set (Fin r → K)) (Y : Set (Fin r → K)) (_ : X ⊆ Y), True",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (X : Set (Fin r → K)) (Y : Set (Fin r → K)), True",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (s : Finset (Fin r → K)), True",
-      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (X : Set (Fin r → K)), True",
-      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "∃ (k : ℕ) (a : Fin k), True",
-      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "∃ (k : ℕ) (j : ℕ) (i : Fin (k + 1)) (_ : ↑i = j + 1) (b : Fin k), True",
-      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "∃ (α : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid α) (ι : Type u_2) (inst : Fintype ι) (inst : DecidableEq ι) (B : ι → Set α) (I : Finset ι) (_ : ModularFlatPacking.IsPacking M B I), True",
-      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "∃ (α : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), True",
-      "ModularFlatPacking.local_modularity_criterion": "∃ (α : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), True",
-      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "True",
-      "ModularFlatPacking.reverseScan_guarantees": "∃ (E : Type u_1) (ι : Type u_2) (M : ModularFlatPacking.FiniteRankMatroid E) (H : List (ModularFlatPacking.SavedRecord E ι)) (R : List (ModularFlatPacking.SavedRecord E ι)) (_ : ModularFlatPacking.IsValidHistory M H) (_ : R.Sublist H), True",
-      "ModularFlatPacking.unpruned_fractional_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (α : ℝ) (_ : 1 ≤ α) (B : Fin n → Set E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (_ : ModularFlatPacking.IsUnprunedRun M B w α hist), True",
-      "ModularFlatPacking.conjecture23_fractional_bound": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (B : Fin n → Set E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), M.IsModularFlat (B i)) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k), True",
-      "ModularFlatPacking.exists_prunedRun": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ) (_ : 1 < α) (L : ℕ) (_ : 1 ≤ L) (_ : ∀ (i : Fin n), M.IsModularFlat (B i)), True",
-      "ModularFlatPacking.pruned_fractional_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (L : ℕ) (_ : 1 ≤ L) (α : ℝ) (_ : 1 < α) (B : Fin n → Set E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))) (_ : ModularFlatPacking.IsPrunedRun M B w α L hist chains), True",
-      "ModularFlatPacking.epsilon_approximation_parameters": "∃ (k : ℕ) (_ : 1 ≤ k) (ε : ℝ) (_ : 0 < ε), True",
-      "ModularFlatPacking.pruning_mass_loss_sharp": "∃ (α : ℝ) (_ : 1 < α) (L : ℕ) (_ : 1 ≤ L) (β : ℝ) (_ : α < β), True",
-      "ModularFlatPacking.submodular_monotone_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (α : ℝ) (_ : 1 < α) (tailLen : Option ℕ) (_ : ∀ (L : ℕ), tailLen = some L → 1 ≤ L) (B : Fin n → Set E) (f : Finset (Fin n) → ℝ) (_ : ModularFlatPacking.IsNonnegSubmodular f) (_ : ModularFlatPacking.IsMonotoneSetFn f) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))) (_ : ModularFlatPacking.IsSubmodularPathRun M B f α tailLen (fun (x : Fin n) => true) hist chains), True",
-      "ModularFlatPacking.monotone_submodular_optimal_alpha": "∃ (k : ℕ) (_ : 1 ≤ k), True",
-      "ModularFlatPacking.submodular_general_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (α : ℝ) (_ : 1 < α) (tailLen : Option ℕ) (_ : ∀ (L : ℕ), tailLen = some L → 1 ≤ L) (B : Fin n → Set E) (f : Finset (Fin n) → ℝ) (_ : ModularFlatPacking.IsNonnegSubmodular f) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))) (_ : ModularFlatPacking.IsRandomizedSubmodularRun M B f α tailLen hist chains), True",
-      "ModularFlatPacking.general_submodular_optimal_alpha": "∃ (k : ℕ) (_ : 1 ≤ k), True",
-      "ModularFlatPacking.kMatroidIntersection_conjecture23": "∃ (E : Type u_1) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅), True",
-      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "∃ (E : Type u_1) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅), True",
-      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (W : Submodule K (Fin r → K)), True",
-      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (P : Fin n → List (Fin r → K)) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), LinearIndependent K fun (j : Fin (P i).length) => (P i).get j) (_ : ∀ (i : Fin n), 1 ≤ (P i).length ∧ (P i).length ≤ k), True",
-      "ModularFlatPacking.factor_k_sharp_linear_blocks": "∃ (K : Type u_1) (inst : Field K) (k : ℕ) (_ : 1 ≤ k) (α : ℝ) (_ : 1 ≤ α), True"
-    },
-    "witnesses": {
-      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": [
-        "ModularFlatPacking.Sanity.witness_exists_adapted_basis",
-        "ModularFlatPacking.Sanity.witness_local_modularity_criterion"
+    "definition_tests": {
+      "affirmative": [
+        "ModularFlatPacking.Sanity.sanity_adapted_and_records_pos_neg",
+        "ModularFlatPacking.Sanity.sanity_chains_pos_neg",
+        "ModularFlatPacking.Sanity.sanity_cl_pos",
+        "ModularFlatPacking.Sanity.sanity_gjs_and_grouped_cols_pos",
+        "ModularFlatPacking.Sanity.sanity_packing_and_fractional_pos_neg",
+        "ModularFlatPacking.Sanity.sanity_rankOne_pos",
+        "ModularFlatPacking.Sanity.sanity_recordChainEntries_and_runs_pos",
+        "ModularFlatPacking.Sanity.sanity_stepIntegral_and_levels_pos_neg",
+        "ModularFlatPacking.Sanity.sanity_submodular_and_scope_pos_neg",
+        "ModularFlatPacking.Sanity.sanity_submodular_nontrivial_semantics",
+        "ModularFlatPacking.Sanity.sanity_uniform34_neg"
       ],
-      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": [
-        "ModularFlatPacking.Sanity.witness_packing_indicator_isFractionalPacking"
-      ],
-      "ModularFlatPacking.conjecture23_fractional_bound": [
-        "ModularFlatPacking.Sanity.witness_conjecture23_fractional_bound"
-      ],
-      "ModularFlatPacking.directSumMatroid_rank_card_le": [
-        "ModularFlatPacking.Sanity.directSumMatroid_rank_card_le_nonvacuous"
-      ],
-      "ModularFlatPacking.directSumMatroid_rank_empty": [
-        "ModularFlatPacking.Sanity.directSumMatroid_rank_empty_nonvacuous"
-      ],
-      "ModularFlatPacking.directSumMatroid_rank_finite_witness": [
-        "ModularFlatPacking.Sanity.directSumMatroid_rank_finite_witness_nonvacuous"
-      ],
-      "ModularFlatPacking.directSumMatroid_rank_mono": [
-        "ModularFlatPacking.Sanity.directSumMatroid_rank_mono_nonvacuous"
-      ],
-      "ModularFlatPacking.directSumMatroid_rank_submod": [
-        "ModularFlatPacking.Sanity.directSumMatroid_rank_submod_nonvacuous"
-      ],
-      "ModularFlatPacking.epsilon_approximation_parameters": [
-        "ModularFlatPacking.Sanity.witness_epsilon_approximation_parameters"
-      ],
-      "ModularFlatPacking.exists_prunedRun": [
-        "ModularFlatPacking.Sanity.witness_exists_prunedRun"
-      ],
-      "ModularFlatPacking.factor_k_sharp_linear_blocks": [
-        "ModularFlatPacking.Sanity.witness_factor_k_sharp_linear_blocks"
-      ],
-      "ModularFlatPacking.general_submodular_optimal_alpha": [
-        "ModularFlatPacking.Sanity.witness_general_submodular_optimal_alpha",
-        "ModularFlatPacking.Sanity.witness_monotone_submodular_optimal_alpha"
-      ],
-      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": [
-        "ModularFlatPacking.Sanity.witness_gjsAlg2_stack_equivalence_and_conjecture23",
-        "ModularFlatPacking.Sanity.witness_kMatroidIntersection_conjecture23"
-      ],
-      "ModularFlatPacking.kMatroidIntersection_conjecture23": [
-        "ModularFlatPacking.Sanity.witness_gjsAlg2_stack_equivalence_and_conjecture23",
-        "ModularFlatPacking.Sanity.witness_kMatroidIntersection_conjecture23"
-      ],
-      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": [
-        "ModularFlatPacking.Sanity.witness_linearMatroidParity_grouped_columns_streaming"
-      ],
-      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": [
-        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_card_le_nonvacuous"
-      ],
-      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": [
-        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_empty_nonvacuous"
-      ],
-      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": [
-        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_finite_witness_nonvacuous"
-      ],
-      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": [
-        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_mono_nonvacuous"
-      ],
-      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": [
-        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_submod_nonvacuous"
-      ],
-      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": [
-        "ModularFlatPacking.Sanity.witness_linearSubspaceMatroid_submodule_isModularFlat"
-      ],
-      "ModularFlatPacking.local_modularity_criterion": [
-        "ModularFlatPacking.Sanity.witness_exists_adapted_basis",
-        "ModularFlatPacking.Sanity.witness_local_modularity_criterion"
-      ],
-      "ModularFlatPacking.monotone_submodular_optimal_alpha": [
-        "ModularFlatPacking.Sanity.witness_general_submodular_optimal_alpha",
-        "ModularFlatPacking.Sanity.witness_monotone_submodular_optimal_alpha"
-      ],
-      "ModularFlatPacking.pruned_fractional_approximation": [
-        "ModularFlatPacking.Sanity.witness_pruned_fractional_approximation"
-      ],
-      "ModularFlatPacking.pruning_mass_loss_sharp": [
-        "ModularFlatPacking.Sanity.witness_pruning_mass_loss_sharp"
-      ],
-      "ModularFlatPacking.rankOneMatroid_rank_card_le": [],
-      "ModularFlatPacking.rankOneMatroid_rank_empty": [],
-      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": [],
-      "ModularFlatPacking.rankOneMatroid_rank_mono": [
-        "ModularFlatPacking.Sanity.rankOneMatroid_rank_mono_nonvacuous"
-      ],
-      "ModularFlatPacking.rankOneMatroid_rank_submod": [],
-      "ModularFlatPacking.reverseScan_guarantees": [
-        "ModularFlatPacking.Sanity.witness_reverseScan_guarantees"
-      ],
-      "ModularFlatPacking.sharpLinearBlock_idx0_lt": [
-        "ModularFlatPacking.Sanity.sharpLinearBlock_idx0_lt_nonvacuous"
-      ],
-      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": [
-        "ModularFlatPacking.Sanity.sharpLinearBlock_idxRow_lt_nonvacuous"
-      ],
-      "ModularFlatPacking.submodular_general_approximation": [
-        "ModularFlatPacking.Sanity.witness_submodular_general_approximation"
-      ],
-      "ModularFlatPacking.submodular_monotone_approximation": [
-        "ModularFlatPacking.Sanity.witness_submodular_monotone_approximation"
-      ],
-      "ModularFlatPacking.uniform34_rank_card_le": [],
-      "ModularFlatPacking.uniform34_rank_empty": [],
-      "ModularFlatPacking.uniform34_rank_finite_witness": [],
-      "ModularFlatPacking.uniform34_rank_mono": [
-        "ModularFlatPacking.Sanity.uniform34_rank_mono_nonvacuous"
-      ],
-      "ModularFlatPacking.uniform34_rank_submod": [],
-      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": [],
-      "ModularFlatPacking.unpruned_fractional_approximation": [
-        "ModularFlatPacking.Sanity.witness_unpruned_fractional_approximation"
+      "negative": [
+        "ModularFlatPacking.Sanity.sanity_neg_chains_and_pruning",
+        "ModularFlatPacking.Sanity.sanity_neg_gjs_and_grouped_cols",
+        "ModularFlatPacking.Sanity.sanity_neg_levels_and_integral",
+        "ModularFlatPacking.Sanity.sanity_neg_matroid_and_packing",
+        "ModularFlatPacking.Sanity.sanity_neg_records_and_reverseScan",
+        "ModularFlatPacking.Sanity.sanity_neg_submodular_and_scope"
       ]
     },
-    "surface": [
-      "ModularFlatPacking.compSlice",
-      "ModularFlatPacking.FiniteRankMatroid",
-      "ModularFlatPacking.FiniteRankMatroid.mk",
-      "ModularFlatPacking.IsFractionalPacking",
-      "ModularFlatPacking.FiniteRankMatroid.rankDrop",
-      "ModularFlatPacking.FiniteRankMatroid.IsFlat",
-      "ModularFlatPacking.FiniteRankMatroid.cl",
-      "ModularFlatPacking.IsPacking",
-      "ModularFlatPacking.IsAdaptedBasis",
-      "ModularFlatPacking.levelFlat",
-      "ModularFlatPacking.levelPts",
-      "ModularFlatPacking.ptHeight",
-      "ModularFlatPacking.FiniteRankMatroid.IsBasis",
-      "ModularFlatPacking.FiniteRankMatroid.IsIndep",
-      "ModularFlatPacking.seqHeights",
-      "ModularFlatPacking.seqInsertAux",
-      "ModularFlatPacking.seqLabels",
-      "ModularFlatPacking.flatPrice",
-      "ModularFlatPacking.ptLabels",
-      "ModularFlatPacking.stepIntegral",
-      "ModularFlatPacking.posLevels",
-      "ModularFlatPacking.staircaseSum",
-      "ModularFlatPacking.uniform34",
-      "ModularFlatPacking.recordWeightSum",
-      "ModularFlatPacking.SavedRecord",
-      "ModularFlatPacking.SavedRecord.mk",
-      "ModularFlatPacking.recordGainSum",
-      "ModularFlatPacking.reverseScan",
-      "ModularFlatPacking.reverseScanRev",
-      "ModularFlatPacking.reverseScanAccepts",
-      "ModularFlatPacking.stackPts",
-      "ModularFlatPacking.recordPts",
-      "ModularFlatPacking.IsValidHistory",
-      "ModularFlatPacking.IsValidHistory.snoc",
-      "ModularFlatPacking.IsValidAdmissionStep",
-      "ModularFlatPacking.IsValidHistory.nil",
-      "ModularFlatPacking.totalRankGain",
-      "ModularFlatPacking.IsUnprunedRun",
-      "ModularFlatPacking.FiniteRankMatroid.IsModularFlat",
-      "ModularFlatPacking.IsPrunedRun",
-      "ModularFlatPacking.recordChainEntries",
-      "ModularFlatPacking.ChainEntry.mk",
-      "ModularFlatPacking.ChainEntry",
-      "ModularFlatPacking.IsChainBatchStep",
-      "ModularFlatPacking.IsChainBatchStep.cons",
-      "ModularFlatPacking.IsChainPointStep",
-      "ModularFlatPacking.Chain",
-      "ModularFlatPacking.Chain.mk",
-      "ModularFlatPacking.FiniteRankMatroid.fundamentalCircuit",
-      "ModularFlatPacking.chainTipSet",
-      "ModularFlatPacking.IsChainBatchStep.nil",
-      "ModularFlatPacking.liveRecords",
-      "ModularFlatPacking.liveRecordIds",
-      "ModularFlatPacking.Chain.tail",
-      "ModularFlatPacking.Chain.entries",
-      "ModularFlatPacking.droppedRecords",
-      "ModularFlatPacking.rankOneMatroid",
-      "ModularFlatPacking.optGainFactor",
-      "ModularFlatPacking.optLossCoeff",
-      "ModularFlatPacking.recordIdSet",
-      "ModularFlatPacking.optLiveRecords",
-      "ModularFlatPacking.IsSubmodularPathRun",
-      "ModularFlatPacking.IsMonotoneSetFn",
-      "ModularFlatPacking.IsNonnegSubmodular",
-      "ModularFlatPacking.coinExpect",
-      "ModularFlatPacking.coinProb",
-      "ModularFlatPacking.IsRandomizedSubmodularRun",
-      "ModularFlatPacking.directSumMatroid",
-      "ModularFlatPacking.matchoidItemFlat",
-      "ModularFlatPacking.gjsCompPts",
-      "ModularFlatPacking.gjsAlg2Prefix",
-      "ModularFlatPacking.gjsAlg2Step",
-      "ModularFlatPacking.linearSubspaceMatroid",
-      "ModularFlatPacking.AreGroupedColsIndep",
-      "ModularFlatPacking.groupSpan",
-      "ModularFlatPacking.sharpLinearBlock",
-      "ModularFlatPacking.coordSubspace"
-    ],
     "domain_model_surface": [
       "ModularFlatPacking.compSlice",
       "ModularFlatPacking.FiniteRankMatroid",
@@ -2297,21 +1975,19 @@
       "ModularFlatPacking.sharpLinearBlock",
       "ModularFlatPacking.coordSubspace"
     ],
+    "errors": [],
     "footguns": [
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "nat_truncating_sub",
         "declaration": "ModularFlatPacking.FiniteRankMatroid.rankDrop",
         "details": [
           "HSub.hSub at Nat"
         ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
         "details": [
           "HDiv.hDiv",
@@ -2319,107 +1995,107 @@
           "Inv.inv",
           "Inv.inv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "ModularFlatPacking.epsilon_approximation_parameters",
         "details": [
           "Real.log"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "ModularFlatPacking.general_submodular_optimal_alpha",
         "details": [
           "Real.sqrt"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming",
         "details": [
           "Real.log"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "junk_value_api",
         "declaration": "ModularFlatPacking.monotone_submodular_optimal_alpha",
         "details": [
           "Real.sqrt"
         ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.optGainFactor",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.optLossCoeff",
         "details": [
           "Inv.inv",
           "Inv.inv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.pruned_fractional_approximation",
         "details": [
           "HDiv.hDiv",
@@ -2427,42 +2103,90 @@
           "Inv.inv",
           "Inv.inv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.pruning_mass_loss_sharp",
         "details": [
           "Inv.inv",
           "Inv.inv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.submodular_general_approximation",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       },
       {
-        "file": "Challenge",
-        "line": null,
-        "kind": "division_operator",
         "declaration": "ModularFlatPacking.submodular_monotone_approximation",
         "details": [
           "HDiv.hDiv",
           "HDiv.hDiv at Real"
         ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
         "source": "kernel"
       }
     ],
+    "nonvacuity": {
+      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "∃ (α : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), True",
+      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "∃ (α : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid α) (ι : Type u_2) (inst : Fintype ι) (inst : DecidableEq ι) (B : ι → Set α) (I : Finset ι) (_ : ModularFlatPacking.IsPacking M B I), True",
+      "ModularFlatPacking.conjecture23_fractional_bound": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (B : Fin n → Set E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), M.IsModularFlat (B i)) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k), True",
+      "ModularFlatPacking.directSumMatroid_rank_card_le": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (s : Finset (J × E)), True",
+      "ModularFlatPacking.directSumMatroid_rank_empty": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E), True",
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)), True",
+      "ModularFlatPacking.directSumMatroid_rank_mono": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)) (Y : Set (J × E)) (_ : X ⊆ Y), True",
+      "ModularFlatPacking.directSumMatroid_rank_submod": "∃ (J : Type u_1) (E : Type u_2) (inst : Fintype J) (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)) (Y : Set (J × E)), True",
+      "ModularFlatPacking.epsilon_approximation_parameters": "∃ (k : ℕ) (_ : 1 ≤ k) (ε : ℝ) (_ : 0 < ε), True",
+      "ModularFlatPacking.exists_prunedRun": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ) (_ : 1 < α) (L : ℕ) (_ : 1 ≤ L) (_ : ∀ (i : Fin n), M.IsModularFlat (B i)), True",
+      "ModularFlatPacking.factor_k_sharp_linear_blocks": "∃ (K : Type u_1) (inst : Field K) (k : ℕ) (_ : 1 ≤ k) (α : ℝ) (_ : 1 ≤ α), True",
+      "ModularFlatPacking.general_submodular_optimal_alpha": "∃ (k : ℕ) (_ : 1 ≤ k), True",
+      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "∃ (E : Type u_1) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅), True",
+      "ModularFlatPacking.kMatroidIntersection_conjecture23": "∃ (E : Type u_1) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅), True",
+      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (P : Fin n → List (Fin r → K)) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), LinearIndependent K fun (j : Fin (P i).length) => (P i).get j) (_ : ∀ (i : Fin n), 1 ≤ (P i).length ∧ (P i).length ≤ k), True",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (s : Finset (Fin r → K)), True",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "∃ (K : Type u_1) (inst : Field K) (r : ℕ), True",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (X : Set (Fin r → K)), True",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (X : Set (Fin r → K)) (Y : Set (Fin r → K)) (_ : X ⊆ Y), True",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (X : Set (Fin r → K)) (Y : Set (Fin r → K)), True",
+      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "∃ (K : Type u_1) (inst : Field K) (r : ℕ) (W : Submodule K (Fin r → K)), True",
+      "ModularFlatPacking.local_modularity_criterion": "∃ (α : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), True",
+      "ModularFlatPacking.monotone_submodular_optimal_alpha": "∃ (k : ℕ) (_ : 1 ≤ k), True",
+      "ModularFlatPacking.pruned_fractional_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (L : ℕ) (_ : 1 ≤ L) (α : ℝ) (_ : 1 < α) (B : Fin n → Set E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))) (_ : ModularFlatPacking.IsPrunedRun M B w α L hist chains), True",
+      "ModularFlatPacking.pruning_mass_loss_sharp": "∃ (α : ℝ) (_ : 1 < α) (L : ℕ) (_ : 1 ≤ L) (β : ℝ) (_ : α < β), True",
+      "ModularFlatPacking.rankOneMatroid_rank_card_le": "∃ (s : Finset Unit), True",
+      "ModularFlatPacking.rankOneMatroid_rank_empty": "True",
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "∃ (X : Set Unit), True",
+      "ModularFlatPacking.rankOneMatroid_rank_mono": "∃ (X : Set Unit) (Y : Set Unit) (_ : X ⊆ Y), True",
+      "ModularFlatPacking.rankOneMatroid_rank_submod": "∃ (X : Set Unit) (Y : Set Unit), True",
+      "ModularFlatPacking.reverseScan_guarantees": "∃ (E : Type u_1) (ι : Type u_2) (M : ModularFlatPacking.FiniteRankMatroid E) (H : List (ModularFlatPacking.SavedRecord E ι)) (R : List (ModularFlatPacking.SavedRecord E ι)) (_ : ModularFlatPacking.IsValidHistory M H) (_ : R.Sublist H), True",
+      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "∃ (k : ℕ) (a : Fin k), True",
+      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "∃ (k : ℕ) (j : ℕ) (i : Fin (k + 1)) (_ : ↑i = j + 1) (b : Fin k), True",
+      "ModularFlatPacking.submodular_general_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (α : ℝ) (_ : 1 < α) (tailLen : Option ℕ) (_ : ∀ (L : ℕ), tailLen = some L → 1 ≤ L) (B : Fin n → Set E) (f : Finset (Fin n) → ℝ) (_ : ModularFlatPacking.IsNonnegSubmodular f) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))) (_ : ModularFlatPacking.IsRandomizedSubmodularRun M B f α tailLen hist chains), True",
+      "ModularFlatPacking.submodular_monotone_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (_ : 1 ≤ k) (α : ℝ) (_ : 1 < α) (tailLen : Option ℕ) (_ : ∀ (L : ℕ), tailLen = some L → 1 ≤ L) (B : Fin n → Set E) (f : Finset (Fin n) → ℝ) (_ : ModularFlatPacking.IsNonnegSubmodular f) (_ : ModularFlatPacking.IsMonotoneSetFn f) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))) (_ : ModularFlatPacking.IsSubmodularPathRun M B f α tailLen (fun (x : Fin n) => true) hist chains), True",
+      "ModularFlatPacking.uniform34_rank_card_le": "∃ (s : Finset (Fin 4)), True",
+      "ModularFlatPacking.uniform34_rank_empty": "True",
+      "ModularFlatPacking.uniform34_rank_finite_witness": "∃ (X : Set (Fin 4)), True",
+      "ModularFlatPacking.uniform34_rank_mono": "∃ (X : Set (Fin 4)) (Y : Set (Fin 4)) (_ : X ⊆ Y), True",
+      "ModularFlatPacking.uniform34_rank_submod": "∃ (X : Set (Fin 4)) (Y : Set (Fin 4)), True",
+      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "True",
+      "ModularFlatPacking.unpruned_fractional_approximation": "∃ (E : Type u_1) (M : ModularFlatPacking.FiniteRankMatroid E) (n : ℕ) (k : ℕ) (α : ℝ) (_ : 1 ≤ α) (B : Fin n → Set E) (w : Fin n → ℝ) (_ : ∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (_ : ModularFlatPacking.IsUnprunedRun M B w α hist), True"
+    },
+    "ok": true,
     "orphan_instances": [],
     "sanity_theorems": [
       {
@@ -3308,27 +3032,332 @@
         "statement": "¬(ModularFlatPacking.rankOneMatroid.rank {()} = 0 ∨ () ∈ ModularFlatPacking.rankOneMatroid.cl ∅ ∨ ModularFlatPacking.uniform34.IsFlat {0, 1, 2} ∨ ModularFlatPacking.uniform34.IsIndep Finset.univ ∨ ModularFlatPacking.uniform34.IsBasis Set.univ {0, 1} ∨ ModularFlatPacking.rankOneMatroid.rankDrop {()} {()} = 0 ∨ ModularFlatPacking.uniform34.IsModularFlat {0, 1} ∨ ModularFlatPacking.IsPacking ModularFlatPacking.rankOneMatroid (fun (x : Fin 2) => {()}) Finset.univ ∨ ModularFlatPacking.IsFractionalPacking ModularFlatPacking.rankOneMatroid (fun (x : Fin 2) => {()}) fun (x : Fin 2) => 1)"
       }
     ],
-    "definition_tests": {
-      "affirmative": [
-        "ModularFlatPacking.Sanity.sanity_adapted_and_records_pos_neg",
-        "ModularFlatPacking.Sanity.sanity_chains_pos_neg",
-        "ModularFlatPacking.Sanity.sanity_cl_pos",
-        "ModularFlatPacking.Sanity.sanity_gjs_and_grouped_cols_pos",
-        "ModularFlatPacking.Sanity.sanity_packing_and_fractional_pos_neg",
-        "ModularFlatPacking.Sanity.sanity_rankOne_pos",
-        "ModularFlatPacking.Sanity.sanity_recordChainEntries_and_runs_pos",
-        "ModularFlatPacking.Sanity.sanity_stepIntegral_and_levels_pos_neg",
-        "ModularFlatPacking.Sanity.sanity_submodular_and_scope_pos_neg",
-        "ModularFlatPacking.Sanity.sanity_submodular_nontrivial_semantics",
-        "ModularFlatPacking.Sanity.sanity_uniform34_neg"
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "c6056e5e0cc9a4c83f5d4ab40001614b2fe4e7264f75a1c61497efeb433ff974",
+      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "86f2f4f518d7a102fec2a001c59851db12eade1b69ec04441db0363a1e7222e3",
+      "ModularFlatPacking.conjecture23_fractional_bound": "ed0ac290f0a11c477aae915aa2d23e9f39d45f74e5322e81172af5ec095669ec",
+      "ModularFlatPacking.directSumMatroid_rank_card_le": "1edb7159dbb3e3f1ad4ee10ff219971d6f9ce9c293ea6323d5c007a2c40f8016",
+      "ModularFlatPacking.directSumMatroid_rank_empty": "345c94ad572532684c601e5819f8a5c91c15e109dd288edf0dbb23174137b9e3",
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "b95db633e4cc0ab518827e701deff87f9d821dd055f3dbe037feb179f7287378",
+      "ModularFlatPacking.directSumMatroid_rank_mono": "bf7a815c033897f853d1a783f3ecca743a29a9c7054d2d49cd98905fe49e7ebe",
+      "ModularFlatPacking.directSumMatroid_rank_submod": "0ea829bfe801e54c360a0e51c5a9e4df022ec116bf50a9b71d114f6a49ba4e16",
+      "ModularFlatPacking.epsilon_approximation_parameters": "5df13b9362b07de45ee717df91986c878bce937db75e10d94ab91706f97564b4",
+      "ModularFlatPacking.exists_prunedRun": "f7f00fe276c16a6c29a0927fc5139834f5e28c56056b185c74c1e63c931b6236",
+      "ModularFlatPacking.factor_k_sharp_linear_blocks": "fea88325c66e2969e61c63bf1c7dbcf8d1b067e9b9d07c2f3be93b3f32fd4b53",
+      "ModularFlatPacking.general_submodular_optimal_alpha": "2114d4d75fa89c610cb0381f3f166f0a8cfc7846dbbf8b9bb17c16ee96e332bb",
+      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "55d45e5b890ed3ed7cd0cce2159423b781c055861cca868c84a9c3c20ced3ac9",
+      "ModularFlatPacking.kMatroidIntersection_conjecture23": "8c93d03499092daaa97e00995f23df955783c40ab03491ac7fd74568384fb8cc",
+      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "0f1feddaf4e8928891965379c60ee21d71c92108865a2a770091301b07528212",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "0deaf925d8bee11fcc2ddd88839478f66d18999caa0648df851ac0aecfc6e7a1",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "f537f899a1e4d2c1032d3382b0f8f00c930a0817c2c4c298ae1a238ea4bf5dec",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "d47e9dc3a42f1260a7070c960fbb643a81e489fedbdd754ba85804e0471d33f5",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "843c7a759275f689b7a2049a4bc4cce546715caf4e2bc56c2b76e4ddc23a07c9",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "2a5258d3bca45c433f5f271f9675b47d2557a49026854dad2d7794e88773ad27",
+      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "6573de62ca2f10edae704607d81811c044a2925db64d41db33a2d55693b89dfe",
+      "ModularFlatPacking.local_modularity_criterion": "e04a5b262096ffb8614f55e08de784dddf46b9973925411d46f7a234e9e205bd",
+      "ModularFlatPacking.monotone_submodular_optimal_alpha": "f864eaf360ee00d4236696bfba4e0df153248c9707290365b33edfd8e6b71331",
+      "ModularFlatPacking.pruned_fractional_approximation": "3eb45c90ad40adf006cff7bc2716cdbb5d8ac7d52263c966c1ec200f71bf92bc",
+      "ModularFlatPacking.pruning_mass_loss_sharp": "5e5b5e0797a88ca278fc6c30d455ad44588dd3461f54c4413d90a53f07afecd0",
+      "ModularFlatPacking.rankOneMatroid_rank_card_le": "a982d933c94d0da3e5c23b59cfd77c4164fd97e8d205721ec0cacf7a1d82552f",
+      "ModularFlatPacking.rankOneMatroid_rank_empty": "d5ef91ac5cacd681a7f851962fd10a096c4b56b60f0ca28a9e83ebb12ad94502",
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "24313828322edcbe2593dc885ee5cd11a5e2aa71577c55af63d561b3227fae8e",
+      "ModularFlatPacking.rankOneMatroid_rank_mono": "6a0f1b61eed61573789e43584fe4f8637fcfa30c98078a76a4c56d5ac31a82cd",
+      "ModularFlatPacking.rankOneMatroid_rank_submod": "2b0189a76acdeeb2bc67bfde38ec244b416a5451be5e9a9d9a8e72491acea41a",
+      "ModularFlatPacking.reverseScan_guarantees": "45cb1f2b034a8a0a2d77f0d8daca5bcd6b1d52934894b24c45835d926f687299",
+      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "fe1fef8d826e1ce8cfcff0238e60b0db8906cd005bb7528b2514a123529752d6",
+      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "4ae3d8210ac83e42ab536ca0b2ecb21c5b0cf34fcc1036ccb324bfef1208b79e",
+      "ModularFlatPacking.submodular_general_approximation": "b83ce86947706cb7346b8d4659bed9f9c7d40f7f293ae545543f48d4e6d78cca",
+      "ModularFlatPacking.submodular_monotone_approximation": "39a6ea781e41f7425d8ca822316dcc00cf0075ac0986c7cf0d73c45184a32383",
+      "ModularFlatPacking.uniform34_rank_card_le": "c3e04fc2be9b85d6c4a00e9a88d28b33d317897724466ffeda845c5d624ea597",
+      "ModularFlatPacking.uniform34_rank_empty": "3d585e6e1b8f5b3e01e34ec90a8417287ec3f0970028c8e2570a7baa9170e518",
+      "ModularFlatPacking.uniform34_rank_finite_witness": "65b86e984fcb92c98ea2204de398a58fb03d27ca518fafaf2cc7faae127fabfe",
+      "ModularFlatPacking.uniform34_rank_mono": "c164154e7621c797931fdf9c089a1f86dfac093ba46f29961cfb49bc4986b254",
+      "ModularFlatPacking.uniform34_rank_submod": "ce02fb544539d97f517902279876c89bced54945a9901b830ee2fa10225ce4b2",
+      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "fe47643bbf029748a31a82bcfd3e864c4e11e07e0a0a66b2b473d1624d79a575",
+      "ModularFlatPacking.unpruned_fractional_approximation": "7eb198946cadee88e40d0baa7d3c4f31e90690cf6844c00aa1d7be900376ba55"
+    },
+    "statements": {
+      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), ∃ (b : List α), ModularFlatPacking.IsAdaptedBasis M P B b",
+      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] (B : ι → Set α) {I : Finset ι}, ModularFlatPacking.IsPacking M B I → ModularFlatPacking.IsFractionalPacking M B fun (e : ι) => if e ∈ I then 1 else 0",
+      "ModularFlatPacking.conjecture23_fractional_bound": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ),\n  (∀ (i : Fin n), M.IsModularFlat (B i)) →\n    (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n      ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))),\n        ModularFlatPacking.IsUnprunedRun M B w 1 hist ∧\n          have T := ModularFlatPacking.reverseScan M (hist (Fin.last n));\n          have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;\n          ModularFlatPacking.IsPacking M B Tids ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ e : Fin n, w e * x e ≤ ↑k * ∑ e ∈ Tids, w e",
+      "ModularFlatPacking.directSumMatroid_rank_card_le": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) (s : Finset (J × E)), ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (↑s) j) ≤ s.card",
+      "ModularFlatPacking.directSumMatroid_rank_empty": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E), ∑ j : J, (M j).rank (ModularFlatPacking.compSlice ∅ j) = 0",
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) (X : Set (J × E)), ∃ (s : Finset (J × E)), ↑s ⊆ X ∧ ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (↑s) j) = ∑ j : J, (M j).rank (ModularFlatPacking.compSlice X j)",
+      "ModularFlatPacking.directSumMatroid_rank_mono": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) ⦃X Y : Set (J × E)⦄, X ⊆ Y → ∑ j : J, (M j).rank (ModularFlatPacking.compSlice X j) ≤ ∑ j : J, (M j).rank (ModularFlatPacking.compSlice Y j)",
+      "ModularFlatPacking.directSumMatroid_rank_submod": "∀ {J : Type u_1} {E : Type u_2} [inst : Fintype J] (M : J → ModularFlatPacking.FiniteRankMatroid E) (X Y : Set (J × E)), ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (X ∪ Y) j) + ∑ j : J, (M j).rank (ModularFlatPacking.compSlice (X ∩ Y) j) ≤ ∑ j : J, (M j).rank (ModularFlatPacking.compSlice X j) + ∑ j : J, (M j).rank (ModularFlatPacking.compSlice Y j)",
+      "ModularFlatPacking.epsilon_approximation_parameters": "∀ (k : ℕ),\n  1 ≤ k →\n    ∀ (ε : ℝ),\n      0 < ε →\n        have α := 1 + ε / (2 * ↑k);\n        1 < α ∧ ∀ (L : ℕ), 1 ≤ L → Real.log (2 * (↑k + ε) / ε) / Real.log α ≤ ↑L → α * ↑k / (1 - (α ^ L)⁻¹) ≤ ↑k + ε",
+      "ModularFlatPacking.exists_prunedRun": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ), 1 < α → ∀ (L : ℕ), 1 ≤ L → (∀ (i : Fin n), M.IsModularFlat (B i)) → ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))), ModularFlatPacking.IsPrunedRun M B w α L hist chains",
+      "ModularFlatPacking.factor_k_sharp_linear_blocks": "∀ (K : Type u_1) [inst : Field K] (k : ℕ),\n  1 ≤ k →\n    ∀ (α : ℝ),\n      1 ≤ α →\n        have M := ModularFlatPacking.linearSubspaceMatroid K (k * k);\n        have B := ModularFlatPacking.sharpLinearBlock K k;\n        have w := fun (x : Fin (k + 1)) => 1;\n        (∀ (i : Fin (k + 1)), M.IsModularFlat (B i) ∧ M.rank (B i) = k) ∧\n          (∃ (O : Finset (Fin (k + 1))), ModularFlatPacking.IsPacking M B O ∧ ∑ x ∈ O, 1 = ↑k) ∧\n            (∀ (I : Finset (Fin (k + 1))), ModularFlatPacking.IsPacking M B I → ∑ x ∈ I, 1 ≤ ↑k) ∧\n              ∀ (hist : Fin (k + 2) → List (ModularFlatPacking.SavedRecord (Fin (k * k) → K) (Fin (k + 1)))),\n                ModularFlatPacking.IsUnprunedRun M B w α hist →\n                  have H := hist (Fin.last (k + 1));\n                  (List.map ModularFlatPacking.SavedRecord.id H).toFinset = {0} ∧ ∀ I ⊆ (List.map ModularFlatPacking.SavedRecord.id H).toFinset, ModularFlatPacking.IsPacking M B I → ∑ x ∈ I, 1 ≤ 1",
+      "ModularFlatPacking.general_submodular_optimal_alpha": "∀ (k : ℕ),\n  1 ≤ k →\n    have α := 1 + √(↑k + 1) / ↑k;\n    have p := 1 / (1 + α * ↑k);\n    1 < α ∧\n      1 / (1 - p) * (α * ↑k + α / (α - 1)) = ↑k + 2 + 2 * √(↑k + 1) ∧\n        ∀ (α' : ℝ),\n          1 < α' →\n            have p' := 1 / (1 + α' * ↑k);\n            ↑k + 2 + 2 * √(↑k + 1) ≤ 1 / (1 - p') * (α' * ↑k + α' / (α' - 1))",
+      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "∀ {E : Type u_1} {n k : ℕ},\n  1 ≤ k →\n    ∀ (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ),\n      (∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅) →\n        have B := fun (i : Fin n) => ModularFlatPacking.matchoidItemFlat M Finset.univ (elem i);\n        (∀ (α : ℝ) (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin k × E) (Fin n))),\n            ModularFlatPacking.IsUnprunedRun (ModularFlatPacking.directSumMatroid M) B w α hist →\n              (∀ (t : Fin (n + 1)),\n                  have S := ModularFlatPacking.gjsAlg2Prefix M elem w α ↑t ⋯;\n                  List.map ModularFlatPacking.SavedRecord.id (hist t) = List.map Prod.fst S ∧ ∀ (j : Fin k) (τ : ℝ), 0 < τ → ModularFlatPacking.compSlice (ModularFlatPacking.levelFlat (ModularFlatPacking.directSumMatroid M) (ModularFlatPacking.stackPts (hist t)) τ) j = ModularFlatPacking.levelFlat (M j) (ModularFlatPacking.gjsCompPts elem S j) τ) ∧\n                ∀ (i : Fin n),\n                  have S := ModularFlatPacking.gjsAlg2Prefix M elem w α ↑i ⋯;\n                  (∀ (τ : ℝ), 0 < τ → ↑((ModularFlatPacking.directSumMatroid M).rankDrop (B i) (ModularFlatPacking.levelFlat (ModularFlatPacking.directSumMatroid M) (ModularFlatPacking.stackPts (hist i.castSucc)) τ)) = ∑ j : Fin k, if τ ≤ ModularFlatPacking.ptHeight (M j) (ModularFlatPacking.gjsCompPts elem S j) (elem i) then 1 else 0) ∧ ModularFlatPacking.flatPrice (ModularFlatPacking.directSumMatroid M) (ModularFlatPacking.stackPts (hist i.castSucc)) (B i) = ∑ j : Fin k, ModularFlatPacking.ptHeight (M j) (ModularFlatPacking.gjsCompPts elem S j) (elem i)) ∧\n          have S_final := ModularFlatPacking.gjsAlg2Prefix M elem w 1 n ⋯;\n          ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin k × E) (Fin n))),\n            ModularFlatPacking.IsUnprunedRun (ModularFlatPacking.directSumMatroid M) B w 1 hist ∧\n              List.map ModularFlatPacking.SavedRecord.id (hist (Fin.last n)) = List.map Prod.fst S_final ∧\n                have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan (ModularFlatPacking.directSumMatroid M) (hist (Fin.last n)))).toFinset;\n                Tids ⊆ (List.map Prod.fst S_final).toFinset ∧ (∀ (j : Fin k), (M j).rank (⋃ i ∈ Tids, {elem i}) = Tids.card) ∧ ∀ (x : Fin n → ℝ), (∀ (i : Fin n), 0 ≤ x i) → (∀ (j : Fin k) (F : Set E), (M j).IsFlat F → ∑ i : Fin n, (if elem i ∈ F then 1 else 0) * x i ≤ ↑((M j).rank F)) → ∑ e : Fin n, w e * x e ≤ ↑k * ∑ e ∈ Tids, w e",
+      "ModularFlatPacking.kMatroidIntersection_conjecture23": "∀ {E : Type u_1} {n k : ℕ},\n  1 ≤ k →\n    ∀ (M : Fin k → ModularFlatPacking.FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ),\n      (∀ (i : Fin n) (j : Fin k), elem i ∉ (M j).cl ∅) →\n        have B := fun (i : Fin n) => ModularFlatPacking.matchoidItemFlat M Finset.univ (elem i);\n        ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin k × E) (Fin n))),\n          ModularFlatPacking.IsUnprunedRun (ModularFlatPacking.directSumMatroid M) B w 1 hist ∧\n            have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan (ModularFlatPacking.directSumMatroid M) (hist (Fin.last n)))).toFinset;\n            (∀ (j : Fin k), (M j).rank (⋃ i ∈ Tids, {elem i}) = Tids.card) ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking (ModularFlatPacking.directSumMatroid M) B x → ∑ e : Fin n, w e * x e ≤ ↑k * ∑ e ∈ Tids, w e",
+      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "∀ (K : Type u_1) [inst : Field K] {r n k : ℕ},\n  1 ≤ k →\n    ∀ (P : Fin n → List (Fin r → K)) (w : Fin n → ℝ),\n      (∀ (i : Fin n), LinearIndependent K fun (j : Fin (P i).length) => (P i).get j) →\n        (∀ (i : Fin n), 1 ≤ (P i).length ∧ (P i).length ≤ k) →\n          have M := ModularFlatPacking.linearSubspaceMatroid K r;\n          have B := fun (i : Fin n) => ModularFlatPacking.groupSpan (P i);\n          (∀ (I : Finset (Fin n)), (ModularFlatPacking.IsPacking M B I ↔ Module.finrank K ↥(Submodule.span K (⋃ i ∈ I, {v : Fin r → K | v ∈ P i})) = ∑ i ∈ I, (P i).length) ∧ (Module.finrank K ↥(Submodule.span K (⋃ i ∈ I, {v : Fin r → K | v ∈ P i})) = ∑ i ∈ I, (P i).length ↔ ModularFlatPacking.AreGroupedColsIndep P I)) ∧\n            (∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin r → K) (Fin n))),\n                ModularFlatPacking.IsUnprunedRun M B w 1 hist ∧\n                  have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan M (hist (Fin.last n)))).toFinset;\n                  ModularFlatPacking.AreGroupedColsIndep P Tids ∧ (∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ i : Fin n, w i * x i ≤ ↑k * ∑ i ∈ Tids, w i) ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.AreGroupedColsIndep P O → ∑ i ∈ O, w i ≤ ↑k * ∑ i ∈ Tids, w i) ∧\n              ∀ (ε : ℝ),\n                0 < ε →\n                  have α := 1 + ε / (2 * ↑k);\n                  ∀ (L : ℕ),\n                    1 ≤ L →\n                      Real.log (2 * (↑k + ε) / ε) / Real.log α ≤ ↑L →\n                        ∃ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord (Fin r → K) (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain (Fin r → K) (Fin n))),\n                          ModularFlatPacking.IsPrunedRun M B w α L hist chains ∧\n                            (∀ (t : Fin (n + 1)), (ModularFlatPacking.liveRecordIds L (chains t)).card ≤ r * L ∧ ∀ (incoming : Fin n), (insert incoming (ModularFlatPacking.liveRecordIds L (chains t))).card ≤ r * L + 1) ∧\n                              have R := ModularFlatPacking.liveRecords L (chains (Fin.last n)) (hist (Fin.last n));\n                              have Tids := (List.map ModularFlatPacking.SavedRecord.id (ModularFlatPacking.reverseScan M R)).toFinset;\n                              ModularFlatPacking.AreGroupedColsIndep P Tids ∧ (∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ i : Fin n, w i * x i ≤ (↑k + ε) * ∑ i ∈ Tids, w i) ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.AreGroupedColsIndep P O → ∑ i ∈ O, w i ≤ (↑k + ε) * ∑ i ∈ Tids, w i",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (s : Finset (Fin r → K)), Module.finrank K ↥(Submodule.span K ↑s) ≤ s.card",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "∀ (K : Type u_1) [inst : Field K] (r : ℕ), Module.finrank K ↥(Submodule.span K ∅) = 0",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (X : Set (Fin r → K)), ∃ (t : Finset (Fin r → K)), ↑t ⊆ X ∧ Module.finrank K ↥(Submodule.span K ↑t) = Module.finrank K ↥(Submodule.span K X)",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) ⦃X Y : Set (Fin r → K)⦄, X ⊆ Y → Module.finrank K ↥(Submodule.span K X) ≤ Module.finrank K ↥(Submodule.span K Y)",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (X Y : Set (Fin r → K)), Module.finrank K ↥(Submodule.span K (X ∪ Y)) + Module.finrank K ↥(Submodule.span K (X ∩ Y)) ≤ Module.finrank K ↥(Submodule.span K X) + Module.finrank K ↥(Submodule.span K Y)",
+      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "∀ (K : Type u_1) [inst : Field K] (r : ℕ) (W : Submodule K (Fin r → K)), (ModularFlatPacking.linearSubspaceMatroid K r).IsModularFlat ↑W",
+      "ModularFlatPacking.local_modularity_criterion": "∀ {α : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid α) (P : List (α × ℝ)) (B : Set α), ((∀ (t : ℝ), 0 < t → M.rankDrop B (ModularFlatPacking.levelFlat M P t) = M.rank (B ∩ ModularFlatPacking.levelFlat M P t)) ↔ ∃ (b : List α), b.Nodup ∧ M.IsBasis B b.toFinset ∧ List.Pairwise (fun (x y : α) => ModularFlatPacking.ptHeight M P y ≤ ModularFlatPacking.ptHeight M P x) b ∧ (List.map (ModularFlatPacking.ptHeight M P) b).sum = ModularFlatPacking.flatPrice M P B) ∧ ((∀ (t : ℝ), 0 < t → M.rankDrop B (ModularFlatPacking.levelFlat M P t) = M.rank (B ∩ ModularFlatPacking.levelFlat M P t)) ↔ ∃ (b : List α), b.Nodup ∧ M.IsBasis B b.toFinset ∧ ∀ (g : ℝ), 0 < g → List.Pairwise (fun (u v : ℝ) => v ≤ u) (ModularFlatPacking.seqLabels M P g b) ∧ (ModularFlatPacking.seqHeights M P g b).sum = ModularFlatPacking.flatPrice M P B)",
+      "ModularFlatPacking.monotone_submodular_optimal_alpha": "∀ (k : ℕ),\n  1 ≤ k →\n    have α := 1 + 1 / √↑k;\n    1 < α ∧ α * ↑k + α / (α - 1) = ↑k + 1 + 2 * √↑k ∧ ∀ (α' : ℝ), 1 < α' → ↑k + 1 + 2 * √↑k ≤ α' * ↑k + α' / (α' - 1)",
+      "ModularFlatPacking.pruned_fractional_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k L : ℕ},\n  1 ≤ L →\n    ∀ (α : ℝ),\n      1 < α →\n        ∀ (B : Fin n → Set E) (w : Fin n → ℝ),\n          (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n            ∀ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))),\n              ModularFlatPacking.IsPrunedRun M B w α L hist chains →\n                have H := hist (Fin.last n);\n                have R := ModularFlatPacking.liveRecords L (chains (Fin.last n)) H;\n                have T := ModularFlatPacking.reverseScan M R;\n                have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;\n                (∀ (t : Fin (n + 1)), ModularFlatPacking.totalRankGain M (ModularFlatPacking.droppedRecords L (chains t) (hist t)) ≤ (α ^ L)⁻¹ * ModularFlatPacking.totalRankGain M (hist t) ∧ (ModularFlatPacking.liveRecordIds L (chains t)).card ≤ M.rank Set.univ * L ∧ ∀ (incoming : Fin n), (insert incoming (ModularFlatPacking.liveRecordIds L (chains t))).card ≤ M.rank Set.univ * L + 1) ∧ ModularFlatPacking.IsPacking M B Tids ∧ ModularFlatPacking.recordWeightSum T = ∑ e ∈ Tids, w e ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ e : Fin n, w e * x e ≤ α * ModularFlatPacking.totalRankGain M H ∧ ∑ e : Fin n, w e * x e ≤ α * ↑k / (1 - (α ^ L)⁻¹) * ∑ e ∈ Tids, w e",
+      "ModularFlatPacking.pruning_mass_loss_sharp": "∀ (α : ℝ),\n  1 < α →\n    ∀ (L : ℕ),\n      1 ≤ L →\n        ∀ (β : ℝ),\n          α < β →\n            have B := fun (x : Fin (L + 1)) => {()};\n            have w := fun (i : Fin (L + 1)) => β ^ ↑i;\n            (∃ (hist : Fin (L + 2) → List (ModularFlatPacking.SavedRecord Unit (Fin (L + 1)))) (chains : Fin (L + 2) → List (ModularFlatPacking.Chain Unit (Fin (L + 1)))), ModularFlatPacking.IsPrunedRun ModularFlatPacking.rankOneMatroid B w α L hist chains ∧ ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (hist (Fin.last (L + 1))) = β ^ L ∧ ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (ModularFlatPacking.droppedRecords L (chains (Fin.last (L + 1))) (hist (Fin.last (L + 1)))) = 1) ∧ ∀ c < (α ^ L)⁻¹, ∃ (β' : ℝ) (hist : Fin (L + 2) → List (ModularFlatPacking.SavedRecord Unit (Fin (L + 1)))) (chains : Fin (L + 2) → List (ModularFlatPacking.Chain Unit (Fin (L + 1)))), α < β' ∧ ModularFlatPacking.IsPrunedRun ModularFlatPacking.rankOneMatroid B (fun (i : Fin (L + 1)) => β' ^ ↑i) α L hist chains ∧ c * ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (hist (Fin.last (L + 1))) < ModularFlatPacking.totalRankGain ModularFlatPacking.rankOneMatroid (ModularFlatPacking.droppedRecords L (chains (Fin.last (L + 1))) (hist (Fin.last (L + 1))))",
+      "ModularFlatPacking.rankOneMatroid_rank_card_le": "∀ (s : Finset Unit), (if (↑s).Nonempty then 1 else 0) ≤ s.card",
+      "ModularFlatPacking.rankOneMatroid_rank_empty": "(if ∅.Nonempty then 1 else 0) = 0",
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "∀ (X : Set Unit), ∃ (s : Finset Unit), ↑s ⊆ X ∧ (if (↑s).Nonempty then 1 else 0) = if X.Nonempty then 1 else 0",
+      "ModularFlatPacking.rankOneMatroid_rank_mono": "∀ ⦃X Y : Set Unit⦄, X ⊆ Y → (if X.Nonempty then 1 else 0) ≤ if Y.Nonempty then 1 else 0",
+      "ModularFlatPacking.rankOneMatroid_rank_submod": "∀ (X Y : Set Unit), ((if (X ∪ Y).Nonempty then 1 else 0) + if (X ∩ Y).Nonempty then 1 else 0) ≤ (if X.Nonempty then 1 else 0) + if Y.Nonempty then 1 else 0",
+      "ModularFlatPacking.reverseScan_guarantees": "∀ {E : Type u_1} {ι : Type u_2} (M : ModularFlatPacking.FiniteRankMatroid E) {H R : List (ModularFlatPacking.SavedRecord E ι)},\n  ModularFlatPacking.IsValidHistory M H →\n    R.Sublist H →\n      have T := ModularFlatPacking.reverseScan M R;\n      T.Sublist R ∧ M.rank (⋃ r ∈ T, r.block) = (List.map (fun (r : ModularFlatPacking.SavedRecord E ι) => M.rank r.block) T).sum ∧ ModularFlatPacking.recordGainSum R ≤ ModularFlatPacking.recordWeightSum T",
+      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "∀ {k : ℕ} (a : Fin k), ↑a * k < k * k",
+      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "∀ {k j : ℕ} (i : Fin (k + 1)), ↑i = j + 1 → ∀ (b : Fin k), j * k + ↑b < k * k",
+      "ModularFlatPacking.submodular_general_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ},\n  1 ≤ k →\n    ∀ (α : ℝ),\n      1 < α →\n        ∀ (tailLen : Option ℕ),\n          (∀ (L : ℕ), tailLen = some L → 1 ≤ L) →\n            ∀ (B : Fin n → Set E) (f : Finset (Fin n) → ℝ),\n              ModularFlatPacking.IsNonnegSubmodular f →\n                (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n                  ∀ (hist : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : (Fin n → Bool) → Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))),\n                    ModularFlatPacking.IsRandomizedSubmodularRun M B f α tailLen hist chains →\n                      have p := 1 / (1 + α * ↑k);\n                      have C := ModularFlatPacking.optGainFactor k α tailLen;\n                      have Tids := fun (ω : Fin n → Bool) => ModularFlatPacking.recordIdSet (ModularFlatPacking.reverseScan M (ModularFlatPacking.optLiveRecords tailLen (chains ω (Fin.last n)) (hist ω (Fin.last n))));\n                      (∀ (ω : Fin n → Bool), ModularFlatPacking.IsPacking M B (Tids ω)) ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.IsPacking M B O → f O ≤ C / (1 - p) * (α * ↑k + α / (α - 1)) * ModularFlatPacking.coinExpect p fun (ω : Fin n → Bool) => f (Tids ω)",
+      "ModularFlatPacking.submodular_monotone_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ},\n  1 ≤ k →\n    ∀ (α : ℝ),\n      1 < α →\n        ∀ (tailLen : Option ℕ),\n          (∀ (L : ℕ), tailLen = some L → 1 ≤ L) →\n            ∀ (B : Fin n → Set E) (f : Finset (Fin n) → ℝ),\n              ModularFlatPacking.IsNonnegSubmodular f →\n                ModularFlatPacking.IsMonotoneSetFn f →\n                  (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n                    ∀ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))) (chains : Fin (n + 1) → List (ModularFlatPacking.Chain E (Fin n))),\n                      ModularFlatPacking.IsSubmodularPathRun M B f α tailLen (fun (x : Fin n) => true) hist chains →\n                        have R := ModularFlatPacking.optLiveRecords tailLen (chains (Fin.last n)) (hist (Fin.last n));\n                        have Tids := ModularFlatPacking.recordIdSet (ModularFlatPacking.reverseScan M R);\n                        have C := ModularFlatPacking.optGainFactor k α tailLen;\n                        ModularFlatPacking.IsPacking M B Tids ∧ ∀ (O : Finset (Fin n)), ModularFlatPacking.IsPacking M B O → f O ≤ C * (α * ↑k + α / (α - 1)) * f Tids",
+      "ModularFlatPacking.uniform34_rank_card_le": "∀ (s : Finset (Fin 4)), min 3 {z : Fin 4 | z ∈ ↑s}.card ≤ s.card",
+      "ModularFlatPacking.uniform34_rank_empty": "min 3 {z : Fin 4 | z ∈ ∅}.card = 0",
+      "ModularFlatPacking.uniform34_rank_finite_witness": "∀ (X : Set (Fin 4)), ∃ (s : Finset (Fin 4)), ↑s ⊆ X ∧ min 3 {z : Fin 4 | z ∈ ↑s}.card = min 3 {z : Fin 4 | z ∈ X}.card",
+      "ModularFlatPacking.uniform34_rank_mono": "∀ ⦃X Y : Set (Fin 4)⦄, X ⊆ Y → min 3 {z : Fin 4 | z ∈ X}.card ≤ min 3 {z : Fin 4 | z ∈ Y}.card",
+      "ModularFlatPacking.uniform34_rank_submod": "∀ (X Y : Set (Fin 4)), min 3 {z : Fin 4 | z ∈ X ∪ Y}.card + min 3 {z : Fin 4 | z ∈ X ∩ Y}.card ≤ min 3 {z : Fin 4 | z ∈ X}.card + min 3 {z : Fin 4 | z ∈ Y}.card",
+      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "have B := {0, 1};\nhave P := [(2, 1), (3, 1)];\nModularFlatPacking.uniform34.IsFlat B ∧ ModularFlatPacking.flatPrice ModularFlatPacking.uniform34 P B = 1 ∧ ModularFlatPacking.ptHeight ModularFlatPacking.uniform34 P 0 = 0 ∧ ModularFlatPacking.ptHeight ModularFlatPacking.uniform34 P 1 = 0 ∧ ¬∀ (t : ℝ), 0 < t → ModularFlatPacking.uniform34.rankDrop B (ModularFlatPacking.levelFlat ModularFlatPacking.uniform34 P t) = ModularFlatPacking.uniform34.rank (B ∩ ModularFlatPacking.levelFlat ModularFlatPacking.uniform34 P t)",
+      "ModularFlatPacking.unpruned_fractional_approximation": "∀ {E : Type u_1} (M : ModularFlatPacking.FiniteRankMatroid E) {n k : ℕ} (α : ℝ),\n  1 ≤ α →\n    ∀ (B : Fin n → Set E) (w : Fin n → ℝ),\n      (∀ (i : Fin n), 1 ≤ M.rank (B i) ∧ M.rank (B i) ≤ k) →\n        ∀ (hist : Fin (n + 1) → List (ModularFlatPacking.SavedRecord E (Fin n))),\n          ModularFlatPacking.IsUnprunedRun M B w α hist →\n            have H := hist (Fin.last n);\n            have T := ModularFlatPacking.reverseScan M H;\n            have Tids := (List.map ModularFlatPacking.SavedRecord.id T).toFinset;\n            ModularFlatPacking.IsPacking M B Tids ∧ ModularFlatPacking.recordWeightSum T = ∑ e ∈ Tids, w e ∧ ∀ (x : Fin n → ℝ), ModularFlatPacking.IsFractionalPacking M B x → ∑ e : Fin n, w e * x e ≤ α * ModularFlatPacking.totalRankGain M H ∧ ∑ e : Fin n, w e * x e ≤ α * ↑k * ∑ e ∈ Tids, w e"
+    },
+    "surface": [
+      "ModularFlatPacking.compSlice",
+      "ModularFlatPacking.FiniteRankMatroid",
+      "ModularFlatPacking.FiniteRankMatroid.mk",
+      "ModularFlatPacking.IsFractionalPacking",
+      "ModularFlatPacking.FiniteRankMatroid.rankDrop",
+      "ModularFlatPacking.FiniteRankMatroid.IsFlat",
+      "ModularFlatPacking.FiniteRankMatroid.cl",
+      "ModularFlatPacking.IsPacking",
+      "ModularFlatPacking.IsAdaptedBasis",
+      "ModularFlatPacking.levelFlat",
+      "ModularFlatPacking.levelPts",
+      "ModularFlatPacking.ptHeight",
+      "ModularFlatPacking.FiniteRankMatroid.IsBasis",
+      "ModularFlatPacking.FiniteRankMatroid.IsIndep",
+      "ModularFlatPacking.seqHeights",
+      "ModularFlatPacking.seqInsertAux",
+      "ModularFlatPacking.seqLabels",
+      "ModularFlatPacking.flatPrice",
+      "ModularFlatPacking.ptLabels",
+      "ModularFlatPacking.stepIntegral",
+      "ModularFlatPacking.posLevels",
+      "ModularFlatPacking.staircaseSum",
+      "ModularFlatPacking.uniform34",
+      "ModularFlatPacking.recordWeightSum",
+      "ModularFlatPacking.SavedRecord",
+      "ModularFlatPacking.SavedRecord.mk",
+      "ModularFlatPacking.recordGainSum",
+      "ModularFlatPacking.reverseScan",
+      "ModularFlatPacking.reverseScanRev",
+      "ModularFlatPacking.reverseScanAccepts",
+      "ModularFlatPacking.stackPts",
+      "ModularFlatPacking.recordPts",
+      "ModularFlatPacking.IsValidHistory",
+      "ModularFlatPacking.IsValidHistory.snoc",
+      "ModularFlatPacking.IsValidAdmissionStep",
+      "ModularFlatPacking.IsValidHistory.nil",
+      "ModularFlatPacking.totalRankGain",
+      "ModularFlatPacking.IsUnprunedRun",
+      "ModularFlatPacking.FiniteRankMatroid.IsModularFlat",
+      "ModularFlatPacking.IsPrunedRun",
+      "ModularFlatPacking.recordChainEntries",
+      "ModularFlatPacking.ChainEntry.mk",
+      "ModularFlatPacking.ChainEntry",
+      "ModularFlatPacking.IsChainBatchStep",
+      "ModularFlatPacking.IsChainBatchStep.cons",
+      "ModularFlatPacking.IsChainPointStep",
+      "ModularFlatPacking.Chain",
+      "ModularFlatPacking.Chain.mk",
+      "ModularFlatPacking.FiniteRankMatroid.fundamentalCircuit",
+      "ModularFlatPacking.chainTipSet",
+      "ModularFlatPacking.IsChainBatchStep.nil",
+      "ModularFlatPacking.liveRecords",
+      "ModularFlatPacking.liveRecordIds",
+      "ModularFlatPacking.Chain.tail",
+      "ModularFlatPacking.Chain.entries",
+      "ModularFlatPacking.droppedRecords",
+      "ModularFlatPacking.rankOneMatroid",
+      "ModularFlatPacking.optGainFactor",
+      "ModularFlatPacking.optLossCoeff",
+      "ModularFlatPacking.recordIdSet",
+      "ModularFlatPacking.optLiveRecords",
+      "ModularFlatPacking.IsSubmodularPathRun",
+      "ModularFlatPacking.IsMonotoneSetFn",
+      "ModularFlatPacking.IsNonnegSubmodular",
+      "ModularFlatPacking.coinExpect",
+      "ModularFlatPacking.coinProb",
+      "ModularFlatPacking.IsRandomizedSubmodularRun",
+      "ModularFlatPacking.directSumMatroid",
+      "ModularFlatPacking.matchoidItemFlat",
+      "ModularFlatPacking.gjsCompPts",
+      "ModularFlatPacking.gjsAlg2Prefix",
+      "ModularFlatPacking.gjsAlg2Step",
+      "ModularFlatPacking.linearSubspaceMatroid",
+      "ModularFlatPacking.AreGroupedColsIndep",
+      "ModularFlatPacking.groupSpan",
+      "ModularFlatPacking.sharpLinearBlock",
+      "ModularFlatPacking.coordSubspace"
+    ],
+    "witness_coverage": {
+      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": "required",
+      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": "required",
+      "ModularFlatPacking.conjecture23_fractional_bound": "required",
+      "ModularFlatPacking.directSumMatroid_rank_card_le": "required",
+      "ModularFlatPacking.directSumMatroid_rank_empty": "required",
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness": "required",
+      "ModularFlatPacking.directSumMatroid_rank_mono": "required",
+      "ModularFlatPacking.directSumMatroid_rank_submod": "required",
+      "ModularFlatPacking.epsilon_approximation_parameters": "required",
+      "ModularFlatPacking.exists_prunedRun": "required",
+      "ModularFlatPacking.factor_k_sharp_linear_blocks": "required",
+      "ModularFlatPacking.general_submodular_optimal_alpha": "required",
+      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": "required",
+      "ModularFlatPacking.kMatroidIntersection_conjecture23": "required",
+      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": "required",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": "required",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": "required",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": "required",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": "required",
+      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": "required",
+      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": "required",
+      "ModularFlatPacking.local_modularity_criterion": "required",
+      "ModularFlatPacking.monotone_submodular_optimal_alpha": "required",
+      "ModularFlatPacking.pruned_fractional_approximation": "required",
+      "ModularFlatPacking.pruning_mass_loss_sharp": "required",
+      "ModularFlatPacking.rankOneMatroid_rank_card_le": "inapplicable",
+      "ModularFlatPacking.rankOneMatroid_rank_empty": "inapplicable",
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": "inapplicable",
+      "ModularFlatPacking.rankOneMatroid_rank_mono": "required",
+      "ModularFlatPacking.rankOneMatroid_rank_submod": "inapplicable",
+      "ModularFlatPacking.reverseScan_guarantees": "required",
+      "ModularFlatPacking.sharpLinearBlock_idx0_lt": "required",
+      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": "required",
+      "ModularFlatPacking.submodular_general_approximation": "required",
+      "ModularFlatPacking.submodular_monotone_approximation": "required",
+      "ModularFlatPacking.uniform34_rank_card_le": "inapplicable",
+      "ModularFlatPacking.uniform34_rank_empty": "inapplicable",
+      "ModularFlatPacking.uniform34_rank_finite_witness": "inapplicable",
+      "ModularFlatPacking.uniform34_rank_mono": "required",
+      "ModularFlatPacking.uniform34_rank_submod": "inapplicable",
+      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": "inapplicable",
+      "ModularFlatPacking.unpruned_fractional_approximation": "required"
+    },
+    "witnesses": {
+      "ModularFlatPacking.FiniteRankMatroid.exists_adapted_basis": [
+        "ModularFlatPacking.Sanity.witness_exists_adapted_basis",
+        "ModularFlatPacking.Sanity.witness_local_modularity_criterion"
       ],
-      "negative": [
-        "ModularFlatPacking.Sanity.sanity_neg_chains_and_pruning",
-        "ModularFlatPacking.Sanity.sanity_neg_gjs_and_grouped_cols",
-        "ModularFlatPacking.Sanity.sanity_neg_levels_and_integral",
-        "ModularFlatPacking.Sanity.sanity_neg_matroid_and_packing",
-        "ModularFlatPacking.Sanity.sanity_neg_records_and_reverseScan",
-        "ModularFlatPacking.Sanity.sanity_neg_submodular_and_scope"
+      "ModularFlatPacking.FiniteRankMatroid.packing_indicator_isFractionalPacking": [
+        "ModularFlatPacking.Sanity.witness_packing_indicator_isFractionalPacking"
+      ],
+      "ModularFlatPacking.conjecture23_fractional_bound": [
+        "ModularFlatPacking.Sanity.witness_conjecture23_fractional_bound"
+      ],
+      "ModularFlatPacking.directSumMatroid_rank_card_le": [
+        "ModularFlatPacking.Sanity.directSumMatroid_rank_card_le_nonvacuous"
+      ],
+      "ModularFlatPacking.directSumMatroid_rank_empty": [
+        "ModularFlatPacking.Sanity.directSumMatroid_rank_empty_nonvacuous"
+      ],
+      "ModularFlatPacking.directSumMatroid_rank_finite_witness": [
+        "ModularFlatPacking.Sanity.directSumMatroid_rank_finite_witness_nonvacuous"
+      ],
+      "ModularFlatPacking.directSumMatroid_rank_mono": [
+        "ModularFlatPacking.Sanity.directSumMatroid_rank_mono_nonvacuous"
+      ],
+      "ModularFlatPacking.directSumMatroid_rank_submod": [
+        "ModularFlatPacking.Sanity.directSumMatroid_rank_submod_nonvacuous"
+      ],
+      "ModularFlatPacking.epsilon_approximation_parameters": [
+        "ModularFlatPacking.Sanity.witness_epsilon_approximation_parameters"
+      ],
+      "ModularFlatPacking.exists_prunedRun": [
+        "ModularFlatPacking.Sanity.witness_exists_prunedRun"
+      ],
+      "ModularFlatPacking.factor_k_sharp_linear_blocks": [
+        "ModularFlatPacking.Sanity.witness_factor_k_sharp_linear_blocks"
+      ],
+      "ModularFlatPacking.general_submodular_optimal_alpha": [
+        "ModularFlatPacking.Sanity.witness_general_submodular_optimal_alpha",
+        "ModularFlatPacking.Sanity.witness_monotone_submodular_optimal_alpha"
+      ],
+      "ModularFlatPacking.gjsAlg2_stack_equivalence_and_conjecture23": [
+        "ModularFlatPacking.Sanity.witness_gjsAlg2_stack_equivalence_and_conjecture23",
+        "ModularFlatPacking.Sanity.witness_kMatroidIntersection_conjecture23"
+      ],
+      "ModularFlatPacking.kMatroidIntersection_conjecture23": [
+        "ModularFlatPacking.Sanity.witness_gjsAlg2_stack_equivalence_and_conjecture23",
+        "ModularFlatPacking.Sanity.witness_kMatroidIntersection_conjecture23"
+      ],
+      "ModularFlatPacking.linearMatroidParity_grouped_columns_streaming": [
+        "ModularFlatPacking.Sanity.witness_linearMatroidParity_grouped_columns_streaming"
+      ],
+      "ModularFlatPacking.linearSubspaceMatroid_rank_card_le": [
+        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_card_le_nonvacuous"
+      ],
+      "ModularFlatPacking.linearSubspaceMatroid_rank_empty": [
+        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_empty_nonvacuous"
+      ],
+      "ModularFlatPacking.linearSubspaceMatroid_rank_finite_witness": [
+        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_finite_witness_nonvacuous"
+      ],
+      "ModularFlatPacking.linearSubspaceMatroid_rank_mono": [
+        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_mono_nonvacuous"
+      ],
+      "ModularFlatPacking.linearSubspaceMatroid_rank_submod": [
+        "ModularFlatPacking.Sanity.linearSubspaceMatroid_rank_submod_nonvacuous"
+      ],
+      "ModularFlatPacking.linearSubspaceMatroid_submodule_isModularFlat": [
+        "ModularFlatPacking.Sanity.witness_linearSubspaceMatroid_submodule_isModularFlat"
+      ],
+      "ModularFlatPacking.local_modularity_criterion": [
+        "ModularFlatPacking.Sanity.witness_exists_adapted_basis",
+        "ModularFlatPacking.Sanity.witness_local_modularity_criterion"
+      ],
+      "ModularFlatPacking.monotone_submodular_optimal_alpha": [
+        "ModularFlatPacking.Sanity.witness_general_submodular_optimal_alpha",
+        "ModularFlatPacking.Sanity.witness_monotone_submodular_optimal_alpha"
+      ],
+      "ModularFlatPacking.pruned_fractional_approximation": [
+        "ModularFlatPacking.Sanity.witness_pruned_fractional_approximation"
+      ],
+      "ModularFlatPacking.pruning_mass_loss_sharp": [
+        "ModularFlatPacking.Sanity.witness_pruning_mass_loss_sharp"
+      ],
+      "ModularFlatPacking.rankOneMatroid_rank_card_le": [],
+      "ModularFlatPacking.rankOneMatroid_rank_empty": [],
+      "ModularFlatPacking.rankOneMatroid_rank_finite_witness": [],
+      "ModularFlatPacking.rankOneMatroid_rank_mono": [
+        "ModularFlatPacking.Sanity.rankOneMatroid_rank_mono_nonvacuous"
+      ],
+      "ModularFlatPacking.rankOneMatroid_rank_submod": [],
+      "ModularFlatPacking.reverseScan_guarantees": [
+        "ModularFlatPacking.Sanity.witness_reverseScan_guarantees"
+      ],
+      "ModularFlatPacking.sharpLinearBlock_idx0_lt": [
+        "ModularFlatPacking.Sanity.sharpLinearBlock_idx0_lt_nonvacuous"
+      ],
+      "ModularFlatPacking.sharpLinearBlock_idxRow_lt": [
+        "ModularFlatPacking.Sanity.sharpLinearBlock_idxRow_lt_nonvacuous"
+      ],
+      "ModularFlatPacking.submodular_general_approximation": [
+        "ModularFlatPacking.Sanity.witness_submodular_general_approximation"
+      ],
+      "ModularFlatPacking.submodular_monotone_approximation": [
+        "ModularFlatPacking.Sanity.witness_submodular_monotone_approximation"
+      ],
+      "ModularFlatPacking.uniform34_rank_card_le": [],
+      "ModularFlatPacking.uniform34_rank_empty": [],
+      "ModularFlatPacking.uniform34_rank_finite_witness": [],
+      "ModularFlatPacking.uniform34_rank_mono": [
+        "ModularFlatPacking.Sanity.uniform34_rank_mono_nonvacuous"
+      ],
+      "ModularFlatPacking.uniform34_rank_submod": [],
+      "ModularFlatPacking.uniform_3_4_nonmodular_boundary": [],
+      "ModularFlatPacking.unpruned_fractional_approximation": [
+        "ModularFlatPacking.Sanity.witness_unpruned_fractional_approximation"
       ]
     }
   }

@@ -19,10 +19,13 @@ This directory contains the self-contained Lean 4 (`v4.35.0`) proof library for
   pruned-run existence (`A3`), pruned fractional approximation (`C6`), geometric mass-loss
   sharpness (`C7`), and the supporting `(k + epsilon)` parameter corollary (`A4`).
 - `Submodular.lean` — Live-stack persistence, conditional expectation and Abel summation
-  on the finite Bernoulli cube, and pathwise Equation `(5)`. The monotone (`C9`, `A6`) and
-  randomized general (`C10`, `A7`) bounds assume normalized nonnegative submodular
-  objectives (`f(∅) = 0`), `alpha > 1`, local modularity and live-stack marginals. The
+  on the finite Bernoulli cube, the telescoping bounds on `f(H)` and `f(T)` in (5),
+  and the pathwise bound on `f(H ∪ O)` in (6). `C9` and `C10` assume normalized
+  nonnegative submodular objectives (`f(∅) = 0`), `alpha > 1`, local modularity on
+  admitted blocks and live-stack marginals. `C9` assumes monotonicity as well. The
   randomized bound uses independent draws on a fixed stream with causal pre-coin states.
+  For integers `k ≥ 1`, `A6` and `A7` minimize the corresponding unpruned scalar
+  expressions over `alpha > 1`.
 - `ScopeAndSharpness.lean` — Direct sum of local matroids (`kMatroidIntersection_conjecture23`, `A8`),
   explicit GJS Algorithm 2 stack equivalence and loop-free Conjecture 23 guarantee
   (`gjsAlg2_stack_equivalence_and_conjecture23`, `C4`), linear subspace matroid over any field `K`

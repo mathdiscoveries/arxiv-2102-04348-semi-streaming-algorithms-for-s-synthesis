@@ -16,7 +16,7 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Tauto
 
 /-!
-# Rank Carried by the Stream and All-or-Nothing Reverse Scan (Theorem 1 & Conjecture 23)
+# Rank Carried by the Stream and All-or-Nothing Reverse Scan (Theorem 2 & Conjecture 23)
 
 Formalizes Sections 2 and 3 of the proof:
 - Saved block records `SavedRecord`, valid admission steps `IsValidAdmissionStep` (requiring only
@@ -25,20 +25,22 @@ Formalizes Sections 2 and 3 of the proof:
   `∫_0^∞ ρ(K_t) dt = ∑_{e ∈ H} d_e g_e = W`.
 - **Equation `(3)` (`finalCharge_ge_price_add_rank_gain`):**
   `z_e ≥ c_e` for every arrival and `z_e ≥ c_e + d_e g_e` for every admission.
-- **Fractional upper bound (`fractional_sum_le_alpha_totalRankGain`):**
-  `∑_e x_e z_e ≤ W` and `∑_e w_e x_e ≤ α W`.
-- **All-or-nothing reverse scan (`reverseScan`):** for ANY retained subsequence `R` of `H`,
-  proves packing feasibility (`reverseScan_isPacking`), **Equation `(4)`**
-  (`potentialJ_take_sub_eq_sum_labels`), and the potential guarantee
-  `w(T) ≥ ∑_{r ∈ R} r.gain` (`reverseScan_weight_ge_sum_gains`).
+- **Fractional upper bounds** for a fractional packing `x`:
+  `∑_e x_e z_e ≤ W` for every valid history (`fractional_charge_le_totalRankGain`), and
+  `∑_e w_e x_e ≤ α W` for `α ≥ 1`, `1 ≤ ρ(B_i)` for every arrival and every valid unpruned run
+  (`fractional_sum_le_alpha_totalRankGain`).
+- **All-or-nothing reverse scan (`reverseScan`)**. For any subsequence `R` of a valid history `H`,
+  Theorem 1 (`reverseScan_guarantees`) gives a packing `T` drawn from `R` with
+  `w(T) ≥ ∑_{r ∈ R} r.gain`. The proof uses Equation `(4)` (`potentialJ_take_sub_eq_sum_labels`).
 - **Existence of valid runs (`exists_unprunedRun`):**
-  constructs a deterministic valid unpruned run when every arriving flat is globally modular.
-- **Compared Theorem 1 (`unpruned_fractional_approximation`):**
-  for any supplied valid unpruned run, proves `P ≤ α k w(T)` without pruning, and at `α = 1`
-  (combined with `exists_unprunedRun` under global modularity) gives the modular-flat factor-`k`
-  fractional bound (`conjecture23_fractional_bound`; the identification with the original
-  Garg, Jordan & Svensson Algorithm 2 stack on loop-free `k`-matroid intersection streams is
-  established in `ScopeAndSharpness.lean` by `gjsAlg2_stack_equivalence_and_conjecture23`).
+  constructs a deterministic valid unpruned run for `α ≥ 1` when every arriving flat is globally modular.
+- **Compared Theorem 2 (`unpruned_fractional_approximation`)**
+  For `α ≥ 1` and `1 ≤ ρ(B_i) ≤ k`, every valid unpruned run gives `P ≤ α k w(T)`.
+  At `α = 1`, combining this with `exists_unprunedRun` for globally modular flats gives
+  the factor-`k` fractional bound (`conjecture23_fractional_bound`). The identification
+  with the `k`-component generalization of the Garg, Jordan & Svensson Algorithm 2 stack
+  on loop-free `k`-matroid intersection streams is established in `ScopeAndSharpness.lean` by
+  `gjsAlg2_stack_equivalence_and_conjecture23`.
 -/
 
 @[expose] public section
@@ -791,7 +793,7 @@ private noncomputable def buildUnprunedHist {n : ℕ} (B : Fin n → Set E) (w :
   | k + 1, hk =>
       unprunedStepFn M B w α ⟨k, Nat.lt_of_succ_le hk⟩ (buildUnprunedHist B w α k (Nat.le_of_lt hk))
 
-/-- Existence of a deterministic unpruned run whenever every arriving flat is globally modular. -/
+/-- For `α ≥ 1`, a deterministic unpruned run exists whenever every arriving flat is globally modular. -/
 theorem exists_unprunedRun {n : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ) (α : ℝ) (hα : 1 ≤ α)
     (hmod : ∀ i : Fin n, M.IsModularFlat (B i)) :
     ∃ hist : Fin (n + 1) → List (SavedRecord E (Fin n)), IsUnprunedRun M B w α hist := by
@@ -1130,8 +1132,9 @@ lemma marginalJ_skip_gap {L : Finset ℝ} {H₀ U : List (SavedRecord E ι)}
     (by rw [hu_eq]; linarith [hstep.2.2.1]) (Or.inr ha_mem) (Or.inr (hL_lbl j₀ hj₀))
   linarith
 
-/-- If record `r` passes `reverseScanAccepts M U A r`, adding `r.basis` (or `r.block`) to `A`
-    increases rank by `r.basis.length = M.rank r.block`. -/
+/-- Passing `reverseScanAccepts M U A r` implies that adjoining the listed basis points
+    raises rank by `r.basis.length`. For a valid record this equals the block rank and
+    adjoining the block gives the same increase. -/
 lemma rank_union_basis_of_accepts (U : List (SavedRecord E ι)) (A : Set E)
     {r : SavedRecord E ι} (hacc : reverseScanAccepts M U A r) :
     M.rank (A ∪ {x : E | x ∈ r.basis}) = M.rank A + r.basis.length := by
@@ -1167,8 +1170,8 @@ lemma rank_union_basis_of_accepts (U : List (SavedRecord E ι)) (A : Set E)
     rw [Nat.cast_add]; linarith
   exact_mod_cast hreal
 
-/-- **Equation `(4)` of the proof:** If `r` passes `reverseScanAccepts M U A r` and
-    `A' = A ∪ {x | x ∈ r.basis}`, then `J(U ++ [r], A) - J(U, A') = ∑_j u_j`. -/
+/-- For a valid admission step with all assigned labels in `L`, passing the guard gives
+    Equation `(4)` with `A' = A ∪ {x | x ∈ r.basis}`. -/
 theorem potentialJ_take_sub_eq_sum_labels {L : Finset ℝ} {H₀ U : List (SavedRecord E ι)}
     {r : SavedRecord E ι} (A : Set E)
     (hstep : IsValidAdmissionStep M H₀ r)
@@ -1535,7 +1538,7 @@ lemma totalRankGain_le_mul_recordGainSum {H : List (SavedRecord E ι)} (hH : IsV
 
 end StreamAndReverseLemmas
 
-/-- **Compared Theorem 1 (Unpruned Modular-Flat Packing Approximation):**
+/-- **Compared Theorem 2 (Unpruned Fractional Bound)**
     For any finite-rank matroid `M`, any `k ≥ 1`, any `α ≥ 1`, any finite stream of blocks
     `B : Fin n → Set E` with `1 ≤ ρ(B_i) ≤ k`, any weights `w : Fin n → ℝ`, and ANY valid
     deterministic unpruned run `hist` (whichever adapted basis is chosen at each admission; such
@@ -1585,7 +1588,7 @@ theorem unpruned_fractional_approximation
         mul_le_mul_of_nonneg_left (mul_le_mul_of_nonneg_left hgain_le_T hk_nn) (by linarith)
     _ = α * (k : ℝ) * recordWeightSum T := by ring
 
-/-- **Modular-flat factor-`k` fractional bound at `α = 1` (paired with `gjsAlg2_stack_equivalence_and_conjecture23` in `ScopeAndSharpness.lean` for the loop-free Algorithm 2 stack of Conjecture 23, `arXiv:2102.04348v1`):**
+/-- **Modular-flat factor-`k` fractional bound at `α = 1` (paired with `gjsAlg2_stack_equivalence_and_conjecture23` in `ScopeAndSharpness.lean` for the loop-free `k`-component Algorithm 2 stack of Conjecture 23, `arXiv:2102.04348v1`):**
     At `α = 1`, for every finite stream of modular flats `B : Fin n → Set E` of rank
     `1 ≤ ρ(B_i) ≤ k`, a valid unpruned run exists and its reverse-scan output yields a packing
     `Tids` within factor `k` of EVERY feasible fractional packing `x`. -/

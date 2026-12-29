@@ -7,7 +7,7 @@ module
 
 public import ModularFlatPacking
 
-/-! Full public-theorem axiom verification ledger for `ModularFlatPacking`. -/
+/-! Axiom checks for each declaration explicitly listed below. -/
 
 #print axioms ModularFlatPacking.FiniteRankMatroid.adapted_basis_span_iff
 #print axioms ModularFlatPacking.FiniteRankMatroid.card_filter_le_rank_inter

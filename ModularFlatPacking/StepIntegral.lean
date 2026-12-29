@@ -17,14 +17,20 @@ import Mathlib.Tactic.Tauto
 /-!
 # Finite-Level Staircase Integrals (`stepIntegral`)
 
-Exact finite-sum representation of `∫_0^∞ f(t) dt` for left-continuous step functions `f`
-supported on finitely many positive breakpoints `0 < t_1 < ... < t_m`:
+Let `f` be a left-continuous step function with all positive breakpoints among the
+positive levels `0 < t_1 < ... < t_m` of `L`. Assume `f` vanishes above the last level,
+or on all positive inputs if the list is empty. The finite sum for `∫_0^∞ f(t) dt` is
 `stepIntegral L f = ∑_{i=1}^m (t_i - t_{i-1}) * f(t_i)` with `t_0 = 0`.
 
-Proves linearity, monotonicity, indicator formulas (`1_{t ≤ a}` integrates to `a`,
-`1_{a < t ≤ b}` integrates to `b - a`), strict positivity on nonzero nonnegative step functions,
-and **refinement invariance**: adding arbitrary extra breakpoints `L₂ ⊇ L₁` leaves
-`stepIntegral L f` unchanged whenever `f` has no jumps outside `L₁` and vanishes above `L₁`.
+The integral is linear and monotone. For endpoints in `{0} ∪ L`, the indicator
+`1_{t ≤ a}` integrates to `a` when `0 ≤ a`, and `1_{a < t ≤ b}` integrates to `b - a`
+when `0 ≤ a ≤ b`. Under the assumptions above, a nonnegative step function that is
+positive somewhere on the positive half-line is positive at some positive level in `L`.
+Thus `stepIntegral_pos_of_mem` gives a strictly positive integral.
+
+**Refinement invariance**. If the assumptions above hold for `L₁`, including constancy
+on each `(t_{i-1}, t_i]` starting at `t_0 = 0`, then adding breakpoints to `L₁` leaves
+the integral unchanged.
 -/
 
 @[expose] public section
@@ -367,9 +373,11 @@ lemma posLevels_insert_nonpos (L : Finset ℝ) {x : ℝ} (hx : x ≤ 0) :
   unfold posLevels
   rw [hfilt]
 
-/-- **Refinement invariance of `stepIntegral`:** adding arbitrary extra breakpoints `L₂ ⊇ L₁`
-    leaves `stepIntegral L f` unchanged whenever `f` is constant on `(a, b]` between consecutive
-    breakpoints of `L₁` and vanishes strictly above all breakpoints of `L₁`. -/
+/-- **Refinement invariance of `stepIntegral`**
+    Let `t_1 < ... < t_m` be the positive levels of `L₁` and set `t_0 = 0`. Suppose `f` is
+    constant on each `(t_{i-1}, t_i]` for `1 ≤ i ≤ m`, including the first interval `(0, t_1]`
+    when `m > 0`, and vanishes above `t_m` (on all positive inputs if `m = 0`).
+    Then every `L₂ ⊇ L₁` gives the same integral. -/
 theorem stepIntegral_eq_of_subset {L₁ L₂ : Finset ℝ} (hsub : L₁ ⊆ L₂) (f : ℝ → ℝ)
     (hconst : ∀ x y : ℝ, 0 < x → x ≤ y → (∀ s ∈ L₁, x ≤ s → y ≤ s) → f x = f y)
     (hzero : ∀ x : ℝ, 0 < x → (∀ s ∈ L₁, s < x) → f x = 0) :

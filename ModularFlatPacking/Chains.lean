@@ -20,26 +20,29 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Tauto
 
 /-!
-# Bounded-Memory Exchange-Chain Pruning (Theorem 2)
+# Bounded-Memory Exchange-Chain Pruning (Theorem 6)
 
 Formalizes Section 4 of the proof:
 - **Unique fundamental circuit (`fundamentalCircuit`)** for any point `b ∈ M.cl I` over an
   independent set `I`, with exact characterization `b ∈ M.cl S ↔ fundamentalCircuit M I b ⊆ S`
   for every subset `S ⊆ I` (`mem_cl_iff_fundamentalCircuit_subset`), exchange independence, and
   **level-closure preservation** under minimum-label tip replacement.
-- **Exchange-chain state (`ChainEntry`, `Chain`, `ChainState`)** and single-point / whole-record
-  pruning updates preserving:
+- **Exchange-chain state** uses lists of `Chain` with entries of type `ChainEntry`.
+  Single-point and whole-record pruning updates preserve the following properties.
   1. Tip independence (`chains.length ≤ M.rank Set.univ`),
   2. Exact level-closure equality `levelFlat M tips t = levelFlat M history t` for every `t > 0`,
   3. Exact chain gain telescoping (`∑ gain = tip.label`) and strict `α`-growth along chains,
   4. Storage bound `≤ r * L` whole live records after updates (`≤ r * L + 1` including arrival).
 - **Discarded mass bound (`pruned_discarded_mass_le`):** `W_del ≤ α^(-L) * W` at every prefix.
-- **Compared Theorem 2 (`pruned_fractional_approximation`):**
+- **Compared Theorem 6 (`pruned_fractional_approximation`)**
+  For `α > 1`, integer `L ≥ 1` and `1 ≤ ρ(B_i) ≤ k`, every valid pruned run gives
   `P ≤ (α * k / (1 - α^(-L))) * w(T)` with storage `≤ r * L` live records (`≤ r * L + 1` during arrival).
-- **Sharpness of mass coefficient (`pruning_mass_loss_sharp`):** rank-1 geometric stream
-  `1, β, ..., β^L` (`β > α`) attains discarded fraction `β^(-L) → α^(-L)`.
-- **Exact `(k + ε)` parameters (`epsilon_approximation_parameters`):**
-  `α = 1 + ε / (2k)` and `L = max 1 ⌈log(2(k+ε)/ε) / log α⌉` yield `α k / (1 - α^(-L)) ≤ k + ε`.
+- **Sharpness of mass coefficient (`pruning_mass_loss_sharp`)**
+  For `α > 1`, integer `L ≥ 1` and `β > α`, the rank-1 geometric stream `1, β, ..., β^L`
+  admits a pruned run with discarded fraction `β^(-L)`, arbitrarily close to `α^(-L)` as `β ↓ α`.
+- **Exact `(k + ε)` parameters (`epsilon_approximation_parameters`)**
+  For integer `k ≥ 1` and `ε > 0`, set `α = 1 + ε / (2k)`. Every integer `L ≥ 1` with
+  `L ≥ log(2(k+ε)/ε) / log α` gives `α k / (1 - α^(-L)) ≤ k + ε`.
 -/
 
 @[expose] public section
@@ -103,13 +106,10 @@ noncomputable def droppedRecords {E ι : Type*} (L : ℕ) (chains : List (Chain 
     (H : List (SavedRecord E ι)) : List (SavedRecord E ι) :=
   H.filter (fun r => !(@decide (r.id ∈ liveRecordIds L chains) (Classical.propDecidable _)))
 
-/-- Structural invariant on a list of chains against threshold `α > 1` and chronological history `H`:
-    1. Tips are distinct and independent in `M`.
-    2. Tip level closures equal full history level closures at every `t > 0`.
-    3. Every chain satisfies exact gain telescoping (`e.gain = e.label - prev.label`) and
-       strict `α`-growth (`α * older.label < newer.label`, `0 < oldest.label`).
-    4. Every entry in every chain corresponds 1-to-1 with a basis point occurrence of some `r ∈ H`
-       (recorded via exact total gain sum AND per-ID gain accounting). -/
+/-- For one list of entries in newest-first order, the oldest label must be positive and
+    equal to its gain. Each newer label must exceed `α` times its predecessor, with gain
+    equal to the label difference. The empty list qualifies. The other invariants are
+    in `prunedRun_invariants`. -/
 def ChainTelescoping {E ι : Type*} (α : ℝ) : List (ChainEntry E ι) → Prop
   | [] => True
   | [e] => 0 < e.label ∧ e.gain = e.label
@@ -316,9 +316,8 @@ section ChainInvariants
 
 variable {E ι : Type*} (M : FiniteRankMatroid E)
 
-/-- Exact height characterization against independent active tips: if `b ∈ M.cl tips` and
-    `c` is a tip minimizing `label` in `fundamentalCircuit M tips b`, then
-    `ptHeight M (chainTipPts chains) b = c.tip.label`. -/
+/-- For distinct independent active tips with positive labels and a spanned nonloop `b`,
+    the height of `b` is the least label among tips in the fundamental support of `b`. -/
 lemma ptHeight_eq_min_circuit_tip {chains : List (Chain E ι)}
     (hnodup : (chains.map (fun c => c.tip.pt)).Nodup)
     (hind : M.IsIndep (chainTipSet chains))
@@ -746,8 +745,8 @@ theorem liveRecordIds_insert_card_le [DecidableEq ι] (L : ℕ) {chains : List (
       ≤ (liveRecordIds L chains).card + 1 := Finset.card_insert_le _ _
     _ ≤ M.rank Set.univ * L + 1 := Nat.add_le_add_right (liveRecordIds_card_le M L hnodup hind) 1
 
-/-- Multi-step invariant tracking how every entry in `chains` accounts for the full history `H`:
-    all entries in `chains` equal a permutation of `H.flatMap recordChainEntries`! -/
+/-- A single point insertion adds `e` to the flattened list of chain entries up to
+    permutation. This is the induction step for `chainBatchStep_entries_perm`. -/
 lemma chainPointStep_entries_perm {chains chains' : List (Chain E ι)} {e : ChainEntry E ι}
     (hstep : IsChainPointStep M chains chains' e) :
     (chains'.flatMap Chain.entries).Perm (e :: chains.flatMap Chain.entries) := by
@@ -1364,7 +1363,7 @@ theorem pruned_discarded_mass_le {n : ℕ} {B : Fin n → Set E} {w : Fin n → 
   rw [← hdrop_eq, ← hW_eq]
   exact le_trans hsum_drop_le hsum_geo
 
-/-- Existence of a valid pruned run whenever every arriving flat is globally modular. -/
+/-- For `α > 1` and `L ≥ 1`, a valid pruned run exists whenever every arriving flat is globally modular. -/
 theorem exists_prunedRun {n : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ)
     (α : ℝ) (hα : 1 < α) (L : ℕ) (hL : 1 ≤ L)
     (hmod : ∀ i : Fin n, M.IsModularFlat (B i)) :
@@ -1609,7 +1608,7 @@ theorem exists_prunedRun {n : ℕ} (B : Fin n → Set E) (w : Fin n → ℝ)
 
 end ChainInvariants
 
-/-- **Compared Theorem 2 (Bounded-Memory Exchange-Chain Pruning):**
+/-- **Compared Theorem 6 (Bounded-Memory Exchange-Chain Pruning)**
     For any finite-rank matroid `M`, `α > 1`, `L ≥ 1`, `k ≥ 1`, stream `(B, w)` with
     `1 ≤ ρ(B_i) ≤ k`, and ANY valid pruned run `(hist, chains)` (such a run exists whenever
     every `B_i` is modular, and the guarantees hold even under only local modularity on admitted

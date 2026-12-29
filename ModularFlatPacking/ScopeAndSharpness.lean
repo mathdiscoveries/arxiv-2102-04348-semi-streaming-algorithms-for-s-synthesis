@@ -298,7 +298,7 @@ theorem matchoidItemFlat_isModularFlat {J E : Type*} [Fintype J] (M : J → Fini
     rw [hfilt, Nat.cast_id]
 
 /-- **Matchoid / `k`-Matroid Intersection Packing Equivalence:**
-    A subset `I` of non-loop items (with distinct ground elements `elem`) is a packing of their
+    A subset `I` of non-loop items (the map `elem` need not be injective) is a packing of their
     `matchoidItemFlat`s in `directSumMatroid M` iff for every local matroid `j : J`,
     `{elem i | i ∈ I, j ∈ comps i}` has rank equal to `|{i ∈ I | j ∈ comps i}|`
     (simultaneous local independence). -/
@@ -422,14 +422,15 @@ theorem kMatroidIntersection_conjecture23 {E : Type*} {n k : ℕ} (hk : 1 ≤ k)
   intro j
   simpa using hiff j
 
-/-- Component-`j` labeled points extracted from an explicit Garg–Jordan–Svensson Algorithm 2
+/-- Component-`j` labeled points extracted from the generalized Garg–Jordan–Svensson Algorithm 2
     stack `S : List (Fin n × (Fin k → ℝ))`. -/
 def gjsCompPts {E : Type*} {n k : ℕ} (elem : Fin n → E)
     (S : List (Fin n × (Fin k → ℝ))) (j : Fin k) : List (E × ℝ) :=
   S.map (fun r => (elem r.1, r.2 j))
 
-/-- One step of Garg–Jordan–Svensson Algorithm 2 (`arXiv:2102.04348v1`, Section 3 & Conjecture 23)
-    for `k`-matroid intersection on `M`, `elem`, `w` at threshold `α`: compute componentwise
+/-- Generalization of the Garg–Jordan–Svensson Algorithm 2 stack update
+    (`arXiv:2102.04348v1`, Section 3 & Conjecture 23) to `k` components and threshold `α`.
+    For loop-free arrivals, `k = 2` and `α = 1` give the printed update. Compute componentwise
     heights `a j = ptHeight (M j) (gjsCompPts elem S j) (elem i)`, total price `c = ∑ j, a j`,
     and push `(i, fun j => a j + (w i - c))` iff `w i > α * c`. -/
 noncomputable def gjsAlg2Step {E : Type*} {n k : ℕ}
@@ -440,7 +441,7 @@ noncomputable def gjsAlg2Step {E : Type*} {n k : ℕ}
   @ite (List (Fin n × (Fin k → ℝ))) (w i > α * c) (Classical.propDecidable _)
     (S ++ [(i, fun j => a j + (w i - c))]) S
 
-/-- Prefix execution of Garg–Jordan–Svensson Algorithm 2 after the first `m ≤ n` stream items. -/
+/-- Generalized Algorithm 2 stack after the first `m ≤ n` stream items. -/
 noncomputable def gjsAlg2Prefix {E : Type*} {n k : ℕ}
     (M : Fin k → FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (α : ℝ) :
     (m : ℕ) → m ≤ n → List (Fin n × (Fin k → ℝ))
@@ -608,13 +609,15 @@ lemma kMatroidIntersection_isFractionalPacking_iff {E : Type*} {n k : ℕ}
     1. For EVERY threshold `α : ℝ` and EVERY valid direct-sum unpruned run `hist` on the item flats
        `B i = matchoidItemFlat M Finset.univ (elem i)` (regardless of which adapted-basis parallel
        representatives are chosen at each admission), the saved IDs at every prefix `t` equal the
-       exact Garg–Jordan–Svensson Algorithm 2 stack IDs `(gjsAlg2Prefix M elem w α t _).map Prod.fst`,
-       the positive-level flat slices (`τ > 0`) equal the componentwise Algorithm 2 level flats,
-       and at every arrival `i` the rank drops satisfy `D(B i, F_τ) = ∑ j, 1_{τ ≤ a_{ij}}` for
-       every `τ > 0` and `flatPrice = ∑ j, a_{ij}`.
+       generalized Algorithm 2 stack IDs `(gjsAlg2Prefix M elem w α t _).map Prod.fst`,
+       and the positive-level flat slices (`τ > 0`) equal the component level flats of that stack.
+       At arrival `i`, let `F_τ` be the level flat of the direct-sum stack `hist i.castSucc` just
+       before that arrival and `a_{ij}` the height of `elem i` in component `j` of the generalized
+       Algorithm 2 stack at that prefix. For `τ > 0` the direct-sum rank drop is
+       `D(B i, F_τ) = ∑ j, 1_{τ ≤ a_{ij}}` and the price is `flatPrice = ∑ j, a_{ij}`.
     2. At `α = 1`, there exists a valid direct-sum run `hist` whose final stack IDs coincide with
        `S_final = gjsAlg2Prefix M elem w 1 n (le_refl n)` and whose reverse-scan output `Tids` is
-       a subset of the Algorithm 2 stack IDs, is simultaneously independent in all `k` matroids, and
+       a subset of the generalized Algorithm 2 stack IDs, is simultaneously independent in all `k` matroids, and
        satisfies `∑ e, w e * x e ≤ k * ∑ e ∈ Tids, w e` for every fractional `k`-matroid intersection
        vector `x` (and in particular every simultaneously independent set `O`). -/
 theorem gjsAlg2_stack_equivalence_and_conjecture23 {E : Type*} {n k : ℕ} (hk : 1 ≤ k)
@@ -943,7 +946,7 @@ theorem gjsAlg2_stack_equivalence_and_conjecture23 {E : Type*} {n k : ℕ} (hk :
           exact ih
     refine ⟨hprefix, fun i => hstep_price (stackPts (hist i.castSucc)) _ i (hprefix i.castSucc).2⟩
   refine ⟨hpart1, ?_⟩
-  -- Part 2: Conjecture 23 bound directly on the GJS Algorithm 2 stack at α = 1!
+  -- Part 2: Conjecture 23 bound directly on the generalized GJS Algorithm 2 stack at α = 1!
   obtain ⟨hist, hrun, hind, hbound⟩ := kMatroidIntersection_conjecture23 hk M elem w hnl
   have hids_last : (hist (Fin.last n)).map SavedRecord.id =
       (gjsAlg2Prefix M elem w 1 n (le_refl n)).map Prod.fst :=

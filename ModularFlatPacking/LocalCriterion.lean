@@ -15,7 +15,7 @@ import Mathlib.Tactic.Push
 import Mathlib.Tactic.Ring
 
 /-!
-# Adapted Bases, Sequential Insertion, and Exact Local Modularity Criterion (Theorem 3)
+# Adapted Bases, Sequential Insertion, and Exact Local Modularity Criterion (Theorem 8)
 
 Given a finite-rank matroid `M` and a finite positively-labeled prefix `P : List (α × ℝ)`:
 - Defines `ptLabels P`, `levelPts P t`, `levelFlat M P t`, `flatPrice M P B`, individual
@@ -24,7 +24,7 @@ Given a finite-rank matroid `M` and a finite positively-labeled prefix `P : List
   basis `b` of `B` under local modularity (`∀ t > 0, M.rankDrop B (levelFlat M P t) = M.rank (B ∩ levelFlat M P t)`),
   at every valid index `j < b.length` and positive threshold `t > 0`,
   `b[j] ∈ M.cl (levelFlat M P t ∪ {b[i] | i < j}) ↔ t ≤ ptHeight M P b[j]`.
-- Proves **Theorem 3 (`local_modularity_criterion`)**: exact three-way equivalence between:
+- Proves **Theorem 8 (`local_modularity_criterion`)** by establishing equivalence of the following conditions.
   1. `∀ t > 0, M.rankDrop B (levelFlat M P t) = M.rank (B ∩ levelFlat M P t)`,
   2. existence of a nonincreasing-height basis of `B` whose height sum equals `flatPrice M P B`,
   3. existence of an ordered basis of `B` whose sequential insertion for every `g > 0` yields
@@ -55,7 +55,8 @@ noncomputable def flatPrice {α : Type*} (M : FiniteRankMatroid α) (P : List (�
     (B : Set α) : ℝ :=
   stepIntegral (ptLabels P) (fun t => (M.rankDrop B (levelFlat M P t) : ℝ))
 
-/-- Individual point height `a(x) = max ({0} ∪ {t > 0 | x ∈ F_t})` computed over the labels of `P`. -/
+/-- Individual point height `a(x) = max ({0} ∪ {t ∈ ptLabels P | 0 < t ∧ x ∈ F_t})`.
+    Only for nonloops can the maximum also range over all positive real levels. -/
 noncomputable def ptHeight {α : Type*} (M : FiniteRankMatroid α) (P : List (α × ℝ)) (x : α) : ℝ :=
   P.foldr
     (fun p acc =>
@@ -775,7 +776,7 @@ end LevelAndHeight
 
 end FiniteRankMatroid
 
-/-- **Compared Theorem 3 (Exact Local Modularity Criterion):**
+/-- **Compared Theorem 8 (Exact Local Modularity Criterion)**
     Fix any finite-rank matroid `M`, finite positively-labeled prefix `P`, and flat `B`
     (not assumed globally modular). The following three conditions are equivalent:
     1. `∀ t > 0, D(B, F_t) = ρ(B ∩ F_t)` (local modularity at every positive level);

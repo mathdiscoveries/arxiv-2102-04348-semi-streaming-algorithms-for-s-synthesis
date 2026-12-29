@@ -113,7 +113,8 @@ noncomputable def flatPrice {α : Type*} (M : FiniteRankMatroid α) (P : List (�
     (B : Set α) : ℝ :=
   stepIntegral (ptLabels P) (fun t => (M.rankDrop B (levelFlat M P t) : ℝ))
 
-/-- Individual point height `a(x) = max ({0} ∪ {t > 0 | x ∈ F_t})` computed over the labels of `P`. -/
+/-- Individual point height `a(x) = max ({0} ∪ {t ∈ ptLabels P | 0 < t ∧ x ∈ F_t})`.
+    Only for nonloops can the maximum also range over all positive real levels. -/
 noncomputable def ptHeight {α : Type*} (M : FiniteRankMatroid α) (P : List (α × ℝ)) (x : α) : ℝ :=
   P.foldr
     (fun p acc =>
@@ -577,12 +578,13 @@ def matchoidItemFlat {J E : Type*} [Fintype J] (M : J → FiniteRankMatroid E)
     (C : Finset J) (e : E) : Set (J × E) :=
   (directSumMatroid M).cl {p : J × E | p.1 ∈ C ∧ p.2 = e}
 
-/-- Component-`j` labeled points extracted from an explicit GJS Algorithm 2 stack `S`. -/
+/-- Component-`j` labeled points extracted from the generalized GJS Algorithm 2 stack `S`. -/
 def gjsCompPts {E : Type*} {n k : ℕ} (elem : Fin n → E)
     (S : List (Fin n × (Fin k → ℝ))) (j : Fin k) : List (E × ℝ) :=
   S.map (fun r => (elem r.1, r.2 j))
 
-/-- One step of Garg–Jordan–Svensson Algorithm 2 at threshold `α`. -/
+/-- Generalization of the Garg–Jordan–Svensson Algorithm 2 stack update to `k` components
+    and threshold `α`. For loop-free arrivals, `k = 2` and `α = 1` give the printed update. -/
 noncomputable def gjsAlg2Step {E : Type*} {n k : ℕ}
     (M : Fin k → FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (α : ℝ)
     (S : List (Fin n × (Fin k → ℝ))) (i : Fin n) : List (Fin n × (Fin k → ℝ)) :=
@@ -591,7 +593,7 @@ noncomputable def gjsAlg2Step {E : Type*} {n k : ℕ}
   @ite (List (Fin n × (Fin k → ℝ))) (w i > α * c) (Classical.propDecidable _)
     (S ++ [(i, fun j => a j + (w i - c))]) S
 
-/-- Prefix execution of Garg–Jordan–Svensson Algorithm 2 after the first `m ≤ n` items. -/
+/-- Generalized Algorithm 2 stack after the first `m ≤ n` items. -/
 noncomputable def gjsAlg2Prefix {E : Type*} {n k : ℕ}
     (M : Fin k → FiniteRankMatroid E) (elem : Fin n → E) (w : Fin n → ℝ) (α : ℝ) :
     (m : ℕ) → m ≤ n → List (Fin n × (Fin k → ℝ))

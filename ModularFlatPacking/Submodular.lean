@@ -27,18 +27,24 @@ import Mathlib.Tactic.Tauto
 Formalizes Section 6 of the proof:
 - Normalized (`f ∅ = 0`) nonnegative submodular functions (`IsNonnegSubmodular`) and monotone functions
   (`IsMonotoneSetFn`).
-- Live-stack persistence under exchange-chain pruning (`liveRecordIds_persistent`): once a record
-  is dropped it never returns, so every earlier member of the final live set `R` (and output `T`)
-  was present in the live stack at every later arrival.
+- Live-stack persistence under exchange-chain pruning. In a valid run, `liveRecordIds_mono_batchStep`
+  traces an earlier live ID back across one batch. The proof of `submodularPathRun_invariants`
+  uses this to show that each record in the final live set `R` was live just before each arrival
+  following its admission.
 - **Unified unpruned (`tailLen = none`, `q = 0`, `C = 1`) and pruned (`tailLen = some L`,
-  `q = α^(-L)`, `C = 1 + k q / (1 - q)`)** submodular streaming analysis:
-  - Telescoping bounds `f H ≤ (α / (α - 1)) * G`, `f T ≥ w(T) ≥ ∑_{r ∈ R} g_r`, `G ≤ C * f T`.
-  - **Pathwise Equation `(5)`:**
+  `q = α^(-L)`, `C = 1 + k q / (1 - q)`)** submodular streaming analysis. Throughout, `k ≥ 1`, `α > 1`,
+  `L ≥ 1` when pruning, `1 ≤ ρ(B_i) ≤ k` for every arrival, `f` is normalized nonnegative
+  submodular, the run is valid and `O` is any packing:
+  - Equation `(5)` gives the telescoping bounds `f H ≤ w(H) ≤ (α / (α - 1)) * G` and
+    `f T ≥ w(T) ≥ ∑_{r ∈ R} g_r`. Together with the discarded mass bound these give `G ≤ C * f T`.
+  - **Pathwise Equation `(6)`**
     `f (H ∪ O) ≤ f H + α W - α ∑_{e ∈ O ∩ H} d_e g_e + ∑_{e ∈ O ∩ N} (w_e - α c_e)`.
   - **Compared Core Theorem (`submodular_monotone_approximation`):**
+    for monotone `f` and a deterministic run that admits every passing item,
     `f O ≤ C * (α * k + α / (α - 1)) * f T`, specializing at `α = 1 + 1 / √k` to
     `C * (k + 1 + 2 * √k)`.
   - **Compared Core Theorem (`submodular_general_approximation`):**
+    for a causal randomized run on a fixed stream,
     exact finite expectation over the coin cube `Fin n → Bool` with `p = 1 / (1 + α * k)`,
     conditional expectation on `O ∩ N`, non-independent Abel-summation lower bound
     `𝔼[f(H ∪ O)] ≥ (1 - p) * f O`, yielding
@@ -137,7 +143,7 @@ def IsRandomizedSubmodularRun {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
 
 section CoinCubeLemmas
 
-/-- Flipping coordinate `i` of a coin vector `ω`. -/
+/-- Setting coordinate `i` of a coin vector `ω` to the supplied Boolean `b`. -/
 def flipCoin {n : ℕ} (ω : Fin n → Bool) (i : Fin n) (b : Bool) : Fin n → Bool :=
   fun j => if j = i then b else ω j
 
@@ -533,9 +539,10 @@ lemma liveRecordIds_mono_batchStep {E ι : Type*} (M : FiniteRankMatroid E) (L :
     have h1_mem := ih (fun e' he' => hne e' (List.mem_cons_of_mem e he')) hmem
     exact liveRecordIds_mono_pointStep M L h1 (hne e List.mem_cons_self) h1_mem
 
-/-- Helper: every valid `IsSubmodularPathRun` gives a deterministic unpruned/pruned run for the
-    effective weights `w_eff i = f(insert i S_i) - f(S_i)` (with sampling mask `ω i`) — so ALL
-    Sections 2, 3, and 4 invariants hold verbatim! -/
+/-- Carries the history, persistence and discarded-mass invariants of Sections 2 to 4 over to
+    submodular path runs, for use in `submodular_pathwise_core` and both compared approximation
+    theorems. The proof views the path as an unpruned or pruned run for the marginal weights
+    `f(insert i S_i) - f(S_i)`, replaced by `0` when `ω i` is false. -/
 lemma submodularPathRun_invariants {E : Type*} (M : FiniteRankMatroid E) {n : ℕ}
     {B : Fin n → Set E} {f : Finset (Fin n) → ℝ} {α : ℝ} (hα : 1 < α)
     {tailLen : Option ℕ} (htail : ∀ L, tailLen = some L → 1 ≤ L)
@@ -829,8 +836,9 @@ lemma submodularPathRun_invariants {E : Type*} (M : FiniteRankMatroid E) {n : �
       rw [hfilt_eq]
       exact hdrop
 
-/-- **Pathwise Submodular Core Lemma (Telescoping + Equation `(5)`):**
-    Along any single valid `IsSubmodularPathRun`, letting `H_ids = recordIdSet H`,
+/-- **Pathwise Submodular Core Lemma (Telescoping in `(5)` and the competitor bound in `(6)`)**
+    For normalized nonnegative submodular `f`, `α > 1`, `L ≥ 1` when pruning and `1 ≤ ρ(B_i) ≤ k`
+    for every arrival, along any single valid `IsSubmodularPathRun`, letting `H_ids = recordIdSet H`,
     `T = reverseScan M R`, `T_ids = recordIdSet T`, `G = recordGainSum H`, `W = totalRankGain M H`,
     `C = optGainFactor k α tailLen`:
     1. `IsPacking M B T_ids`,
@@ -1033,9 +1041,8 @@ lemma submodular_pathwise_core {E : Type*} (M : FiniteRankMatroid E) {n k : ℕ}
       obtain ⟨U, V, hsp⟩ := List.append_of_mem hr
       obtain ⟨H₀, hstep, _⟩ := isRetainedFromValid_of_sublist M hH (List.Sublist.refl H) U r V hsp
       have hgt := (hH_info r hr).2.2
-      -- Note r.price = flatPrice M (stackPts (hist r.id.castSucc)) (B r.id)!
-      -- Wait: hstep says r.price = flatPrice M (stackPts H₀) r.block; even simpler:
-      -- we know r.id was admitted at step r.id, so H₀ = hist r.id.castSucc! Let's prove r.weight > α * r.price directly:
+      -- H₀ witnesses step validity. Recover the actual admission using the path at r.id
+      -- and uniqueness of that ID, then prove r.weight > α * r.price.
       have hpass_r : r.weight > α * r.price := by
         -- Show r is the unique record admitted at step r.id!
         have hstep_id := hrun.2.2 r.id
@@ -1323,7 +1330,7 @@ lemma submodular_pathwise_core {E : Type*} (M : FiniteRankMatroid E) {n k : ℕ}
     calc recordGainSum H ≤ C * recordGainSum R := hG_le_CGR
       _ ≤ C * recordWeightSum T := mul_le_mul_of_nonneg_left hT_gain hC_nn
       _ ≤ C * f Tids := mul_le_mul_of_nonneg_left hfT_ge_w hC_nn
-  -- 4. Pathwise Equation (5)!
+  -- 4. Prove the pathwise competitor bound (6).
   have heq5 : f (Hids ∪ O) ≤ f Hids + α * totalRankGain M H -
       α * ((H.filter (fun r => @decide (r.id ∈ O) (Classical.propDecidable _))).map
             (fun r => (M.rank r.block : ℝ) * r.gain)).sum +
@@ -1588,7 +1595,7 @@ theorem monotone_submodular_optimal_alpha (k : ℕ) (hk : 1 ≤ k) :
 
 /-- **Compared Core Theorem (General Nonnegative Submodular Randomized Approximation):**
     For any finite-rank matroid `M`, `k ≥ 1`, `α > 1`, `p = 1 / (1 + α * k)`, optional pruning
-    `tailLen`, normalized (`f ∅ = 0`) nonnegative submodular `f`, fixed stream `B` with
+    `tailLen` (`none`, or `some L` with `L ≥ 1`), normalized (`f ∅ = 0`) nonnegative submodular `f`, fixed stream `B` with
     `1 ≤ ρ(B_i) ≤ k`, and any causal randomized run `(hist, chains)`:
     1. Every realization produces a valid packing `Tids ω`,
     2. For every packing `O : Finset (Fin n)`:
@@ -1932,7 +1939,7 @@ theorem submodular_general_approximation
     obtain ⟨U, V, hsp⟩ := List.append_of_mem hr
     obtain ⟨H₀, hstep, _⟩ := isRetainedFromValid_of_sublist M hH (List.Sublist.refl H) U r V hsp
     exact ⟨by rw [(hH_info r hr).1]; exact (hrank r.id).2, hstep.2.2.1⟩
-  -- Now take expectation of pathwise Equation (5) and combine everything!
+  -- Take expectations in the pathwise competitor bound (6).
   have hpath5 : ∀ ω : Fin n → Bool,
       f (Hids ω ∪ O) ≤
       (α / (α - 1)) * recordGainSum (hist ω (Fin.last n)) +
