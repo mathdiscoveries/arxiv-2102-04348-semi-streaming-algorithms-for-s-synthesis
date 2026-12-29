@@ -19,11 +19,11 @@ They need Python 3 and matplotlib, numpy.
 
 ## Copies with changes
 
-Programs of which more than a comment is changed:
+Programs supplied with changes:
 
 - `compute.py`: a copy; a parameter of `make_p21` is renamed. SHA-256 of the original: `dc91c7cf597a5d1d94236e519cfbe52416d4b40e35fcabd5868aa059e047f3ca`; of this copy: `8aef30a37226823a6efca495fe5eccb2f38ffe0ae5aa5d5c7b233df6b14a01ac`.
 
-These files belong to the edition 2026-12-28-v5 of the paper.
+These files belong to the edition 2026-12-28-v6 of the paper.
 
 ## Checksums
 
