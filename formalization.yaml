@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25531108"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research destination formalizing all 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries): reverse-scan potential, unpruned fractional bound, modular-flat and explicit Algorithm 2 stack-equivalence and loop-free Conjecture 23 guarantee, factor-k and mass-loss sharpness, exchange-chain pruning and (k + epsilon) parameters, exact three-way local modularity criterion, monotone and randomized general bounds for normalized nonnegative submodular functions (f(∅) = 0, alpha > 1), and direct-sum / grouped-column linear matroid parity reductions. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis."
+    note: "Companion research destination formalizing all 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries): reverse-scan potential, unpruned fractional bound, modular-flat factor-k bound, stack equivalence with the k-component generalization of Algorithm 2 and loop-free Conjecture 23 guarantee, factor-k and mass-loss sharpness, exchange-chain pruning and (k + epsilon) parameters, exact three-way local modularity criterion, monotone and randomized general bounds for normalized nonnegative submodular functions (f(∅) = 0, alpha > 1), and direct-sum / grouped-column linear matroid parity reductions. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis."
   - title: "Semi-Streaming Algorithms for Submodular Matroid Intersection"
     authors:
       - "Paritosh Garg"
@@ -34,7 +34,7 @@ sources:
     location: "IPCO 2021 (LNCS 12707, pp. 208-222); Math. Program. 197 (2023), 967-990; arXiv:2102.04348v1 (Algorithms 2–5, Remark 9, Theorem 19 with O(delta) term, Proposition 21, and Conjecture 23 on p. 18)"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "Garg, Jordan, and Svensson pose Conjecture 23 (factor k) for k-matroid intersection and give weighted Algorithms 2, 3 and 5 and submodular Algorithm 4. C4 (gjsAlg2_stack_equivalence_and_conjecture23) generalizes the stack update of Algorithm 2 to k components and a real threshold alpha. All Lean proofs remain self-contained."
+    note: "Garg, Jordan, and Svensson pose Conjecture 23 (factor k) for k-matroid intersection and give weighted Algorithms 2, 3 and 5 and submodular Algorithm 4. C4 (gjsAlg2_stack_equivalence_and_conjecture23) generalizes the stack update of Algorithm 2 to k components and a real threshold alpha. For C10 (submodular_general_approximation), Lemma 13 is one of the two consulted statements of the random-subset bound of Buchbinder, Feldman, Naor, and Schwartz, Lemma 2.2, whose original was not read. submodular_expect_union_ge proves its finite Bernoulli-cube specialization by Abel summation. The text read was arXiv:2102.04348v1. All Lean proofs remain self-contained."
   - title: "Semi-streaming Algorithms for Submodular Function Maximization Under b-Matching, Matroid, and Matchoid Constraints"
     authors:
       - "Chien-Chung Huang"
@@ -44,7 +44,7 @@ sources:
     location: "Algorithmica 86(11) (2024), 3598-3628, doi:10.1007/s00453-024-01272-x; arXiv:2107.13071v3"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "Huang and Sellier proved the factor-k stack guarantee of Conjecture 23 for k - 1 partition matroids and one general matroid (Theorem 30 and Remark 31). At alpha = 1, C4 (gjsAlg2_stack_equivalence_and_conjecture23) extends this guarantee to any k >= 1 finite-rank matroids on a common ground set. For a finite stream of real-weighted arrivals that are nonloops in every component, the unpruned stack contains a common independent selection of weight at least 1/k of the value of every nonnegative fractional vector satisfying each component's flat-rank inequalities. The Lean proof is self-contained."
+    note: "Huang and Sellier proved the factor-k stack guarantee of Conjecture 23 for k - 1 partition matroids and one general matroid (Theorem 30 and Remark 31). At alpha = 1, C4 (gjsAlg2_stack_equivalence_and_conjecture23) extends this guarantee to any k >= 1 finite-rank matroids on a common ground set. For a finite stream of real-weighted arrivals that are nonloops in every component, the unpruned stack contains a common independent selection of weight at least 1/k of the value of every nonnegative fractional vector satisfying each component's flat-rank inequalities. C6 (pruned_fractional_approximation) uses for the basis points of whole blocks the replacement of the circuit element of minimum reduced weight that they make at the queue tops of one matroid (Section 4.1, Algorithm 4), and their Appendix A bounds queue lengths for b-matching, with a stated extension to matroid constraints (Remark 52). The Lean proofs are self-contained."
   - title: "Streaming and Matching Problems with Submodular Functions"
     authors:
       - "Paritosh Garg"
@@ -53,7 +53,7 @@ sources:
     location: "PhD thesis, EPFL (2022), doi:10.5075/epfl-thesis-9258"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background source (metadata/abstract checked): compiles arXiv:2102.04348 and related streaming submodular matching results; not a dependency of the Lean proofs."
+    note: "Background source (metadata/abstract checked, the thesis itself was not read): compiles arXiv:2102.04348 and related streaming submodular matching results; not a dependency of the Lean proofs."
   - title: "Submodular maximization meets streaming: matchings, matroids, and more"
     authors:
       - "Amit Chakrabarti"
@@ -83,7 +83,7 @@ sources:
     location: "arXiv:2008.10062v2 (2021)"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "C9 (submodular_monotone_approximation) and C10 (submodular_general_approximation) adapt the primal-dual marginal-weight and sampling methods of Theorems 1.2, 4.5 and 5.2 to modular-flat packing. Their Lemma 2.2 quotes the expectation bound of Buchbinder, Feldman, Naor and Schwartz. For C10, submodular_expect_union_ge proves its finite Bernoulli-cube specialization by Abel summation."
+    note: "C9 (submodular_monotone_approximation) and C10 (submodular_general_approximation) adapt the primal-dual marginal-weight and sampling methods of Theorems 1.2, 4.5 and 5.2 to modular-flat packing. Their Lemma 2.2 quotes the expectation bound of Buchbinder, Feldman, Naor and Schwartz. The original was not read. For C10, submodular_expect_union_ge proves its finite Bernoulli-cube specialization by Abel summation."
   - title: "Submodular Maximization with Cardinality Constraints"
     authors:
       - "Niv Buchbinder"
@@ -158,7 +158,7 @@ sources:
     location: "J. Combin. Theory Ser. B 55 (1992), 133-145, doi:10.1016/0095-8956(92)90037-x"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background source (metadata/Crossref checked): original formulation of the fractional matroid matching polytope via flat-rank constraints; not a dependency of the Lean proofs."
+    note: "Background source (metadata/Crossref checked, the article itself was not read): original formulation of the fractional matroid matching polytope via flat-rank constraints; not a dependency of the Lean proofs."
   - title: "Matroid Matching: The Power of Local Search"
     authors:
       - "Jon Lee"
@@ -169,7 +169,7 @@ sources:
     location: "SIAM J. Comput. 42(1) (2013), 357-379, doi:10.1137/11083232x"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background source (metadata/Crossref checked): local-search approximation and higher-dimensional matroid d-parity relaxation context; not a dependency of the Lean proofs."
+    note: "Background source (metadata/Crossref checked, the article itself was not read): local-search approximation and higher-dimensional matroid d-parity relaxation context; not a dependency of the Lean proofs."
   - title: "Buyback problem: approximate matroid intersection with cancellation costs"
     authors:
       - "Ashwinkumar B. V."
@@ -216,7 +216,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "All 20 of 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries) are proved unconditionally in pure-kernel Lean 4 (v4.35.0 with targeted Mathlib imports; zero sorry, zero native_decide, zero external hypothesis structures, and standard axioms only in Solution.lean and the ModularFlatPacking library; Challenge.lean intentionally holds Palomar Comparator sorry placeholders). Supporting staircase-integral, adapted-basis, potential-function, fundamental-circuit, coin-cube, direct-sum, GJS Algorithm 2 stack-equivalence, and grouped-column linear-subspace lemmas are proved unconditionally and axiom-checked across the 239 explicitly listed declarations in ModularFlatPacking/Verify.lean."
+  scope: "All 20 of 20 tracked mathematical statements (10 core theorems + 10 supporting propositions, lemmas, and corollaries) are proved unconditionally in pure-kernel Lean 4 (v4.35.0 with targeted Mathlib imports; zero sorry, zero native_decide, zero external hypothesis structures, and standard axioms only in Solution.lean and the ModularFlatPacking library; Challenge.lean intentionally holds Palomar Comparator sorry placeholders). Supporting staircase-integral, adapted-basis, potential-function, fundamental-circuit, coin-cube, direct-sum, generalized GJS Algorithm 2 stack-equivalence, and grouped-column linear-subspace lemmas are proved unconditionally and axiom-checked across the 239 explicitly listed declarations in ModularFlatPacking/Verify.lean."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -233,7 +233,7 @@ automation:
         hardware: "cloud build VM and local machine"
       prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical verification was performed by the Lean 4 kernel (lake build on Solution.lean and ModularFlatPacking, plus Verify.lean axiom checks; Challenge.lean retains Palomar Comparator sorry placeholders, and independent Palomar Comparator verification runs in the Palomar submission pipeline after submission)."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). The alignment section pairs informal statements with the Lean theorem names listed in comparator.json. The companion materials report finite computational checks that cannot be independently confirmed from this package alone. Prompt transcripts are omitted. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). The alignment section pairs informal statements with the Lean theorem names listed in comparator.json. The paper's finite numerical checks are reproducible: https://github.com/mathdiscoveries/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis/blob/main/paper/compute.py ships beside this package and rewrites the numbers.json next to it, and a rerun gave that file byte for byte. The checks are separate from the Lean proofs, and no compared theorem uses them. Any other computation that the companion page describes is not shipped here and cannot be confirmed from this repository. Prompt transcripts are omitted. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None. Exact record-count storage bounds (<= r L after updates and <= r L + 1 on arrival) are formalized directly; internally dependent input column groups in conventional linear matroid parity are discarded before mapping retained independent groups to their spans; informal big-O RAM scratch-space remarks under abstract oracles are outside the mathematical theorem set."
@@ -282,7 +282,7 @@ alignment:
     - name: "kMatroidIntersection_conjecture23"
       informal: "A8 (Direct-sum k-matroid intersection reduction): For k >= 1 and arrivals that are non-loops in each of the k component matroids, via the direct sum of k local matroids at alpha = 1, an unpruned run outputs a simultaneously independent set within factor k of every direct-sum fractional packing."
     - name: "gjsAlg2_stack_equivalence_and_conjecture23"
-      informal: "C4 (GJS Algorithm 2 stack equivalence and loop-free Conjecture 23 guarantee): Conjecture 23 of Garg, Jordan, and Svensson (arXiv:2102.04348v1, Section 6, p. 18) asks whether the stack S generated by Algorithm 2 contains a k-approximation for any k. For a component loop the swap set in GJS Eq. (1) is empty. Assigning infinite price and discarding the loop is a convention that Eq. (1) does not specify. In Lean, gjsAlg2Step has no loop guard. It uses ptHeight, which ranges over finite stack labels and returns 0 on an empty stack. The recurrence generalizes the stack update to k components and real alpha, recovering the printed Algorithm 2 update for loop-free arrivals at k = 2 and alpha = 1. Assume k >= 1 and loop-free arrivals (elem i not in (M j).cl empty for all i, j). For every real alpha, every valid unpruned direct-sum run agrees with this recurrence on ordered saved IDs and positive-level component flats at every prefix, regardless of adapted-basis parallel representatives. At arrival i, let F_t be the level flat of the direct-sum stack just before that arrival and a_ij the height of e_i in component j of the generalized Algorithm 2 stack at that prefix. For t > 0 the direct-sum rank drop is D(B_i,F_t) = ∑ j, 1_{t ≤ a_ij} and the price is c_i = ∑ j, a_ij. At alpha = 1, there exists a matching direct-sum run whose final stack IDs coincide with those of the generalized recurrence and whose reverse-scan extraction yields a subset of those stack IDs that is simultaneously independent within factor k of every fractional k-matroid intersection vector."
+      informal: "C4 (Stack equivalence with the generalized GJS Algorithm 2 recurrence and loop-free Conjecture 23 guarantee): Conjecture 23 of Garg, Jordan, and Svensson (arXiv:2102.04348v1, Section 6, p. 18) asks whether the stack S generated by Algorithm 2 contains a k-approximation for any k. For a component loop the swap set in GJS Eq. (1) is empty. Assigning infinite price and discarding the loop is a convention that Eq. (1) does not specify. In Lean, gjsAlg2Step has no loop guard. It uses ptHeight, which ranges over finite stack labels and returns 0 on an empty stack. The recurrence generalizes the stack update to k components and real alpha, recovering the printed Algorithm 2 update for loop-free arrivals at k = 2 and alpha = 1: admit item i exactly when its weight exceeds the sum of its two component heights, and add the excess to each height when pushing it. Assume k >= 1 and loop-free arrivals (elem i not in (M j).cl empty for all i, j). For every real alpha, every valid unpruned direct-sum run agrees with this recurrence on ordered saved IDs and positive-level component flats at every prefix, regardless of adapted-basis parallel representatives. At arrival i, let F_t be the level flat of the direct-sum stack just before that arrival and a_ij the height of e_i in component j of the generalized Algorithm 2 stack at that prefix. For t > 0 the direct-sum rank drop is D(B_i,F_t) = ∑ j, 1_{t ≤ a_ij} and the price is c_i = ∑ j, a_ij. At alpha = 1, there exists a matching direct-sum run whose final stack IDs coincide with those of the generalized recurrence and whose reverse-scan extraction yields a subset of those stack IDs that is simultaneously independent within factor k of every fractional k-matroid intersection vector."
     - name: "linearSubspaceMatroid_submodule_isModularFlat"
       informal: "A9 (Linear subspace modularity): Every linear subspace in Fin r -> K over any field K is a modular flat of linearSubspaceMatroid K r."
     - name: "linearMatroidParity_grouped_columns_streaming"

@@ -1,7 +1,7 @@
 # `ModularFlatPacking` Library Overview
 
 This directory contains the self-contained Lean 4 (`v4.35.0`) proof library for
-*A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity*.
+*A sharp streaming bound for packing vector blocks*.
 
 - `Defs.lean` — `FiniteRankMatroid`, closure, flats, bases, `rankDrop`, `IsModularFlat`,
   `IsPacking`, `IsFractionalPacking`, packing-indicator feasibility (`A1`), and nested basis chains.
@@ -27,7 +27,8 @@ This directory contains the self-contained Lean 4 (`v4.35.0`) proof library for
   For integers `k ≥ 1`, `A6` and `A7` minimize the corresponding unpruned scalar
   expressions over `alpha > 1`.
 - `ScopeAndSharpness.lean` — Direct sum of local matroids (`kMatroidIntersection_conjecture23`, `A8`),
-  explicit GJS Algorithm 2 stack equivalence and loop-free Conjecture 23 guarantee
+  stack equivalence with the `k`-component generalization `gjsAlg2Prefix` of GJS Algorithm 2
+  and loop-free Conjecture 23 guarantee
   (`gjsAlg2_stack_equivalence_and_conjecture23`, `C4`), linear subspace matroid over any field `K`
   (`linearSubspaceMatroid_submodule_isModularFlat`, `A9`), grouped-column linear matroid parity
   correspondence and unpruned/pruned streaming guarantees
