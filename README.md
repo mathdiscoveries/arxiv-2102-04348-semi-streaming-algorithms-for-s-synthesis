@@ -1,4 +1,4 @@
-# A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity (Lean 4)
+# A sharp streaming bound for packing vector blocks (Lean 4)
 
 Pure-kernel Lean 4 (`v4.35.0`, targeted Mathlib imports) formalization of a sharp one-pass
 streaming algorithm for packing modular flats in finite-rank matroids (possibly on infinite

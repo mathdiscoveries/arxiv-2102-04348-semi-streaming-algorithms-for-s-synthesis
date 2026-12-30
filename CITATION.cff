@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity (Lean 4 Formalization)"
+title: "A sharp streaming bound for packing vector blocks"
 message: "If you use this Lean 4 formalization, please cite it using the metadata below."
 type: software
 authors:

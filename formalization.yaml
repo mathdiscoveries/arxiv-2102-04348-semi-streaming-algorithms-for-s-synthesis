@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity"
+  name: "A sharp streaming bound for packing vector blocks"
   description: "In Lean 4 we formalize one-pass packing of modular flats of ranks 1 through k (k >= 1) in finite-rank matroids against the fractional flat benchmark P. For alpha >= 1, unpruned reverse scan gives P <= alpha * k * w(T). For k-matroid intersection at alpha = 1, assume each arrival is a non-loop in every component. The k-component extension of Garg, Jordan, and Svensson’s Algorithm 2 stack update (arXiv:2102.04348v1) gives a stack containing a k-approximation, proving Conjecture 23 for these streams. The factor k is sharp on k + 1 unit-weight linear blocks. Exchange-chain pruning (alpha > 1, L >= 1, q = alpha^(-L)) gives W_del <= q W (sharp on geometric rank-1 streams), <= r L live records (r L + 1 on arrival), and factor alpha * k / (1 - q), yielding k + epsilon for every epsilon > 0 via epsilon_approximation_parameters. We also prove a three-way local modularity criterion, monotone and randomized general bounds for nonnegative submodular functions (f(∅) = 0, alpha > 1), and grouped-column linear matroid parity reductions. https://mathdiscoveries.org/results/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05B35", "68W27", "90C27"]
 
 sources:
-  - title: "A Sharp One-Pass Bound for Packing Modular Flats and Linear Matroid Parity"
+  - title: "A sharp streaming bound for packing vector blocks"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25531108"
